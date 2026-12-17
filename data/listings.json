@@ -1,0 +1,410 @@
+{
+ "criteria": {
+  "areas": [
+   "Kato Paphos",
+   "Universal"
+  ],
+  "bedrooms": [
+   1,
+   2
+  ],
+  "lease": "12 months minimum (short-term lets hidden)",
+  "pool": "communal pool preferred"
+ },
+ "listings": {
+  "dom:208994": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 2,
+   "description": "Two-bedroom apartment of 70 m2 for rent in Universal area, Paphos. The apartments include 2 bedrooms, 1 bathroom, 1 WC, a kitchen, a living room, a private balcony and a storage room in the building. The apartment is located in a residential complex with an elevator, a communal swimming pool and shared parking spaces. The apartment is fully furnished and equipped with household appliances and equipment: air conditioners, refrigerator, oven, hob, extractor hood, microwave, washing machine, electric kettle, Nespresso coffee machine, iron, vacuum cleaner, Smart TV, Marshall speaker system, WiFi, hair dryer. Kitchen utensils, towels and bed linen, a linen closet, a shower, shampoo and tiled flooring are also provided. The residence has a view of the city and has a private parking space, a storage room in the building, an elevator, a communal pool, shared parking spaces and 24/7 round-the-clock access.",
+   "detail_fetched": true,
+   "features": [
+    "Elevator",
+    "Parking",
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "Appliances",
+    "Storage room"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:208994",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yMGMvMjBjZjA5Y2MxOGMzM2JkMGI5NTlmOWEyZTc1MmMxOWMuanBlZw",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal · Paphos",
+   "pool": "communal",
+   "price_eur": 2130,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2130
+    }
+   ],
+   "size_m2": 70,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "2-bedroom apartment in Paphos / Universal",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/208994/"
+  },
+  "dom:220345": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 2,
+   "description": "Two-bedroom apartment for rent in Universal area, Paphos city. The apartment has an area of 85 m2 and includes two bedrooms, a bathroom, an equipped kitchen and a living room. The apartments are equipped with air conditioning. Parking, a communal swimming pool and a modern gym are provided for residents. The complex is gated and is located within walking distance from shops, cafes and other necessary infrastructure. Nearby are the main urban amenities and places to relax.",
+   "detail_fetched": true,
+   "features": [
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "Gated complex",
+    "Appliances"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:220345",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8wMjcvMDI3ZDM1NTFkOGJiNjY2MzY5OWY2MTg3NmFiZTIxYzMuanBlZw",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal · Paphos",
+   "pool": "communal",
+   "price_eur": 1900,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1900
+    }
+   ],
+   "size_m2": 96,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "2-bedroom apartment in Paphos / Universal",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/220345/"
+  },
+  "dom:221868": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "For rent — brand-new 2-bedroom apartment in the Universal area, Paphos. The property offers 75 m² of internal living space on the 1st floor, with 2 bedrooms, 2 bathrooms, and a 17 m² covered veranda. Modern layout with high-quality finishes throughout. Storage room included. Part of a well-maintained residential complex with a communal swimming pool. Located in the Universal area, with convenient access to shops, cafés, beaches, and all city amenities. Brand-new build, never occupied. Suitable for long-term residents looking for a modern lifestyle close to the city centre.",
+   "detail_fetched": true,
+   "features": [
+    "Parking",
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "Appliances"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:221868",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay80OWQvNDlkODU3MWExYTNiMGUwMGQ3YWNkMjJkYTBhNGY2N2MuanBlZw",
+   "last_seen": "2026-12-17",
+   "lease": "long-term",
+   "location": "Kato Paphos · Paphos",
+   "pool": "communal",
+   "price_eur": 2100,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2100
+    }
+   ],
+   "size_m2": 92,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "2-bedroom apartment in Paphos / Kato Paphos",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/221868/"
+  },
+  "dom:227913": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "Two-bedroom apartment for rent in Universal area, Paphos city. The total area of the apartment is 100 m2, the living area is 80 m2. The apartment is located on the 2nd floor of a two-storey building and has recently been completely renovated. The layout includes two bedrooms, two bathrooms and a modern kitchen. The apartment is fully furnished, equipped with all necessary appliances and air conditioners. There is a parking space in the building. Nearby there are supermarkets, shops, cafes, restaurants, schools, public transport stops and other urban infrastructure facilities.",
+   "detail_fetched": true,
+   "features": [
+    "Parking",
+    "Furniture",
+    "Air conditioning",
+    "Appliances"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:227913",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay81NzQvNTc0MWRmMTBkYmI0YWQyZGZjNjM5YWUzZTA1MTk5NmYuanBn",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal · Paphos",
+   "pool": "none",
+   "price_eur": 1800,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1800
+    }
+   ],
+   "size_m2": 100,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "2-bedroom apartment in Paphos / Universal",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/227913/"
+  },
+  "dom:235842": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "A new double apartment of 105 m2 for rent in the Universal area, Paphos city. The apartment is located on the third floor, fully furnished. The layout includes two bedrooms and two bathrooms. VRV air conditioning system, underfloor heating and solar panels are installed. There is a storage room and a covered parking space. The building has an elevator, a communal swimming pool, a garden and an alarm system. The house was built in 2026, energy efficiency class — A.",
+   "detail_fetched": true,
+   "features": [
+    "Elevator",
+    "Parking",
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "Appliances",
+    "Storage room"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:235842",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yYTAvMmEwNzA2NzJmMGY4MmFkODVkYjBmY2FjYWM1YjE5YjguanBlZw",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal · Paphos",
+   "pool": "communal",
+   "price_eur": 2500,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2500
+    }
+   ],
+   "size_m2": 105,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "2-bedroom apartment in Paphos / Universal",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/235842/"
+  },
+  "dom:239727": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 1,
+   "description": "New one-bedroom apartment for rent in Universal area, Paphos city. The living area of the apartment is 51 m2, the total area is 65 m2. The apartment is located on the 1st floor, fully furnished and equipped with household appliances. The layout includes a bedroom, one bathroom, a living room and an open-plan kitchen. Air conditioners are installed. There is a rooftop terrace with panoramic sea and mountain views. The apartment is located in a gated community built in 2025. There is a swimming pool, an equipped gym and a parking space on site. The distance to the sea is about 3.5 km. The necessary infrastructure is nearby.",
+   "detail_fetched": true,
+   "features": [
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "New building",
+    "Gated complex",
+    "Appliances"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:239727",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8xYWMvMWFjMTE3NTViZDdmYTIwMTI0M2E0YjhiZDgyZGI5YTMuanBn",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal · Paphos",
+   "pool": "communal",
+   "price_eur": 1500,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1500
+    }
+   ],
+   "size_m2": 65,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "New 1-bedroom apartment in Paphos / Universal",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/239727/"
+  },
+  "dom:243878": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "Newly renovated 2 bedroom apartment for rent in Kato Pafos. The apartment is fully furnished and equipped with household appliances. The property is located in an ideal location just a few minutes from the sea and all necessary amenities. Fully equipped kitchen. VRV air conditioners are installed in all rooms.",
+   "detail_fetched": true,
+   "features": [
+    "Parking",
+    "Furniture",
+    "Air conditioning",
+    "Appliances"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:243878",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay82NDAvNjQwMWI2NzcxZGM1ZmM2NjU3NTI2ZGQ3MDA5MTNiNjYuanBlZw",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos · Paphos",
+   "pool": "none",
+   "price_eur": 1500,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1500
+    }
+   ],
+   "size_m2": 56,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "1-bedroom apartment in Paphos / Kato Paphos",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/243878/"
+  },
+  "dom:247433": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "PREMIUM SEAFRONT APARTMENT FOR LONG-TERM RENTAL PAPHOS HARBOUR | FIRST LINE SEA VIEW Wake up to breathtaking views of the Mediterranean Sea, Paphos Harbour, and the iconic castle. This exceptional apartment offers a unique opportunity to enjoy one of the most sought-after locations in Cyprus all year round. 🏡 Property Features ✔ 2 Spacious Bedrooms ✔ 2 Modern Bathrooms ✔ Open-Plan Living & Dining Area ✔ Fully Equipped Contemporary Kitchen ✔ Large Balcony with Panoramic Sea & Harbour Views ✔ Fully Furnished to a High Standard ✔ Air Conditioning Throughout ✔ Washing Machine & Dishwasher ✔ Modern Finishes and Elegant Interior Design 📍 Prime Location Situated directly on the famous Paphos seafront promenade, this apartment places you within walking distance of: • Restaurants and cafés • Beaches and swimming areas • Paphos Harbour and Marina • Shops and supermarkets • Archaeological sites and local attractions • Public transport connections Everything you need is literally at your doorstep while enjoying uninterrupted sea views from your private balcony.",
+   "detail_fetched": true,
+   "features": [
+    "Heating",
+    "Parking",
+    "Air conditioning",
+    "Appliances"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:247433",
+   "image": "https://dom.com.cy/img/2/og/1200/1/YWIzYTRmMzUtODRmNS00ZDcxLTlmMGYtNTEwZDQ3NmRmY2M1LTIwMjYxMTEzLTk4N2JmMjE3ZGNkZjhhMTkyYjQyNTY4NzkzMDU5NTE0LTIwMjYxMTEzLTAyNDY4NmIxYzk3ZTg2OWEyOTk3M2M5ZWRiYWQwZDU4LmpwZw",
+   "last_seen": "2026-12-17",
+   "lease": "long-term",
+   "location": "Kato Paphos · Paphos",
+   "pool": "none",
+   "price_eur": 2200,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2200
+    }
+   ],
+   "size_m2": 96,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "2-bedroom apartment in Paphos / Kato Paphos",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/247433/"
+  },
+  "dom:247728": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "A new double apartment of 105 m2 for rent in the Universal area, Paphos city. The apartment is located on the third floor, fully furnished. The layout includes two bedrooms and two bathrooms.VRV air conditioning system, underfloor heating and solar panels are installed. There is a storage room and a covered parking space. The building has an elevator, a communal swimming pool, a garden and an alarm system. The house was built in 2026, energy efficiency class — A.",
+   "detail_fetched": true,
+   "features": [
+    "Elevator",
+    "Parking",
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "Appliances",
+    "Storage room"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:247728",
+   "image": "https://dom.com.cy/img/2/og/1200/1/MGRmYjY3YmMtZDc5Mi00YTE3LTg1YWEtNzcxMjNiMDFmY2RmLTIwMjYxMTE2LTczMGIzZmNmZTRmYWMxYzhjYmU4MzIxNGY2YTQxYTUxLTIwMjYxMTE2LXdoYXRzYXBwLWltYWdlLTIwMjYtMTEtMTUtYXQtMTEuMDIuMjUtYW0tMS0uanBlZw",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal · Paphos",
+   "pool": "communal",
+   "price_eur": 2500,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2500
+    }
+   ],
+   "size_m2": 105,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "2-bedroom apartment in Paphos / Universal",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/247728/"
+  },
+  "dom:249948": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "No description available.",
+   "detail_fetched": true,
+   "features": [
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "New building"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:249948",
+   "image": "https://dom.com.cy/img/2/og/1200/e44f3c85feced37b/MDIxNjg1YzAtYTA5OS00YWE2LTkzZWQtOTNkM2E1NWNmOWE1LTIwMjYxMjA4LWIwNzk5NTBlMDQxZWRiNDJkMmY1NGY5ZGI2MDNkMWFiLTIwMjYxMjA4LTE3Nzk5LmpwZw",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal · Paphos",
+   "pool": "yes",
+   "price_eur": 2000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2000
+    }
+   ],
+   "size_m2": 100,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "New 2-bedroom apartment in Paphos / Universal",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/249948/"
+  }
+ },
+ "runs": [
+  {
+   "date": "2026-12-17",
+   "new": [
+    "dom:249948",
+    "dom:247728",
+    "dom:247433",
+    "dom:243878",
+    "dom:239727",
+    "dom:235842",
+    "dom:227913",
+    "dom:221868",
+    "dom:220345",
+    "dom:208994"
+   ],
+   "price_changes": [],
+   "removed": [],
+   "sources": {
+    "BuySellCyprus": {
+     "found": 0,
+     "matched": 0,
+     "status": "no results"
+    },
+    "DOM Real Estate": {
+     "found": 49,
+     "matched": 10,
+     "status": "ok"
+    }
+   }
+  }
+ ],
+ "skipped_sites": {
+  "bazaraki.com": "Blocks automated visitors with a Cloudflare 'verify you are human' check."
+ },
+ "updated": "2026-12-17T00:35+00:00"
+}
