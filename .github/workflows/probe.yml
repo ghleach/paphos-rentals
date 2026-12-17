@@ -2,23 +2,27 @@ name: Probe sites
 on:
   push:
     branches: [probe]
+    paths: [".github/workflows/probe.yml"]
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - shell: bash
         run: |
           set +e
+          mkdir -p pages
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-          for u in \
-            https://www.spitogatos.gr/robots.txt https://www.spitogatos.gr/en/to_rent-homes/paphos \
-            https://www.onlinecyprus.com/robots.txt https://www.onlinecyprus.com/paphos_long_term_rentals-b568_0-en.html \
-            https://paphoslongtermpropertyrentals.com/robots.txt https://paphoslongtermpropertyrentals.com/ \
-            https://uniquecyprushomes.com/robots.txt https://uniquecyprushomes.com/long-term-rentals-paphos/ \
-            https://propercyprus.com/robots.txt https://propercyprus.com/properties-for-rent/ \
-            https://cyprus101.com/robots.txt https://cyprus101.com/rental-properties/ \
-            https://paphosdirect.com/robots.txt https://paphosdirect.com/mainpage.html ; do
-            out=$(curl -s -L -m 25 -A "$UA" -o /tmp/b -w "%{http_code} %{url_effective}" "$u")
-            echo "=== $u -> $out $(wc -c </tmp/b) bytes cf=$(grep -ci 'cf-chl\|captcha\|verify you are human' /tmp/b)"
-            case "$u" in *robots.txt) grep -iE "^(user-agent|disallow|allow)|scrap|automat" /tmp/b | head -25;; esac
-          done
+          get() { curl -s -L -m 30 -A "$UA" -o "pages/$1.html" "$2"; echo "$1 $(wc -c < pages/$1.html)"; sleep 2; }
+          get index1 "https://index.cy/for-rent/paphos/"
+          get zyprus_home "https://www.zyprus.com/"
+          get online1 "https://www.onlinecyprus.com/paphos_long_term_rentals-b568_0-en.html"
+          get pltpr_home "https://paphoslongtermpropertyrentals.com/"
+          get unique1 "https://uniquecyprushomes.com/long-term-rentals-paphos/"
+          get proper1 "https://propercyprus.com/properties-for-rent/"
+          get c101 "https://cyprus101.com/rental-properties/"
+          get pdirect "https://paphosdirect.com/mainpage.html"
+          git config user.name probe; git config user.email probe@users.noreply.github.com
+          git add pages; git commit -qm "probe pages"; git push
