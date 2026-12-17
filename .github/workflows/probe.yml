@@ -16,13 +16,15 @@ jobs:
           mkdir -p pages
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
           get() { curl -s -L -m 30 -A "$UA" -o "pages/$1.html" "$2"; echo "$1 $(wc -c < pages/$1.html)"; sleep 2; }
-          get index1 "https://index.cy/for-rent/paphos/"
-          get zyprus_home "https://www.zyprus.com/"
-          get online1 "https://www.onlinecyprus.com/paphos_long_term_rentals-b568_0-en.html"
-          get pltpr_home "https://paphoslongtermpropertyrentals.com/"
-          get unique1 "https://uniquecyprushomes.com/long-term-rentals-paphos/"
-          get proper1 "https://propercyprus.com/properties-for-rent/"
-          get c101 "https://cyprus101.com/rental-properties/"
-          get pdirect "https://paphosdirect.com/mainpage.html"
+          get index_kato "https://index.cy/for-rent/paphos/?location2=kato"
+          get index_detail "https://index.cy/rent/12933430-2-bedroom-apartment-for-rent-in-paphos-district/"
+          get online2 "https://www.onlinecyprus.com/paphos-b568_2.html"
+          get online_detail "https://www.onlinecyprus.com/spacious-2-bedroom-apartment-in-chloraka-o140102.html"
+          get c101_detail "https://cyprus101.com/property/ground-floor-apartment-kato-paphos-mls-1385/"
+          get pltpr_list "https://paphoslongtermpropertyrentals.com/status/for-rent/"
+          get pltpr_detail "https://paphoslongtermpropertyrentals.com/property/2-bedroom-apartment-tomb-of-the-kings/"
+          get pdirect_lt "http://www.paphosdirect.com/longTermRental.html"
+          get pdirect_lt1 "http://www.paphosdirect.com/fd/rental/lt1.html"
+          get zyprus_rent "https://www.zyprus.com/search/rent/grid"
           git config user.name probe; git config user.email probe@users.noreply.github.com
           git add pages; git commit -qm "probe pages"; git push
