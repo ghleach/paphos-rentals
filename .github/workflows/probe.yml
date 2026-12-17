@@ -1,0 +1,22 @@
+name: Probe sites
+on:
+  push:
+    branches: [probe]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          for u in \
+            https://index.cy/robots.txt https://index.cy/for-rent/paphos/ \
+            https://www.zyprus.com/robots.txt https://www.zyprus.com/ \
+            https://home.cy/robots.txt https://home.cy/ \
+            https://www.spitogatos.com.cy/robots.txt https://www.spitogatos.com.cy/en/ \
+            https://www.cyprusproperty.com/robots.txt \
+            https://www.pafoshomes.com/robots.txt \
+            https://www.cyprus-realestate.com/robots.txt ; do
+            code=$(curl -s -L -m 25 -A "$UA" -o /tmp/b -w "%{http_code} %{url_effective}" "$u")
+            echo "=== $u -> $code $(wc -c </tmp/b) bytes $(grep -ci 'cloudflare\|captcha\|challenge' /tmp/b) cf-hits"
+            case "$u" in *robots.txt) head -c 1200 /tmp/b; echo;; esac
+          done
