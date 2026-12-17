@@ -33,4 +33,5 @@ DOM_SEARCHES = [
 # Sites looked at but not scraped, and why. Shown on the dashboard.
 SKIPPED_SITES = {
     "bazaraki.com": "Blocks automated visitors with a Cloudflare 'verify you are human' check.",
+    "buysellcyprus.com": "Refuses automated requests from GitHub's servers (HTTP 403), so it is turned off. Parser kept in scraper/sources/buysell.py.",
 }

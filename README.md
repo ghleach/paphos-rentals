@@ -31,7 +31,7 @@ It then records new listings, price changes and listings that have disappeared, 
 
 | Site | Status |
 |---|---|
-| [BuySellCyprus](https://www.buysellcyprus.com) | Searched. Cyprus' largest agent network. |
+| [BuySellCyprus](https://www.buysellcyprus.com) | Off: refuses automated requests from GitHub's servers (HTTP 403). Parser is kept for if that changes. |
 | [DOM Real Estate](https://dom.com.cy) | Searched. |
 | [Bazaraki](https://www.bazaraki.com) | Skipped: shows a Cloudflare "verify you are human" check to automated visitors. |
 

@@ -9,6 +9,7 @@ def test_full_run(tmp_path, monkeypatch):
     monkeypatch.setattr(run, "DATA_FILE", tmp_path / "data" / "listings.json")
     monkeypatch.setattr(run, "DASH_DATA", tmp_path / "data.js")
     monkeypatch.setattr(run, "REPORTS", tmp_path / "reports")
+    monkeypatch.setattr(run, "SOURCES", [buysell, dom])
     monkeypatch.setattr(buysell, "search", lambda: buysell.parse_results(read("buysell_results.html")))
     monkeypatch.setattr(buysell, "details", lambda url: buysell.parse_detail(read("buysell_detail.html")))
     monkeypatch.setattr(dom, "search", lambda: dom.parse_results(read("dom_results.html")))

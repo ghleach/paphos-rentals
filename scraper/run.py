@@ -16,7 +16,8 @@ DATA_FILE = ROOT / "data" / "listings.json"
 DASH_DATA = ROOT / "docs" / "data.js"
 REPORTS = ROOT / "reports"
 
-SOURCES = [buysell, dom]
+# buysell is off: the site returns 403 to requests from GitHub Actions. Add it back if that changes.
+SOURCES = [dom]
 
 
 def load_history():
