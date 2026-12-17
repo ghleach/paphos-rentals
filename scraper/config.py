@@ -4,7 +4,7 @@
 BEDROOMS = {1, 2}
 
 # A listing is kept when its location text contains one of these (case-insensitive).
-AREA_KEYWORDS = ["kato paphos", "kato pafos", "universal", "tomb of the kings", "tombs of the kings", "tombs kings"]
+AREA_KEYWORDS = ["kato paphos", "kato pafos", "universal", "tomb of the kings", "tombs of the kings", "tombs kings", "tombs of kings", "tomb of kings"]
 
 # Property types to drop (Graham wants apartments). Matched against the listing's type and title.
 EXCLUDE_TYPES = r"villa|bungalow|detached|town ?house|house|office|shop|commercial|building|land|plot|warehouse"
@@ -51,6 +51,17 @@ HOUZEZ_SITES = {
     "Cyprus101": "https://cyprus101.com/rental-properties/page/{page}/",
 }
 
+BUYRENT_SEARCHES = [
+    "https://buyrent.com.cy/to-rent/paphos/kato-paphos?page={page}",
+    "https://buyrent.com.cy/to-rent/paphos/universal?page={page}",
+    "https://buyrent.com.cy/to-rent/paphos/tombs-of-the-kings?page={page}",
+]
+# Its area filter only works in the browser, so all 1-2 bed apartments to rent are read and filtered by location.
+CYPRUSPROPERTIES_SEARCH = ("https://www.cyprusproperties.com.cy/properties?p={page}&category=rent&sort=latest"
+                           "&area_1%5B%5D=CY&bedroomsmin=1&bedroomsmax=2&type=apartment")
+PROPERTYSHOP_SEARCH = "https://www.thepropertyshoppaphos.com/listing/longrent/?page={page}"
+CHRISMICHAEL_SEARCH = "https://chris-michael.com.cy/property-for-rent-in-cyprus/paphos-property/"
+
 # Sites looked at but not scraped, and why. Shown on the dashboard.
 SKIPPED_SITES = {
     "bazaraki.com": "Blocks automated visitors with a Cloudflare 'verify you are human' check.",
@@ -58,5 +69,7 @@ SKIPPED_SITES = {
     "spitogatos.gr / spitogatos.com.cy": "Refuses requests from GitHub's servers (HTTP 403).",
     "home.cy": "Its terms forbid scrapers without written permission, and it rate-limits automated visitors.",
     "propercyprus.com": "Same agency and listings as Unique Cyprus Homes, which is searched.",
+    "foxrealty.com.cy": "Says automated copying of the site is not permitted (and refuses requests).",
+    "remax.com.cy": "Listings only load through JavaScript in a browser, so a plain search can't read them.",
     "airbnb.com": "Monthly holiday stays, not 12-month lets, and Airbnb forbids scraping.",
 }

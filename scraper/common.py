@@ -156,3 +156,17 @@ def classify_lease(text):
     if short:
         return "short-term"
     return "unknown"
+
+
+def generic_detail(html):
+    """Fallback detail reader for sites without a structured detail page: the main text and og:image."""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "html.parser")
+    for t in soup(["script", "style", "noscript", "svg", "header", "footer", "nav", "form"]):
+        t.decompose()
+    for t in soup.select("[class*=similar], [class*=related], [class*=featured-propert], [class*=recent]"):
+        t.decompose()
+    main = soup.find("main") or soup.find("article") or soup.body or soup
+    text = re.sub(r"\n\s*\n+", "\n", main.get_text("\n", strip=True))
+    og = soup.find("meta", attrs={"property": "og:image"})
+    return {"description": text[:4000], "image": og["content"] if og and og.get("content") else None}

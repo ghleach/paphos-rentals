@@ -9,7 +9,8 @@ from pathlib import Path
 
 from . import config
 from .common import area_label, area_matches, classify_lease, classify_pool, excluded_type
-from .sources import buysell, dom, houzez, indexcy, onlinecyprus, paphosdirect, unique, zyprus
+from .sources import (buyrent, buysell, chrismichael, cyprusproperties, dom, houzez, indexcy, onlinecyprus,
+                      paphosdirect, propertyshop, unique, zyprus)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "listings.json"
@@ -17,7 +18,8 @@ DASH_DATA = ROOT / "docs" / "data.js"
 REPORTS = ROOT / "reports"
 
 # buysell is off: the site returns 403 to requests from GitHub Actions. Add it back if that changes.
-SOURCES = [dom, indexcy, onlinecyprus, paphosdirect, *houzez.SITES, zyprus, unique]
+SOURCES = [dom, indexcy, onlinecyprus, paphosdirect, *houzez.SITES, zyprus, unique,
+           buyrent, cyprusproperties, propertyshop, chrismichael]
 
 
 def load_history():

@@ -39,10 +39,16 @@ It then records new listings, price changes and listings that have disappeared, 
 | [Cyprus101](https://cyprus101.com/rental-properties/) | Searched | Rental listings, skipping ones marked rented |
 | [Zyprus](https://www.zyprus.com) | Searched | Kato Paphos search, keeping only cards located in Kato Paphos / Universal |
 | [Unique Cyprus Homes](https://uniquecyprushomes.com/long-term-rentals-paphos/) | Searched | Rental pages from its sitemap; each is opened once and cached in `data/unique_cache.json` |
+| [BuyRent](https://buyrent.com.cy/to-rent/paphos) | Searched | Its Kato Paphos, Universal and Tombs of the Kings pages (per-night lets dropped) |
+| [Cyprus Properties](https://www.cyprusproperties.com.cy/rent/search) | Searched | All 1–2 bed apartments to rent (its area filter only works in a browser), kept by location |
+| [The Property Shop Paphos](https://www.thepropertyshoppaphos.com/listing/longrent/) | Searched | Long-term rentals list |
+| [Chris Michael](https://chris-michael.com.cy/property-for-rent-in-cyprus/paphos-property/) | Searched | Newest Paphos rentals; area taken from each card's description |
 | [Proper Cyprus](https://propercyprus.com/properties-for-rent/) | Not needed | Same agency and listings as Unique Cyprus Homes |
 | [BuySellCyprus](https://www.buysellcyprus.com) | Off | Refuses automated requests from GitHub's servers (HTTP 403). Parser kept in case that changes |
 | [Bazaraki](https://www.bazaraki.com) | Skipped | Cloudflare "verify you are human" check |
 | [Spitogatos](https://www.spitogatos.gr/en/to_rent-homes/paphos) | Skipped | Refuses requests from GitHub's servers (HTTP 403) |
+| [Fox Realty](https://foxrealty.com.cy) | Skipped | Says automated copying is not permitted |
+| [RE/MAX Cyprus](https://www.remax.com.cy) | Skipped | Listings only load through JavaScript |
 | [home.cy](https://home.cy) | Skipped | Terms forbid scrapers without written permission |
 | [Airbnb monthly stays](https://www.airbnb.com.au/paphos-cyprus/stays/monthly) | Out of scope | Holiday stays, not 12-month lets; Airbnb forbids scraping |
 
