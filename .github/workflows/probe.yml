@@ -6,17 +6,19 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - run: |
+      - shell: bash
+        run: |
+          set +e
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
           for u in \
-            https://index.cy/robots.txt https://index.cy/for-rent/paphos/ \
-            https://www.zyprus.com/robots.txt https://www.zyprus.com/ \
-            https://home.cy/robots.txt https://home.cy/ \
-            https://www.spitogatos.com.cy/robots.txt https://www.spitogatos.com.cy/en/ \
-            https://www.cyprusproperty.com/robots.txt \
-            https://www.pafoshomes.com/robots.txt \
-            https://www.cyprus-realestate.com/robots.txt ; do
-            code=$(curl -s -L -m 25 -A "$UA" -o /tmp/b -w "%{http_code} %{url_effective}" "$u")
-            echo "=== $u -> $code $(wc -c </tmp/b) bytes $(grep -ci 'cloudflare\|captcha\|challenge' /tmp/b) cf-hits"
-            case "$u" in *robots.txt) head -c 1200 /tmp/b; echo;; esac
+            https://www.spitogatos.gr/robots.txt https://www.spitogatos.gr/en/to_rent-homes/paphos \
+            https://www.onlinecyprus.com/robots.txt https://www.onlinecyprus.com/paphos_long_term_rentals-b568_0-en.html \
+            https://paphoslongtermpropertyrentals.com/robots.txt https://paphoslongtermpropertyrentals.com/ \
+            https://uniquecyprushomes.com/robots.txt https://uniquecyprushomes.com/long-term-rentals-paphos/ \
+            https://propercyprus.com/robots.txt https://propercyprus.com/properties-for-rent/ \
+            https://cyprus101.com/robots.txt https://cyprus101.com/rental-properties/ \
+            https://paphosdirect.com/robots.txt https://paphosdirect.com/mainpage.html ; do
+            out=$(curl -s -L -m 25 -A "$UA" -o /tmp/b -w "%{http_code} %{url_effective}" "$u")
+            echo "=== $u -> $out $(wc -c </tmp/b) bytes cf=$(grep -ci 'cf-chl\|captcha\|verify you are human' /tmp/b)"
+            case "$u" in *robots.txt) grep -iE "^(user-agent|disallow|allow)|scrap|automat" /tmp/b | head -25;; esac
           done
