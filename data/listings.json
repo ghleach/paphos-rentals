@@ -22,8 +22,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:101920",
    "image": "https://buyrent.com.cy/storage/26241/conversions/br-101920-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 1200,
@@ -33,12 +35,14 @@
      "price": 1200
     }
    ],
+   "price_night": null,
    "size_m2": 88,
    "snippet": "EPC B",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-101920"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-101920",
+   "washer": false
   },
   "buyrent:113751": {
    "active": true,
@@ -50,8 +54,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:113751",
    "image": "https://buyrent.com.cy/storage/19272/conversions/br-113751-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Tombs Of the Kings, Paphos",
    "pool": "yes",
    "price_eur": 1500,
@@ -61,12 +67,78 @@
      "price": 1500
     }
    ],
+   "price_night": null,
    "size_m2": 60,
    "snippet": "",
    "source": "BuyRent",
    "title": "Apartment in Tombs Of the Kings, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-113751"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-113751",
+   "washer": false
+  },
+  "buyrent:172451": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": null,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€120\n/night\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-172451\nPrime location, kato sea view apartment - ambrosia gardens in Kato Paphos\nKato Paphos, Paphos\n2 bedrooms\n100 m² covered\nDescription\n2-bedroom apartment of 100 m² in Kato Paphos, Paphos. Air conditioning in all rooms. Includes pool, garden, balcony, wi-fi, washing machine, equipped kitchen, tv and heating.\nFeatures\nPool\nGarden\nBalcony / veranda\nWi-Fi\nWashing machine\nEquipped kitchen\nTV\nHeating\nProperty facts\nParking\nParking available\nAir conditioning\nFull, all rooms\nPets\nPets not allowed\nPostal code\n8042\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 27 May 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:172451",
+   "image": "https://buyrent.com.cy/storage/19055/conversions/br-172451-01-card.webp",
+   "kitchen": true,
+   "last_seen": "2026-12-17",
+   "lease": "short-term",
+   "lease_field": "short-term",
+   "location": "Kato Paphos, Paphos",
+   "pool": "yes",
+   "price_eur": 3600,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 3600
+    }
+   ],
+   "price_night": 120,
+   "size_m2": 100,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-172451",
+   "washer": true
+  },
+  "buyrent:191638": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": null,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€100\n/night\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-191638\nKings palace 2bed/2bath apartment sea view in Tombs Of the Kings\nTombs Of the Kings, Paphos\n2 bedrooms\n84 m² covered\nDescription\n2-bedroom apartment of 84 m² in Tombs Of the Kings, Paphos. Air conditioning in all rooms. Includes pool, garden, elevator, alarm system, balcony, wi-fi, washing machine and equipped kitchen.\nFeatures\nPool\nGarden\nElevator\nAlarm system\nBalcony / veranda\nWi-Fi\nWashing machine\nEquipped kitchen\nTV\nHeating\nProperty facts\nParking\nParking available\nAir conditioning\nFull, all rooms\nPets\nPets not allowed\nPostal code\n8015\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 18 Feb 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:191638",
+   "image": "https://buyrent.com.cy/storage/8118/conversions/br-191638-01-card.webp",
+   "kitchen": true,
+   "last_seen": "2026-12-17",
+   "lease": "short-term",
+   "lease_field": "short-term",
+   "location": "Tombs Of the Kings, Paphos",
+   "pool": "yes",
+   "price_eur": 3000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 3000
+    }
+   ],
+   "price_night": 100,
+   "size_m2": 84,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Tombs Of the Kings, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-191638",
+   "washer": true
   },
   "buyrent:219994": {
    "active": true,
@@ -78,8 +150,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:219994",
    "image": "https://buyrent.com.cy/storage/19156/conversions/br-219994-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Tombs Of the Kings, Paphos",
    "pool": "yes",
    "price_eur": 1200,
@@ -89,12 +163,14 @@
      "price": 1200
     }
    ],
+   "price_night": null,
    "size_m2": 50,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Tombs Of the Kings, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-219994"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-219994",
+   "washer": false
   },
   "buyrent:226390": {
    "active": true,
@@ -106,8 +182,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:226390",
    "image": "https://buyrent.com.cy/storage/4649/conversions/br-226390-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 1650,
@@ -117,12 +195,14 @@
      "price": 1650
     }
    ],
+   "price_night": null,
    "size_m2": 60,
    "snippet": "",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-226390"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-226390",
+   "washer": false
   },
   "buyrent:241257": {
    "active": true,
@@ -134,8 +214,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:241257",
    "image": "https://buyrent.com.cy/storage/9596/conversions/br-241257-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 1000,
@@ -145,12 +227,14 @@
      "price": 1000
     }
    ],
+   "price_night": null,
    "size_m2": 150,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Maisonette in Kato Paphos, Paphos",
    "type": "Maisonette",
-   "url": "https://buyrent.com.cy/property/for-rent-maisonette-kato-paphos-br-241257"
+   "url": "https://buyrent.com.cy/property/for-rent-maisonette-kato-paphos-br-241257",
+   "washer": false
   },
   "buyrent:241822": {
    "active": true,
@@ -162,8 +246,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:241822",
    "image": "https://buyrent.com.cy/storage/3980/conversions/br-241822-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 1300,
@@ -173,12 +259,14 @@
      "price": 1300
     }
    ],
+   "price_night": null,
    "size_m2": 110,
    "snippet": "",
    "source": "BuyRent",
    "title": "Maisonette in Universal, Paphos",
    "type": "Maisonette",
-   "url": "https://buyrent.com.cy/property/for-rent-maisonette-universal-br-241822"
+   "url": "https://buyrent.com.cy/property/for-rent-maisonette-universal-br-241822",
+   "washer": false
   },
   "buyrent:253758": {
    "active": true,
@@ -190,8 +278,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:253758",
    "image": "https://buyrent.com.cy/storage/6750/conversions/br-253758-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "yes",
    "price_eur": 980,
@@ -201,12 +291,14 @@
      "price": 980
     }
    ],
+   "price_night": null,
    "size_m2": 50,
    "snippet": "",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-253758"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-253758",
+   "washer": false
   },
   "buyrent:292177": {
    "active": true,
@@ -218,8 +310,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:292177",
    "image": "https://buyrent.com.cy/storage/10985/conversions/br-292177-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 800,
@@ -229,12 +323,14 @@
      "price": 800
     }
    ],
+   "price_night": null,
    "size_m2": 54,
    "snippet": "EPC B",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-292177"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-292177",
+   "washer": false
   },
   "buyrent:292459": {
    "active": true,
@@ -246,8 +342,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:292459",
    "image": "https://buyrent.com.cy/storage/6936/conversions/br-292459-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "yes",
    "price_eur": 650,
@@ -257,12 +355,46 @@
      "price": 650
     }
    ],
+   "price_night": null,
    "size_m2": 61,
    "snippet": "EPC C",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-292459"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-292459",
+   "washer": false
+  },
+  "buyrent:329229": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": null,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€50\n/night\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-329229\n1-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n1 bedroom\n45 m² covered\nDescription\n1-bedroom apartment of 45 m² in Kato Paphos, Paphos. Air conditioning in all rooms. Includes elevator and balcony.\nFeatures\nElevator\nBalcony / veranda\nProperty facts\nParking\nParking available\nAir conditioning\nFull, all rooms\nPets\nPets not allowed\nPostal code\n8049\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 20 Oct 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:329229",
+   "image": "https://buyrent.com.cy/storage/13363/conversions/br-329229-01-card.webp",
+   "kitchen": false,
+   "last_seen": "2026-12-17",
+   "lease": "short-term",
+   "lease_field": "short-term",
+   "location": "Kato Paphos, Paphos",
+   "pool": "none",
+   "price_eur": 1500,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1500
+    }
+   ],
+   "price_night": 50,
+   "size_m2": 45,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-329229",
+   "washer": false
   },
   "buyrent:340479": {
    "active": true,
@@ -274,8 +406,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:340479",
    "image": "https://buyrent.com.cy/storage/5541/conversions/br-340479-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 1250,
@@ -285,12 +419,46 @@
      "price": 1250
     }
    ],
+   "price_night": null,
    "size_m2": 100,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-340479"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-340479",
+   "washer": false
+  },
+  "buyrent:398962": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": null,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€120\n/night\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-398962\nLovely 2 br apartment in prime location by the sea - ambrosia gardens in Kato Paphos\nKato Paphos, Paphos\n2 bedrooms\n110 m² covered\nDescription\n2-bedroom apartment of 110 m² in Kato Paphos, Paphos. Air conditioning in all rooms. Includes pool, garden, balcony, wi-fi, washing machine, equipped kitchen, tv and heating.\nFeatures\nPool\nGarden\nBalcony / veranda\nWi-Fi\nWashing machine\nEquipped kitchen\nTV\nHeating\nProperty facts\nParking\nParking available\nAir conditioning\nFull, all rooms\nPets\nPets not allowed\nPostal code\n8042\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 25 Jul 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:398962",
+   "image": "https://buyrent.com.cy/storage/16916/conversions/br-398962-01-card.webp",
+   "kitchen": true,
+   "last_seen": "2026-12-17",
+   "lease": "short-term",
+   "lease_field": "short-term",
+   "location": "Kato Paphos, Paphos",
+   "pool": "yes",
+   "price_eur": 3600,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 3600
+    }
+   ],
+   "price_night": 120,
+   "size_m2": 110,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-398962",
+   "washer": true
   },
   "buyrent:407811": {
    "active": true,
@@ -302,8 +470,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:407811",
    "image": "https://buyrent.com.cy/storage/17277/conversions/br-407811-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 950,
@@ -313,12 +483,14 @@
      "price": 950
     }
    ],
+   "price_night": null,
    "size_m2": 60,
    "snippet": "EPC B+",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-407811"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-407811",
+   "washer": false
   },
   "buyrent:413280": {
    "active": true,
@@ -330,8 +502,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:413280",
    "image": "https://buyrent.com.cy/storage/8807/conversions/br-413280-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 1100,
@@ -341,12 +515,14 @@
      "price": 1100
     }
    ],
+   "price_night": null,
    "size_m2": 86,
    "snippet": "EPC C",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-413280"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-413280",
+   "washer": false
   },
   "buyrent:420236": {
    "active": true,
@@ -358,8 +534,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:420236",
    "image": "https://buyrent.com.cy/storage/20484/conversions/br-420236-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 1200,
@@ -369,12 +547,14 @@
      "price": 1200
     }
    ],
+   "price_night": null,
    "size_m2": 80,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-420236"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-420236",
+   "washer": false
   },
   "buyrent:491485": {
    "active": true,
@@ -386,8 +566,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:491485",
    "image": "https://buyrent.com.cy/storage/23329/conversions/br-491485-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 2000,
@@ -397,12 +579,14 @@
      "price": 2000
     }
    ],
+   "price_night": null,
    "size_m2": 100,
    "snippet": "EPC B",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-491485"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-491485",
+   "washer": false
   },
   "buyrent:510279": {
    "active": true,
@@ -414,8 +598,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:510279",
    "image": "https://buyrent.com.cy/storage/2822/conversions/br-510279-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "none",
    "price_eur": 1900,
@@ -425,12 +611,14 @@
      "price": 1900
     }
    ],
+   "price_night": null,
    "size_m2": 92,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-510279"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-510279",
+   "washer": false
   },
   "buyrent:537253": {
    "active": true,
@@ -442,8 +630,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:537253",
    "image": "https://buyrent.com.cy/storage/10176/conversions/br-537253-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 2350,
@@ -453,12 +643,14 @@
      "price": 2350
     }
    ],
+   "price_night": null,
    "size_m2": 86,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-537253"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-537253",
+   "washer": false
   },
   "buyrent:555678": {
    "active": true,
@@ -470,8 +662,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:555678",
    "image": "https://buyrent.com.cy/storage/18956/conversions/br-555678-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 960,
@@ -481,12 +675,14 @@
      "price": 960
     }
    ],
+   "price_night": null,
    "size_m2": 68,
    "snippet": "",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-555678"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-555678",
+   "washer": false
   },
   "buyrent:577436": {
    "active": true,
@@ -498,8 +694,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:577436",
    "image": "https://buyrent.com.cy/storage/21524/conversions/br-577436-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 2000,
@@ -509,12 +707,46 @@
      "price": 2000
     }
    ],
+   "price_night": null,
    "size_m2": 85,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-577436"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-577436",
+   "washer": false
+  },
+  "buyrent:582908": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": null,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€100\n/night\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-582908\nApartment · Queens gardens-lighthouse beach in Tombs Of the Kings\nTombs Of the Kings, Paphos\n1 bedroom\n70 m² covered\nDescription\n1-bedroom apartment of 70 m² in Tombs Of the Kings, Paphos. Air conditioning in all rooms. Includes pool, garden, elevator, wi-fi, washing machine, equipped kitchen and tv.\nFeatures\nPool\nGarden\nElevator\nWi-Fi\nWashing machine\nEquipped kitchen\nTV\nProperty facts\nParking\nParking available\nAir conditioning\nFull, all rooms\nPets\nPets not allowed\nPostal code\n8046\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 30 Dec 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:582908",
+   "image": "https://buyrent.com.cy/storage/10414/conversions/br-582908-01-card.webp",
+   "kitchen": true,
+   "last_seen": "2026-12-17",
+   "lease": "short-term",
+   "lease_field": "short-term",
+   "location": "Tombs Of the Kings, Paphos",
+   "pool": "yes",
+   "price_eur": 3000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 3000
+    }
+   ],
+   "price_night": 100,
+   "size_m2": 70,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Tombs Of the Kings, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-582908",
+   "washer": true
   },
   "buyrent:622196": {
    "active": true,
@@ -526,8 +758,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:622196",
    "image": "https://buyrent.com.cy/storage/15683/conversions/br-622196-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Tombs Of the Kings, Paphos",
    "pool": "yes",
    "price_eur": 1400,
@@ -537,12 +771,14 @@
      "price": 1400
     }
    ],
+   "price_night": null,
    "size_m2": 100,
    "snippet": "",
    "source": "BuyRent",
    "title": "Maisonette in Tombs Of the Kings, Paphos",
    "type": "Maisonette",
-   "url": "https://buyrent.com.cy/property/for-rent-maisonette-tombs-of-the-kings-br-622196"
+   "url": "https://buyrent.com.cy/property/for-rent-maisonette-tombs-of-the-kings-br-622196",
+   "washer": false
   },
   "buyrent:650919": {
    "active": true,
@@ -554,8 +790,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:650919",
    "image": "https://buyrent.com.cy/storage/7225/conversions/br-650919-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "none",
    "price_eur": 2000,
@@ -565,12 +803,46 @@
      "price": 2000
     }
    ],
+   "price_night": null,
    "size_m2": 120,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-650919"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-650919",
+   "washer": false
+  },
+  "buyrent:661047": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": null,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€100\n/night\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-661047\nApartment · 1 bedroom sodap beach in Kato Paphos\nKato Paphos, Paphos\n1 bedroom\n70 m² covered\nDescription\n1-bedroom apartment of 70 m² in Kato Paphos, Paphos. Air conditioning in all rooms. Includes balcony, wi-fi, washing machine, equipped kitchen and tv.\nFeatures\nBalcony / veranda\nWi-Fi\nWashing machine\nEquipped kitchen\nTV\nProperty facts\nParking\nParking available\nAir conditioning\nFull, all rooms\nPets\nPets not allowed\nPostal code\n8042\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 11 Dec 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:661047",
+   "image": "https://buyrent.com.cy/storage/11150/conversions/br-661047-01-card.webp",
+   "kitchen": true,
+   "last_seen": "2026-12-17",
+   "lease": "short-term",
+   "lease_field": "short-term",
+   "location": "Kato Paphos, Paphos",
+   "pool": "none",
+   "price_eur": 3000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 3000
+    }
+   ],
+   "price_night": 100,
+   "size_m2": 70,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-661047",
+   "washer": true
   },
   "buyrent:666743": {
    "active": true,
@@ -582,8 +854,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:666743",
    "image": "https://buyrent.com.cy/storage/15482/conversions/br-666743-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "yes",
    "price_eur": 1400,
@@ -593,12 +867,14 @@
      "price": 1400
     }
    ],
+   "price_night": null,
    "size_m2": 75,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-666743"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-666743",
+   "washer": false
   },
   "buyrent:713227": {
    "active": true,
@@ -610,8 +886,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:713227",
    "image": "https://buyrent.com.cy/storage/10084/conversions/br-713227-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "yes",
    "price_eur": 1000,
@@ -621,12 +899,14 @@
      "price": 1000
     }
    ],
+   "price_night": null,
    "size_m2": 50,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-713227"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-713227",
+   "washer": false
   },
   "buyrent:750132": {
    "active": true,
@@ -638,8 +918,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:750132",
    "image": "https://buyrent.com.cy/storage/28250/conversions/br-750132-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 2000,
@@ -649,12 +931,14 @@
      "price": 2000
     }
    ],
+   "price_night": null,
    "size_m2": 90,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-750132"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-750132",
+   "washer": false
   },
   "buyrent:823618": {
    "active": true,
@@ -666,8 +950,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:823618",
    "image": "https://buyrent.com.cy/storage/23260/conversions/br-823618-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "none",
    "price_eur": 1350,
@@ -677,12 +963,14 @@
      "price": 1350
     }
    ],
+   "price_night": null,
    "size_m2": 80,
    "snippet": "EPC B",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-823618"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-823618",
+   "washer": false
   },
   "buyrent:825836": {
    "active": true,
@@ -694,8 +982,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:825836",
    "image": "https://buyrent.com.cy/storage/14444/conversions/br-825836-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 1150,
@@ -705,12 +995,14 @@
      "price": 1150
     }
    ],
+   "price_night": null,
    "size_m2": 80,
    "snippet": "",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-825836"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-825836",
+   "washer": false
   },
   "buyrent:831124": {
    "active": true,
@@ -722,8 +1014,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:831124",
    "image": "https://buyrent.com.cy/storage/21799/conversions/br-831124-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 1000,
@@ -733,12 +1027,14 @@
      "price": 1000
     }
    ],
+   "price_night": null,
    "size_m2": 55,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-831124"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-831124",
+   "washer": false
   },
   "buyrent:835324": {
    "active": true,
@@ -750,8 +1046,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:835324",
    "image": "https://buyrent.com.cy/storage/2698/conversions/br-835324-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Tombs Of the Kings, Paphos",
    "pool": "yes",
    "price_eur": 970,
@@ -761,12 +1059,14 @@
      "price": 970
     }
    ],
+   "price_night": null,
    "size_m2": 40,
    "snippet": "",
    "source": "BuyRent",
    "title": "Apartment in Tombs Of the Kings, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-835324"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-835324",
+   "washer": false
   },
   "buyrent:857560": {
    "active": true,
@@ -778,8 +1078,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:857560",
    "image": "https://buyrent.com.cy/storage/23119/conversions/br-857560-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "yes",
    "price_eur": 1250,
@@ -789,12 +1091,14 @@
      "price": 1250
     }
    ],
+   "price_night": null,
    "size_m2": 87,
    "snippet": "EPC B+",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-857560"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-857560",
+   "washer": false
   },
   "buyrent:889574": {
    "active": true,
@@ -806,8 +1110,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:889574",
    "image": "https://buyrent.com.cy/storage/27695/conversions/br-889574-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Universal, Paphos",
    "pool": "none",
    "price_eur": 1500,
@@ -817,12 +1123,14 @@
      "price": 1500
     }
    ],
+   "price_night": null,
    "size_m2": 80,
    "snippet": "EPC C",
    "source": "BuyRent",
    "title": "Apartment in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-889574"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-889574",
+   "washer": false
   },
   "buyrent:915378": {
    "active": true,
@@ -834,8 +1142,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:915378",
    "image": "https://buyrent.com.cy/storage/26097/conversions/br-915378-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "yes",
    "price_eur": 1300,
@@ -845,12 +1155,14 @@
      "price": 1300
     }
    ],
+   "price_night": null,
    "size_m2": 50,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-915378"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-915378",
+   "washer": false
   },
   "buyrent:921290": {
    "active": true,
@@ -862,8 +1174,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:921290",
    "image": "https://buyrent.com.cy/storage/1652/conversions/br-921290-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Tombs Of the Kings, Paphos",
    "pool": "none",
    "price_eur": 1000,
@@ -873,12 +1187,14 @@
      "price": 1000
     }
    ],
+   "price_night": null,
    "size_m2": 95,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Maisonette in Tombs Of the Kings, Paphos",
    "type": "Maisonette",
-   "url": "https://buyrent.com.cy/property/for-rent-maisonette-tombs-of-the-kings-br-921290"
+   "url": "https://buyrent.com.cy/property/for-rent-maisonette-tombs-of-the-kings-br-921290",
+   "washer": false
   },
   "buyrent:969076": {
    "active": true,
@@ -890,8 +1206,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:969076",
    "image": "https://buyrent.com.cy/storage/27194/conversions/br-969076-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "yes",
    "price_eur": 1600,
@@ -901,12 +1219,14 @@
      "price": 1600
     }
    ],
+   "price_night": null,
    "size_m2": 90,
    "snippet": "",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-969076"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-969076",
+   "washer": false
   },
   "buyrent:977419": {
    "active": true,
@@ -918,8 +1238,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:977419",
    "image": "https://buyrent.com.cy/storage/3128/conversions/br-977419-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 1150,
@@ -929,12 +1251,14 @@
      "price": 1150
     }
    ],
+   "price_night": null,
    "size_m2": 85,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-977419"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-977419",
+   "washer": false
   },
   "buyrent:978018": {
    "active": true,
@@ -946,8 +1270,10 @@
    "first_seen": "2026-12-17",
    "id": "buyrent:978018",
    "image": "https://buyrent.com.cy/storage/18294/conversions/br-978018-01-card.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
+   "lease_field": null,
    "location": "Kato Paphos, Paphos",
    "pool": "yes",
    "price_eur": 1100,
@@ -957,16 +1283,17 @@
      "price": 1100
     }
    ],
+   "price_night": null,
    "size_m2": 50,
    "snippet": "EPC A",
    "source": "BuyRent",
    "title": "Apartment in Kato Paphos, Paphos",
    "type": "Apartment",
-   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-978018"
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-978018",
+   "washer": false
   },
   "cyprus101:6289": {
    "active": true,
-   "address": "City: Kato Paphos State/county: Paphos District Country: Cyprus",
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -999,6 +1326,7 @@
    "first_seen": "2026-12-17",
    "id": "cyprus101:6289",
    "image": "https://cyprus101.com/wp-content/uploads/2019/02/1-Kato-Paphos-Propety-Cyprus.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "short-term",
    "location": "Lovely, Weekly Holiday Rental In Kato Paphos",
@@ -1015,7 +1343,8 @@
    "source": "Cyprus101",
    "title": "Lovely, Weekly Holiday Rental In Kato Paphos",
    "type": "Apartments, Rental",
-   "url": "https://cyprus101.com/property/kato-paphos-holiday-rental-pool-cyprus/"
+   "url": "https://cyprus101.com/property/kato-paphos-holiday-rental-pool-cyprus/",
+   "washer": true
   },
   "cyprusproperties:42514": {
    "active": true,
@@ -1027,6 +1356,7 @@
    "first_seen": "2026-12-17",
    "id": "cyprusproperties:42514",
    "image": "https://estbd.io/1:8ff481ee/42514/medium/6a5f7955cc155.jpg",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Paphos - Kato Paphos, Paphos Luxury 2-Bedroom Apartment with Panoramic Sea Views | Kato Paphos",
@@ -1043,7 +1373,8 @@
    "source": "Cyprus Properties",
    "title": "Luxury 2-Bedroom Apartment with Panoramic Sea Views | Kato Paphos",
    "type": "Apartment",
-   "url": "https://www.cyprusproperties.com.cy/property/42514"
+   "url": "https://www.cyprusproperties.com.cy/property/42514",
+   "washer": false
   },
   "dom:208994": {
    "active": true,
@@ -1064,6 +1395,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:208994",
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yMGMvMjBjZjA5Y2MxOGMzM2JkMGI5NTlmOWEyZTc1MmMxOWMuanBlZw",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal · Paphos",
@@ -1080,7 +1412,8 @@
    "source": "DOM Real Estate",
    "title": "2-bedroom apartment in Paphos / Universal",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/208994/"
+   "url": "https://dom.com.cy/en/catalog/rent/208994/",
+   "washer": true
   },
   "dom:218570": {
    "active": true,
@@ -1103,6 +1436,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:218570",
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9lYTQvZWE0NTI4Y2UxODRiODUzNTZmMDdmMGE4ODMwNWI2NjIuSlBH",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Tombs Of the Kings · Paphos",
@@ -1119,7 +1453,8 @@
    "source": "DOM Real Estate",
    "title": "New 2-bedroom apartment in Paphos / Tombs Of the Kings",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/218570/"
+   "url": "https://dom.com.cy/en/catalog/rent/218570/",
+   "washer": false
   },
   "dom:220345": {
    "active": true,
@@ -1141,6 +1476,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:220345",
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8wMjcvMDI3ZDM1NTFkOGJiNjY2MzY5OWY2MTg3NmFiZTIxYzMuanBlZw",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal · Paphos",
@@ -1157,7 +1493,8 @@
    "source": "DOM Real Estate",
    "title": "2-bedroom apartment in Paphos / Universal",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/220345/"
+   "url": "https://dom.com.cy/en/catalog/rent/220345/",
+   "washer": false
   },
   "dom:221868": {
    "active": true,
@@ -1176,6 +1513,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:221868",
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay80OWQvNDlkODU3MWExYTNiMGUwMGQ3YWNkMjJkYTBhNGY2N2MuanBlZw",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos · Paphos",
@@ -1192,7 +1530,8 @@
    "source": "DOM Real Estate",
    "title": "2-bedroom apartment in Paphos / Kato Paphos",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/221868/"
+   "url": "https://dom.com.cy/en/catalog/rent/221868/",
+   "washer": false
   },
   "dom:227913": {
    "active": true,
@@ -1210,6 +1549,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:227913",
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay81NzQvNTc0MWRmMTBkYmI0YWQyZGZjNjM5YWUzZTA1MTk5NmYuanBn",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal · Paphos",
@@ -1226,7 +1566,8 @@
    "source": "DOM Real Estate",
    "title": "2-bedroom apartment in Paphos / Universal",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/227913/"
+   "url": "https://dom.com.cy/en/catalog/rent/227913/",
+   "washer": false
   },
   "dom:235842": {
    "active": true,
@@ -1247,6 +1588,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:235842",
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yYTAvMmEwNzA2NzJmMGY4MmFkODVkYjBmY2FjYWM1YjE5YjguanBlZw",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal · Paphos",
@@ -1263,7 +1605,8 @@
    "source": "DOM Real Estate",
    "title": "2-bedroom apartment in Paphos / Universal",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/235842/"
+   "url": "https://dom.com.cy/en/catalog/rent/235842/",
+   "washer": false
   },
   "dom:236525": {
    "active": true,
@@ -1287,6 +1630,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:236525",
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9mZmUvZmZlNGJmN2Q3ZTY1MDMxOTFlYjA5OWUzMDNmMzE5YzcuSlBH",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Tombs Of the Kings · Paphos",
@@ -1303,7 +1647,8 @@
    "source": "DOM Real Estate",
    "title": "New 2-bedroom apartment in Paphos / Tombs Of the Kings",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/236525/"
+   "url": "https://dom.com.cy/en/catalog/rent/236525/",
+   "washer": false
   },
   "dom:239727": {
    "active": true,
@@ -1326,6 +1671,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:239727",
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8xYWMvMWFjMTE3NTViZDdmYTIwMTI0M2E0YjhiZDgyZGI5YTMuanBn",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal · Paphos",
@@ -1342,7 +1688,8 @@
    "source": "DOM Real Estate",
    "title": "New 1-bedroom apartment in Paphos / Universal",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/239727/"
+   "url": "https://dom.com.cy/en/catalog/rent/239727/",
+   "washer": false
   },
   "dom:243878": {
    "active": true,
@@ -1360,6 +1707,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:243878",
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay82NDAvNjQwMWI2NzcxZGM1ZmM2NjU3NTI2ZGQ3MDA5MTNiNjYuanBlZw",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Kato Paphos · Paphos",
@@ -1376,7 +1724,8 @@
    "source": "DOM Real Estate",
    "title": "1-bedroom apartment in Paphos / Kato Paphos",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/243878/"
+   "url": "https://dom.com.cy/en/catalog/rent/243878/",
+   "washer": false
   },
   "dom:245461": {
    "active": true,
@@ -1394,6 +1743,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:245461",
    "image": "https://dom.com.cy/img/2/og/1200/1/ZTc2ZDUxNTctNjQyMy00ZTcxLWEzNmItYmZmMGZiZmU5OWIyLTIwMjYxMDMwLTgzM2JkZTNiYjk1YjQxOTIyYjdlODZkMWJkMzIyZmJmLTIwMjYxMDMwLTZjMDRhZDQwZTUzZmM2Yzc0ZmU1YjlhNDEyNjNjZjM1LmpwZw",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Tombs Of the Kings · Paphos",
@@ -1410,7 +1760,8 @@
    "source": "DOM Real Estate",
    "title": "2-bedroom apartment in Paphos / Tombs Of the Kings",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/245461/"
+   "url": "https://dom.com.cy/en/catalog/rent/245461/",
+   "washer": false
   },
   "dom:247433": {
    "active": true,
@@ -1428,6 +1779,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:247433",
    "image": "https://dom.com.cy/img/2/og/1200/1/YWIzYTRmMzUtODRmNS00ZDcxLTlmMGYtNTEwZDQ3NmRmY2M1LTIwMjYxMTEzLTk4N2JmMjE3ZGNkZjhhMTkyYjQyNTY4NzkzMDU5NTE0LTIwMjYxMTEzLTAyNDY4NmIxYzk3ZTg2OWEyOTk3M2M5ZWRiYWQwZDU4LmpwZw",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos · Paphos",
@@ -1444,7 +1796,8 @@
    "source": "DOM Real Estate",
    "title": "2-bedroom apartment in Paphos / Kato Paphos",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/247433/"
+   "url": "https://dom.com.cy/en/catalog/rent/247433/",
+   "washer": true
   },
   "dom:247728": {
    "active": true,
@@ -1465,6 +1818,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:247728",
    "image": "https://dom.com.cy/img/2/og/1200/1/MGRmYjY3YmMtZDc5Mi00YTE3LTg1YWEtNzcxMjNiMDFmY2RmLTIwMjYxMTE2LTczMGIzZmNmZTRmYWMxYzhjYmU4MzIxNGY2YTQxYTUxLTIwMjYxMTE2LXdoYXRzYXBwLWltYWdlLTIwMjYtMTEtMTUtYXQtMTEuMDIuMjUtYW0tMS0uanBlZw",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal · Paphos",
@@ -1481,7 +1835,8 @@
    "source": "DOM Real Estate",
    "title": "2-bedroom apartment in Paphos / Universal",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/247728/"
+   "url": "https://dom.com.cy/en/catalog/rent/247728/",
+   "washer": false
   },
   "dom:249948": {
    "active": true,
@@ -1499,6 +1854,7 @@
    "first_seen": "2026-12-17",
    "id": "dom:249948",
    "image": "https://dom.com.cy/img/2/og/1200/e44f3c85feced37b/MDIxNjg1YzAtYTA5OS00YWE2LTkzZWQtOTNkM2E1NWNmOWE1LTIwMjYxMjA4LWIwNzk5NTBlMDQxZWRiNDJkMmY1NGY5ZGI2MDNkMWFiLTIwMjYxMjA4LTE3Nzk5LmpwZw",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal · Paphos",
@@ -1515,7 +1871,8 @@
    "source": "DOM Real Estate",
    "title": "New 2-bedroom apartment in Paphos / Universal",
    "type": "Apartment",
-   "url": "https://dom.com.cy/en/catalog/rent/249948/"
+   "url": "https://dom.com.cy/en/catalog/rent/249948/",
+   "washer": false
   },
   "index:10777551": {
    "active": true,
@@ -1537,6 +1894,7 @@
    "first_seen": "2026-12-17",
    "id": "index:10777551",
    "image": "https://index.cy/wp-content/uploads/2026/10/10777551-2-bedroom-apartment-for-rent-in-kato-paphos-1-768x576.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -1553,7 +1911,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Kato Paphos",
    "type": "Apartment",
-   "url": "https://index.cy/rent/10777551-2-bedroom-apartment-for-rent-in-kato-paphos/"
+   "url": "https://index.cy/rent/10777551-2-bedroom-apartment-for-rent-in-kato-paphos/",
+   "washer": false
   },
   "index:11299298": {
    "active": true,
@@ -1572,6 +1931,7 @@
    "first_seen": "2026-12-17",
    "id": "index:11299298",
    "image": "https://index.cy/wp-content/uploads/2026/10/11299298-2-bedroom-apartment-for-rent-in-paphos-universal-1-768x1024.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Paphos – Universal",
@@ -1588,7 +1948,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Paphos – Universal",
    "type": "Apartment",
-   "url": "https://index.cy/rent/11299298-2-bedroom-apartment-for-rent-in-paphos-universal/"
+   "url": "https://index.cy/rent/11299298-2-bedroom-apartment-for-rent-in-paphos-universal/",
+   "washer": false
   },
   "index:11358421": {
    "active": true,
@@ -1607,6 +1968,7 @@
    "first_seen": "2026-12-17",
    "id": "index:11358421",
    "image": "https://index.cy/wp-content/uploads/2026/10/11358421-1-bedroom-apartment-for-rent-in-kato-paphos-1-768x576.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Kato Paphos",
@@ -1623,7 +1985,8 @@
    "source": "INDEX.cy",
    "title": "1 Bedroom Apartment for Rent in Kato Paphos",
    "type": "Apartment",
-   "url": "https://index.cy/rent/11358421-1-bedroom-apartment-for-rent-in-kato-paphos/"
+   "url": "https://index.cy/rent/11358421-1-bedroom-apartment-for-rent-in-kato-paphos/",
+   "washer": false
   },
   "index:11471131": {
    "active": true,
@@ -1642,6 +2005,7 @@
    "first_seen": "2026-12-17",
    "id": "index:11471131",
    "image": "https://index.cy/wp-content/uploads/2026/10/11471131-2-bedroom-apartment-for-rent-in-paphos-universal-1.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Paphos – Universal",
@@ -1658,7 +2022,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Paphos – Universal",
    "type": "Apartment",
-   "url": "https://index.cy/rent/11471131-2-bedroom-apartment-for-rent-in-paphos-universal/"
+   "url": "https://index.cy/rent/11471131-2-bedroom-apartment-for-rent-in-paphos-universal/",
+   "washer": false
   },
   "index:12112420": {
    "active": true,
@@ -1680,6 +2045,7 @@
    "first_seen": "2026-12-17",
    "id": "index:12112420",
    "image": "https://index.cy/wp-content/uploads/2026/10/12112420-2-bedroom-apartment-for-rent-in-kato-paphos-1-768x431.webp",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Kato Paphos",
@@ -1696,7 +2062,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Kato Paphos",
    "type": "Apartment",
-   "url": "https://index.cy/rent/12112420-2-bedroom-apartment-for-rent-in-kato-paphos/"
+   "url": "https://index.cy/rent/12112420-2-bedroom-apartment-for-rent-in-kato-paphos/",
+   "washer": true
   },
   "index:12779620": {
    "active": true,
@@ -1718,6 +2085,7 @@
    "first_seen": "2026-12-17",
    "id": "index:12779620",
    "image": "https://index.cy/wp-content/uploads/2026/11/12779620-2-bedroom-apartment-for-rent-in-kato-paphos-1-768x431.webp",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Kato Paphos",
@@ -1734,7 +2102,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Kato Paphos",
    "type": "Apartment",
-   "url": "https://index.cy/rent/12779620-2-bedroom-apartment-for-rent-in-kato-paphos/"
+   "url": "https://index.cy/rent/12779620-2-bedroom-apartment-for-rent-in-kato-paphos/",
+   "washer": true
   },
   "index:12788693": {
    "active": true,
@@ -1753,6 +2122,7 @@
    "first_seen": "2026-12-17",
    "id": "index:12788693",
    "image": "https://index.cy/wp-content/uploads/2026/11/12788693-2-bedroom-apartment-for-rent-in-paphos-universal-1-768x512.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Paphos – Universal",
@@ -1769,7 +2139,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Paphos – Universal",
    "type": "Apartment",
-   "url": "https://index.cy/rent/12788693-2-bedroom-apartment-for-rent-in-paphos-universal/"
+   "url": "https://index.cy/rent/12788693-2-bedroom-apartment-for-rent-in-paphos-universal/",
+   "washer": false
   },
   "index:12863475": {
    "active": true,
@@ -1788,6 +2159,7 @@
    "first_seen": "2026-12-17",
    "id": "index:12863475",
    "image": "https://index.cy/wp-content/uploads/2026/11/12863475-2-bedroom-apartment-for-rent-in-paphos-universal-1-768x1366.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Paphos – Universal",
@@ -1804,7 +2176,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Paphos – Universal",
    "type": "Apartment",
-   "url": "https://index.cy/rent/12863475-2-bedroom-apartment-for-rent-in-paphos-universal/"
+   "url": "https://index.cy/rent/12863475-2-bedroom-apartment-for-rent-in-paphos-universal/",
+   "washer": false
   },
   "index:12972041": {
    "active": true,
@@ -1821,6 +2194,7 @@
    "first_seen": "2026-12-17",
    "id": "index:12972041",
    "image": "https://index.cy/wp-content/uploads/2026/12/12972041-2-bedroom-apartment-for-rent-in-kato-paphos-1.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Kato Paphos",
@@ -1837,7 +2211,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Kato Paphos",
    "type": "Apartment",
-   "url": "https://index.cy/rent/12972041-2-bedroom-apartment-for-rent-in-kato-paphos/"
+   "url": "https://index.cy/rent/12972041-2-bedroom-apartment-for-rent-in-kato-paphos/",
+   "washer": false
   },
   "index:12973143": {
    "active": true,
@@ -1853,6 +2228,7 @@
    "first_seen": "2026-12-17",
    "id": "index:12973143",
    "image": "https://index.cy/wp-content/uploads/2026/12/12973143-2-bedroom-apartment-for-rent-in-kato-paphos-1.webp",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Kato Paphos",
@@ -1869,7 +2245,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Kato Paphos",
    "type": "Apartment",
-   "url": "https://index.cy/rent/12973143-2-bedroom-apartment-for-rent-in-kato-paphos/"
+   "url": "https://index.cy/rent/12973143-2-bedroom-apartment-for-rent-in-kato-paphos/",
+   "washer": false
   },
   "index:12986686": {
    "active": true,
@@ -1889,6 +2266,7 @@
    "first_seen": "2026-12-17",
    "id": "index:12986686",
    "image": "https://index.cy/wp-content/uploads/2026/12/12986686-2-bedroom-apartment-for-rent-in-paphos-universal-1-768x576.webp",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Paphos – Universal",
@@ -1906,7 +2284,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Paphos – Universal",
    "type": "Apartment",
-   "url": "https://index.cy/rent/12986686-2-bedroom-apartment-for-rent-in-paphos-universal/"
+   "url": "https://index.cy/rent/12986686-2-bedroom-apartment-for-rent-in-paphos-universal/",
+   "washer": false
   },
   "index:13025441": {
    "active": true,
@@ -1926,6 +2305,7 @@
    "first_seen": "2026-12-17",
    "id": "index:13025441",
    "image": "https://index.cy/wp-content/uploads/2026/12/13025441-2-bedroom-apartment-for-rent-in-kato-paphos-1-768x576.webp",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Kato Paphos",
@@ -1943,7 +2323,8 @@
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Rent in Kato Paphos",
    "type": "Apartment",
-   "url": "https://index.cy/rent/13025441-2-bedroom-apartment-for-rent-in-kato-paphos/"
+   "url": "https://index.cy/rent/13025441-2-bedroom-apartment-for-rent-in-kato-paphos/",
+   "washer": false
   },
   "onlinecyprus:123770": {
    "active": true,
@@ -1965,6 +2346,7 @@
    "first_seen": "2026-12-17",
    "id": "onlinecyprus:123770",
    "image": "https://www.onlinecyprus.com/files/s4/item_123770_244.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Universal Area",
@@ -1980,7 +2362,8 @@
    "source": "OnlineCyprus",
    "title": "Brand new apartment for long term rent",
    "type": "Apartment",
-   "url": "https://www.onlinecyprus.com/brand-new-apartment-for-long-term-rent-o123770.html"
+   "url": "https://www.onlinecyprus.com/brand-new-apartment-for-long-term-rent-o123770.html",
+   "washer": true
   },
   "onlinecyprus:123820": {
    "active": true,
@@ -2002,6 +2385,7 @@
    "first_seen": "2026-12-17",
    "id": "onlinecyprus:123820",
    "image": "https://www.onlinecyprus.com/files/s4/item_123820_341.jpg",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal Area",
@@ -2017,7 +2401,8 @@
    "source": "OnlineCyprus",
    "title": "Brand new luxury apartments in Universal",
    "type": "Apartment",
-   "url": "https://www.onlinecyprus.com/brand-new-luxury-apartments-in-universal-o123820.html"
+   "url": "https://www.onlinecyprus.com/brand-new-luxury-apartments-in-universal-o123820.html",
+   "washer": false
   },
   "onlinecyprus:123853": {
    "active": true,
@@ -2037,6 +2422,7 @@
    "first_seen": "2026-12-17",
    "id": "onlinecyprus:123853",
    "image": "https://www.onlinecyprus.com/files/s4/item_123853_861.jpg",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Universal Area",
@@ -2052,7 +2438,8 @@
    "source": "OnlineCyprus",
    "title": "Furnished 2 bedroom apartment for long term rent",
    "type": "Apartment",
-   "url": "https://www.onlinecyprus.com/furnished-2-bedroom-apartment-for-long-term-rent-o123853.html"
+   "url": "https://www.onlinecyprus.com/furnished-2-bedroom-apartment-for-long-term-rent-o123853.html",
+   "washer": false
   },
   "onlinecyprus:123854": {
    "active": true,
@@ -2074,6 +2461,7 @@
    "first_seen": "2026-12-17",
    "id": "onlinecyprus:123854",
    "image": "https://www.onlinecyprus.com/files/s4/item_123854_567.jpg",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Universal Area",
@@ -2089,7 +2477,8 @@
    "source": "OnlineCyprus",
    "title": "Apartments for long term rent in Universal",
    "type": "Apartment",
-   "url": "https://www.onlinecyprus.com/apartments-for-long-term-rent-in-universal-o123854.html"
+   "url": "https://www.onlinecyprus.com/apartments-for-long-term-rent-in-universal-o123854.html",
+   "washer": false
   },
   "onlinecyprus:124866": {
    "active": true,
@@ -2111,6 +2500,7 @@
    "first_seen": "2026-12-17",
    "id": "onlinecyprus:124866",
    "image": "img/no_image.gif",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal Area",
@@ -2126,7 +2516,8 @@
    "source": "OnlineCyprus",
    "title": "Modern 1 bedroom apartment",
    "type": "Apartment",
-   "url": "https://www.onlinecyprus.com/modern-1-bedroom-apartment-o124866.html"
+   "url": "https://www.onlinecyprus.com/modern-1-bedroom-apartment-o124866.html",
+   "washer": false
   },
   "onlinecyprus:125385": {
    "active": true,
@@ -2149,6 +2540,7 @@
    "first_seen": "2026-12-17",
    "id": "onlinecyprus:125385",
    "image": "https://www.onlinecyprus.com/files/s4/item_125385_540.jpg",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal Area",
@@ -2164,7 +2556,8 @@
    "source": "OnlineCyprus",
    "title": "Furnished 2 bedroom apartment",
    "type": "Apartment",
-   "url": "https://www.onlinecyprus.com/furnished-2-bedroom-apartment-o125385.html"
+   "url": "https://www.onlinecyprus.com/furnished-2-bedroom-apartment-o125385.html",
+   "washer": false
   },
   "onlinecyprus:125389": {
    "active": true,
@@ -2185,6 +2578,7 @@
    "first_seen": "2026-12-17",
    "id": "onlinecyprus:125389",
    "image": "https://www.onlinecyprus.com/files/s4/item_125389_759.jpg",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Universal Area",
@@ -2200,7 +2594,8 @@
    "source": "OnlineCyprus",
    "title": "Furnished 2 bedroom apartment for long term rent",
    "type": "Apartment",
-   "url": "https://www.onlinecyprus.com/furnished-2-bedroom-apartment-for-long-term-rent-o125389.html"
+   "url": "https://www.onlinecyprus.com/furnished-2-bedroom-apartment-for-long-term-rent-o125389.html",
+   "washer": false
   },
   "onlinecyprus:125420": {
    "active": true,
@@ -2222,6 +2617,7 @@
    "first_seen": "2026-12-17",
    "id": "onlinecyprus:125420",
    "image": "https://www.onlinecyprus.com/files/s4/item_125420_167.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal Area",
@@ -2237,7 +2633,8 @@
    "source": "OnlineCyprus",
    "title": "Spacious 2 bedroom apartment",
    "type": "Apartment",
-   "url": "https://www.onlinecyprus.com/spacious-2-bedroom-apartment-o125420.html"
+   "url": "https://www.onlinecyprus.com/spacious-2-bedroom-apartment-o125420.html",
+   "washer": false
   },
   "onlinecyprus:138417": {
    "active": true,
@@ -2259,6 +2656,7 @@
    "first_seen": "2026-12-17",
    "id": "onlinecyprus:138417",
    "image": "https://www.onlinecyprus.com/files/s4/item_138417_441.jpg",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2274,7 +2672,8 @@
    "source": "OnlineCyprus",
    "title": "Lovely 2 bedroom apartment for long term rent",
    "type": "Apartment",
-   "url": "https://www.onlinecyprus.com/lovely-2-bedroom-apartment-for-long-term-rent-o138417.html"
+   "url": "https://www.onlinecyprus.com/lovely-2-bedroom-apartment-for-long-term-rent-o138417.html",
+   "washer": false
   },
   "onlinecyprus:140098": {
    "active": true,
@@ -2297,6 +2696,7 @@
    "first_seen": "2026-12-17",
    "id": "onlinecyprus:140098",
    "image": "https://www.onlinecyprus.com/files/s4/item_140098_708.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2312,7 +2712,8 @@
    "source": "OnlineCyprus",
    "title": "Great 2 bedroom apartment for long term rent",
    "type": "Apartment",
-   "url": "https://www.onlinecyprus.com/great-2-bedroom-apartment-for-long-term-rent-o140098.html"
+   "url": "https://www.onlinecyprus.com/great-2-bedroom-apartment-for-long-term-rent-o140098.html",
+   "washer": true
   },
   "paphosdirect:LT145": {
    "active": true,
@@ -2323,6 +2724,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT145",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt145a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2338,7 +2740,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Neo 1 (available April 2025)",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt145.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt145.html",
+   "washer": false
   },
   "paphosdirect:LT146": {
    "active": true,
@@ -2349,6 +2752,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT146",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt146a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2364,7 +2768,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Neo 2 (available April 2025)",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt146.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt146.html",
+   "washer": false
   },
   "paphosdirect:LT151": {
    "active": true,
@@ -2375,6 +2780,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT151",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt151a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2390,7 +2796,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Dawn",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt151.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt151.html",
+   "washer": true
   },
   "paphosdirect:LT176": {
    "active": true,
@@ -2401,6 +2808,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT176",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt176a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2416,7 +2824,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Dominic (avaiaable April 2026)",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt176.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt176.html",
+   "washer": true
   },
   "paphosdirect:LT179": {
    "active": true,
@@ -2427,6 +2836,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT179",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt179a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Tomb of the Kings",
@@ -2442,7 +2852,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Lincoln",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt179.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt179.html",
+   "washer": false
   },
   "paphosdirect:LT186": {
    "active": true,
@@ -2453,6 +2864,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT186",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt186a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2468,7 +2880,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Harlow (available October 2026)",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt186.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt186.html",
+   "washer": false
   },
   "paphosdirect:LT230": {
    "active": true,
@@ -2479,6 +2892,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT230",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt230a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2494,7 +2908,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Palm",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt230.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt230.html",
+   "washer": true
   },
   "paphosdirect:LT236": {
    "active": true,
@@ -2505,6 +2920,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT236",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt236a.jpg",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2520,7 +2936,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Orange Tree",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt236.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt236.html",
+   "washer": false
   },
   "paphosdirect:LT315": {
    "active": true,
@@ -2531,6 +2948,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT315",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt315a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2546,7 +2964,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Laurie",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt315.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt315.html",
+   "washer": true
   },
   "paphosdirect:LT357": {
    "active": true,
@@ -2557,6 +2976,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT357",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt357a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2572,7 +2992,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Philip",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt357.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt357.html",
+   "washer": true
   },
   "paphosdirect:LT394": {
    "active": true,
@@ -2583,6 +3004,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT394",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt394a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2598,7 +3020,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Vance (available August 2025)",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt394.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt394.html",
+   "washer": true
   },
   "paphosdirect:LT415": {
    "active": true,
@@ -2609,6 +3032,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT415",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt415a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2624,7 +3048,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Austin",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt415.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt415.html",
+   "washer": true
   },
   "paphosdirect:LT416": {
    "active": true,
@@ -2635,6 +3060,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT416",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt416a.jpg",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2650,7 +3076,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Bardy",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt416.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt416.html",
+   "washer": false
   },
   "paphosdirect:LT446": {
    "active": true,
@@ -2661,6 +3088,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT446",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt446a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2676,7 +3104,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Roman",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt446.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt446.html",
+   "washer": false
   },
   "paphosdirect:LT450": {
    "active": true,
@@ -2687,6 +3116,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT450",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt450a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2702,7 +3132,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Aurora",
    "type": "Townhouse",
-   "url": "http://www.paphosdirect.com/fd/rental/lt450.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt450.html",
+   "washer": true
   },
   "paphosdirect:LT452": {
    "active": true,
@@ -2713,6 +3144,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT452",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt452a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2728,7 +3160,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Alicia",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt452.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt452.html",
+   "washer": false
   },
   "paphosdirect:LT454": {
    "active": true,
@@ -2739,6 +3172,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT454",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt454a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2754,7 +3188,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Tina",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt454.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt454.html",
+   "washer": true
   },
   "paphosdirect:LT475": {
    "active": true,
@@ -2765,6 +3200,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT475",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt475a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Tomb of the Kings",
@@ -2780,7 +3216,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Melissa",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt475.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt475.html",
+   "washer": false
   },
   "paphosdirect:LT477": {
    "active": true,
@@ -2802,6 +3239,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT477",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt477a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Universal",
@@ -2817,7 +3255,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Halle (avaialable May 2026)",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt477.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt477.html",
+   "washer": true
   },
   "paphosdirect:LT577": {
    "active": true,
@@ -2828,6 +3267,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT577",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt577a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Tomb of the Kings",
@@ -2843,7 +3283,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Maisie (available March 2026)",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt577.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt577.html",
+   "washer": true
   },
   "paphosdirect:LT607": {
    "active": true,
@@ -2854,6 +3295,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT607",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt607a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2869,7 +3311,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Qinn",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt607.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt607.html",
+   "washer": true
   },
   "paphosdirect:LT654": {
    "active": true,
@@ -2880,6 +3323,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT654",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt654a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2895,7 +3339,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Sacha",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt654.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt654.html",
+   "washer": true
   },
   "paphosdirect:LT683": {
    "active": true,
@@ -2906,6 +3351,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT683",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt683a.JPG",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2921,7 +3367,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Sven",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt683.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt683.html",
+   "washer": true
   },
   "paphosdirect:LT740": {
    "active": true,
@@ -2932,6 +3379,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT740",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt740a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2947,7 +3395,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Mateo",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt740.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt740.html",
+   "washer": true
   },
   "paphosdirect:LT746": {
    "active": true,
@@ -2958,6 +3407,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT746",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt746a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -2973,7 +3423,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Lukas",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt746.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt746.html",
+   "washer": true
   },
   "paphosdirect:LT750": {
    "active": true,
@@ -2984,6 +3435,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT750",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt750a.jpg",
+   "kitchen": false,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Tomb of the kings",
@@ -2999,7 +3451,8 @@
    "source": "Paphos Direct",
    "title": "Townhouse Vera ( Available November 2023)",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt750.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt750.html",
+   "washer": false
   },
   "paphosdirect:LT772": {
    "active": true,
@@ -3010,6 +3463,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT772",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt772a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -3025,7 +3479,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Carla",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt772.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt772.html",
+   "washer": true
   },
   "paphosdirect:LT78": {
    "active": true,
@@ -3036,6 +3491,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT78",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt78a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -3051,7 +3507,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Mason (available April 2026)",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt78.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt78.html",
+   "washer": true
   },
   "paphosdirect:LT789": {
    "active": true,
@@ -3062,6 +3519,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT789",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt789a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -3077,7 +3535,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Samual",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt789.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt789.html",
+   "washer": true
   },
   "paphosdirect:LT790": {
    "active": true,
@@ -3088,6 +3547,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT790",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt229a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -3103,7 +3563,8 @@
    "source": "Paphos Direct",
    "title": "Aprtment Tobuas",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt790.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt790.html",
+   "washer": false
   },
   "paphosdirect:LT791": {
    "active": true,
@@ -3114,6 +3575,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT791",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt791a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -3129,7 +3591,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Agnes",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt791.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt791.html",
+   "washer": true
   },
   "paphosdirect:LT89": {
    "active": true,
@@ -3140,6 +3603,7 @@
    "first_seen": "2026-12-17",
    "id": "paphosdirect:LT89",
    "image": "http://www.paphosdirect.com/fd/rental/images/lt78a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Kato Paphos",
@@ -3155,7 +3619,8 @@
    "source": "Paphos Direct",
    "title": "Apartment Woody (available May 2026)",
    "type": "Apartment",
-   "url": "http://www.paphosdirect.com/fd/rental/lt89.html"
+   "url": "http://www.paphosdirect.com/fd/rental/lt89.html",
+   "washer": true
   },
   "pltpr:25109": {
    "active": true,
@@ -3183,6 +3648,7 @@
    "first_seen": "2026-12-17",
    "id": "pltpr:25109",
    "image": "https://paphoslongtermpropertyrentals.com/wp-content/uploads/2026/12/2-Bedroom-Apartment-for-Long-Term-Rent-on-Tomb-of-The-Kings-Paphos-Cyprus-12-584x438.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "long-term",
    "location": "Property Rentals in Kato Paphos, Property Rentals in Paphos 2 Bedroom Apartment – Tomb of the Kings",
@@ -3199,7 +3665,8 @@
    "source": "Paphos Long Term Property Rentals",
    "title": "2 Bedroom Apartment – Tomb of the Kings",
    "type": "Apartments for rent in Paphos",
-   "url": "https://paphoslongtermpropertyrentals.com/property/2-bedroom-apartment-tomb-of-the-kings/"
+   "url": "https://paphoslongtermpropertyrentals.com/property/2-bedroom-apartment-tomb-of-the-kings/",
+   "washer": false
   },
   "unique:4815": {
    "active": true,
@@ -3260,6 +3727,7 @@
    "first_seen": "2026-12-17",
    "id": "unique:4815",
    "image": "https://estbd.io/1:c39ae835/4815/w=1200,h=630,f=cover/6a87ed6fe887c.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lastmod": "2026-08-21T06:19:14+00:00",
    "lease": "long-term",
@@ -3277,7 +3745,8 @@
    "source": "Unique Cyprus Homes",
    "title": "Long term rent 2 bedroom Modern Furnished Apartment with Sea View Tomb of the kings",
    "type": "Apartment",
-   "url": "https://uniquecyprushomes.com/property/4815/long-term-rent-2-bedroom-modern-furnished-apartment-with-sea-view-tomb-of-the-kings/"
+   "url": "https://uniquecyprushomes.com/property/4815/long-term-rent-2-bedroom-modern-furnished-apartment-with-sea-view-tomb-of-the-kings/",
+   "washer": false
   },
   "unique:4899": {
    "active": true,
@@ -3331,6 +3800,7 @@
    "first_seen": "2026-12-17",
    "id": "unique:4899",
    "image": "https://estbd.io/1:c39ae835/4899/w=1200,h=630,f=cover/6b112d3d4f81a.jpg",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lastmod": "2026-12-03T08:50:12+00:00",
    "lease": "long-term",
@@ -3348,7 +3818,8 @@
    "source": "Unique Cyprus Homes",
    "title": "2-Bedroom Ground-Floor Apartment for Rent in Universal, Paphos",
    "type": "Apartment",
-   "url": "https://uniquecyprushomes.com/property/4899/2-bedroom-ground-floor-apartment-for-rent-in-universal-paphos/"
+   "url": "https://uniquecyprushomes.com/property/4899/2-bedroom-ground-floor-apartment-for-rent-in-universal-paphos/",
+   "washer": true
   },
   "zyprus:43257": {
    "active": true,
@@ -3384,6 +3855,7 @@
    "first_seen": "2026-12-17",
    "id": "zyprus:43257",
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-flat-rent-universal-kato-paphos-paphos-43257-869167.jpg?itok=oJ8zv_VJ",
+   "kitchen": true,
    "last_seen": "2026-12-17",
    "lease": "unknown",
    "location": "Universal, Kato Paphos, Paphos",
@@ -3399,7 +3871,8 @@
    "source": "Zyprus",
    "title": "1 Bedroom Flat For Rent",
    "type": "Flat",
-   "url": "https://www.zyprus.com/property/43257/1-bedrooms-apartment-flat-in-universal-kato-paphos-paphos"
+   "url": "https://www.zyprus.com/property/43257/1-bedrooms-apartment-flat-in-universal-kato-paphos-paphos",
+   "washer": false
   }
  },
  "runs": [
@@ -3646,11 +4119,87 @@
      "status": "ok"
     }
    }
+  },
+  {
+   "date": "2026-12-17",
+   "new": [
+    "buyrent:661047",
+    "buyrent:329229",
+    "buyrent:398962",
+    "buyrent:172451",
+    "buyrent:191638",
+    "buyrent:582908"
+   ],
+   "price_changes": [],
+   "removed": [],
+   "sources": {
+    "BuyRent": {
+     "found": 57,
+     "matched": 40,
+     "status": "ok"
+    },
+    "Chris Michael": {
+     "found": 12,
+     "matched": 0,
+     "status": "ok"
+    },
+    "Cyprus Properties": {
+     "found": 140,
+     "matched": 1,
+     "status": "ok"
+    },
+    "Cyprus101": {
+     "found": 2,
+     "matched": 1,
+     "status": "ok"
+    },
+    "DOM Real Estate": {
+     "found": 49,
+     "matched": 13,
+     "status": "ok"
+    },
+    "INDEX.cy": {
+     "found": 27,
+     "matched": 12,
+     "status": "ok"
+    },
+    "OnlineCyprus": {
+     "found": 21,
+     "matched": 10,
+     "status": "ok"
+    },
+    "Paphos Direct": {
+     "found": 659,
+     "matched": 32,
+     "status": "ok"
+    },
+    "Paphos Long Term Property Rentals": {
+     "found": 25,
+     "matched": 1,
+     "status": "ok"
+    },
+    "The Property Shop Paphos": {
+     "found": 2,
+     "matched": 0,
+     "status": "ok"
+    },
+    "Unique Cyprus Homes": {
+     "found": 7,
+     "matched": 2,
+     "status": "ok"
+    },
+    "Zyprus": {
+     "found": 23,
+     "matched": 1,
+     "status": "ok"
+    }
+   }
   }
  ],
  "skipped_sites": {
-  "airbnb.com": "Monthly holiday stays, not 12-month lets, and Airbnb forbids scraping.",
+  "airbnb.com": "Forbids scraping; the Short stays tab links to a pre-filled search instead.",
   "bazaraki.com": "Blocks automated visitors with a Cloudflare 'verify you are human' check.",
+  "booking.com": "Forbids scraping; the Short stays tab links to a pre-filled search instead.",
   "buysellcyprus.com": "Refuses automated requests from GitHub's servers (HTTP 403), so it is turned off. Parser kept in scraper/sources/buysell.py.",
   "foxrealty.com.cy": "Says automated copying of the site is not permitted (and refuses requests).",
   "home.cy": "Its terms forbid scrapers without written permission, and it rate-limits automated visitors.",
@@ -3658,5 +4207,5 @@
   "remax.com.cy": "Listings only load through JavaScript in a browser, so a plain search can't read them.",
   "spitogatos.gr / spitogatos.com.cy": "Refuses requests from GitHub's servers (HTTP 403)."
  },
- "updated": "2026-12-17T03:36+00:00"
+ "updated": "2026-12-17T05:01+00:00"
 }
