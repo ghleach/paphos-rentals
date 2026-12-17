@@ -12,6 +12,958 @@
   "pool": "communal pool preferred"
  },
  "listings": {
+  "buyrent:101920": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 9\nAll 9 photos\n€1,200\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-101920\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n2 bathrooms\n88 m² covered\nGround floor\nDescription\nFully furnished 2-bedroom apartment of 88 m² in Universal, Paphos. Built in 2010, ground floor, energy class B. Uncovered parking, air conditioning in all rooms. Pets are allowed. Includes pool, garden and balcony.\nFeatures\nBuilt 2010\nFully furnished\nUncovered parking\nPool\nGarden\nBalcony / veranda\nProperty facts\nBuilt\n2010\nAir conditioning\nFull, all rooms\nEnergy\nB\nPets\nPets allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 8 Oct 2024. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:101920",
+   "image": "https://buyrent.com.cy/storage/26241/conversions/br-101920-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 1200,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1200
+    }
+   ],
+   "size_m2": 88,
+   "snippet": "EPC B",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-101920"
+  },
+  "buyrent:113751": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€1,500\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 94 ••••••\nShow number\nRef. BR-113751\n2-bedroom apartment to rent in Tombs Of the Kings\nTombs Of the Kings, Paphos\n2 bedrooms\n1 bathroom\n60 m² covered\nFloor 1\nDescription\nFully furnished 2-bedroom apartment of 60 m² in Tombs Of the Kings, Paphos. Built in 2007, 1st floor. Uncovered parking, air conditioning in all rooms. Pets are allowed. Includes pool and balcony.\nFeatures\nBuilt 2007\nFully furnished\nUncovered parking\nPool\nBalcony / veranda\nProperty facts\nBuilt\n2007\nAir conditioning\nFull, all rooms\nPets\nPets allowed\nPostal code\n8016\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 21 May 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:113751",
+   "image": "https://buyrent.com.cy/storage/19272/conversions/br-113751-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Tombs Of the Kings, Paphos",
+   "pool": "yes",
+   "price_eur": 1500,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1500
+    }
+   ],
+   "size_m2": 60,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Tombs Of the Kings, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-113751"
+  },
+  "buyrent:219994": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 5\nAll 5 photos\n€1,200\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 97 ••••••\nShow number\nRef. BR-219994\n1-bedroom apartment to rent in Tombs Of the Kings\nTombs Of the Kings, Paphos\n1 bedroom\n1 bathroom\n50 m² covered\nFloor 2\nDescription\nFully furnished 1-bedroom apartment of 50 m² in Tombs Of the Kings, Paphos. Built in 2021, 2nd floor, energy class A. Covered parking, air conditioning in all rooms. Includes pool, elevator and balcony.\nFeatures\nBuilt 2021\nFully furnished\nCovered parking\nPool\nElevator\nBalcony / veranda\nProperty facts\nBuilt\n2021\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets not allowed\nPostal code\n8046\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 25 May 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:219994",
+   "image": "https://buyrent.com.cy/storage/19156/conversions/br-219994-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Tombs Of the Kings, Paphos",
+   "pool": "yes",
+   "price_eur": 1200,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1200
+    }
+   ],
+   "size_m2": 50,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Tombs Of the Kings, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-219994"
+  },
+  "buyrent:226390": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€1,650\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 95 ••••••\nShow number\nRef. BR-226390\n1-bedroom apartment to rent in Universal\nUniversal, Paphos\n1 bedroom\n1 bathroom\n60 m² covered\nFloor 1\nDescription\nFully furnished 1-bedroom apartment of 60 m² in Universal, Paphos. Built in 2008, 1st floor, energy certificate in progress. Uncovered parking, air conditioning in all rooms. Includes pool and balcony.\nFeatures\nBuilt 2008\nFully furnished\nUncovered parking\nPool\nBalcony / veranda\nProperty facts\nBuilt\n2008\nAir conditioning\nFull, all rooms\nEnergy\nIn progress\nPets\nPets not allowed\nPostal code\n8049\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 30 Apr 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:226390",
+   "image": "https://buyrent.com.cy/storage/4649/conversions/br-226390-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 1650,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1650
+    }
+   ],
+   "size_m2": 60,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-226390"
+  },
+  "buyrent:241257": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€1,000\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 95 ••••••\nShow number\nRef. BR-241257\n2-bedroom maisonette to rent in Kato Paphos\nKato Paphos, Paphos\n2 bedrooms\n2 bathrooms\n150 m² covered\n80 m² plot\nDescription\nUnfurnished 2-bedroom maisonette of 150 m² in Kato Paphos, Paphos. Built in 2000, energy class A. Uncovered parking. Pets are allowed. Includes garden.\nFeatures\nBuilt 2000\nUnfurnished\nGarden\nProperty facts\nBuilt\n2000\nParking\nUncovered parking\nEnergy\nA\nPets\nPets allowed\nPostal code\n8046\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 17 Jan 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:241257",
+   "image": "https://buyrent.com.cy/storage/9596/conversions/br-241257-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "none",
+   "price_eur": 1000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1000
+    }
+   ],
+   "size_m2": 150,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Maisonette in Kato Paphos, Paphos",
+   "type": "Maisonette",
+   "url": "https://buyrent.com.cy/property/for-rent-maisonette-kato-paphos-br-241257"
+  },
+  "buyrent:241822": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€1,300\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-241822\n2-bedroom maisonette to rent in Universal\nUniversal, Paphos\n2 bedrooms\n2 bathrooms\n110 m² covered\n110 m² plot\nDescription\nFully furnished 2-bedroom maisonette of 110 m² in Universal, Paphos. Built in 2018. Covered parking, air conditioning in all rooms. Pets are allowed. Includes pool, garden, balcony and storage room.\nFeatures\nBuilt 2018\nFully furnished\nPool\nGarden\nBalcony / veranda\nStorage room\nProperty facts\nBuilt\n2018\nParking\nCovered parking\nAir conditioning\nFull, all rooms\nPets\nPets allowed\nPostal code\n8036\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 14 May 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:241822",
+   "image": "https://buyrent.com.cy/storage/3980/conversions/br-241822-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 1300,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1300
+    }
+   ],
+   "size_m2": 110,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Maisonette in Universal, Paphos",
+   "type": "Maisonette",
+   "url": "https://buyrent.com.cy/property/for-rent-maisonette-universal-br-241822"
+  },
+  "buyrent:253758": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 9\nAll 9 photos\n€980\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-253758\n1-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n1 bedroom\n1 bathroom\n50 m² covered\nFloor 1\nDescription\nFully furnished 1-bedroom apartment of 50 m² in Kato Paphos, Paphos. 1st floor. Covered parking, air conditioning in all rooms. Includes pool and balcony.\nFeatures\nFully furnished\nCovered parking\nPool\nBalcony / veranda\nProperty facts\nAir conditioning\nFull, all rooms\nPostal code\n8048\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 18 Mar 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:253758",
+   "image": "https://buyrent.com.cy/storage/6750/conversions/br-253758-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "yes",
+   "price_eur": 980,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 980
+    }
+   ],
+   "size_m2": 50,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-253758"
+  },
+  "buyrent:292177": {
+   "active": true,
+   "area": "Universal",
+   "baths": null,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€800\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-292177\n1-bedroom apartment to rent in Universal\nUniversal, Paphos\n1 bedroom\n54 m² covered\nFloor 2\nDescription\nFully furnished 1-bedroom apartment of 54 m² in Universal, Paphos. 2nd floor, energy class B. Uncovered parking, air conditioning in all rooms. Pets are allowed. Includes pool, elevator and balcony.\nFeatures\nFully furnished\nUncovered parking\nPool\nElevator\nBalcony / veranda\nProperty facts\nAir conditioning\nFull, all rooms\nEnergy\nB\nPets\nPets allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 16 Dec 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:292177",
+   "image": "https://buyrent.com.cy/storage/10985/conversions/br-292177-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 800,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 800
+    }
+   ],
+   "size_m2": 54,
+   "snippet": "EPC B",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-292177"
+  },
+  "buyrent:292459": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€650\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-292459\n1-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n1 bedroom\n1 bathroom\n61 m² covered\nFloor 3\nDescription\nSemi-furnished 1-bedroom apartment of 61 m² in Kato Paphos, Paphos. Built in 2013, 3rd floor, energy class C. Covered parking. Includes pool, elevator and balcony.\nFeatures\nBuilt 2013\nSemi-furnished\nCovered parking\nPool\nElevator\nBalcony / veranda\nProperty facts\nBuilt\n2013\nAir conditioning\nNone\nEnergy\nC\nPets\nPets not allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 14 Mar 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:292459",
+   "image": "https://buyrent.com.cy/storage/6936/conversions/br-292459-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "yes",
+   "price_eur": 650,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 650
+    }
+   ],
+   "size_m2": 61,
+   "snippet": "EPC C",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-292459"
+  },
+  "buyrent:340479": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 2,
+   "description": "1\n/ 9\nAll 9 photos\n€1,250\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-340479\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n1 bathroom\n100 m² covered\nGround floor\nDescription\nFully furnished 2-bedroom apartment of 100 m² in Universal, Paphos. Built in 2000, ground floor, energy class A. Uncovered parking, air conditioning in all rooms. Includes pool and garden.\nFeatures\nBuilt 2000\nFully furnished\nUncovered parking\nPool\nGarden\nProperty facts\nBuilt\n2000\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets not allowed\nPostal code\n8036\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 13 Apr 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:340479",
+   "image": "https://buyrent.com.cy/storage/5541/conversions/br-340479-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 1250,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1250
+    }
+   ],
+   "size_m2": 100,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-340479"
+  },
+  "buyrent:407811": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 4\nAll 4 photos\n€950\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 97 ••••••\nShow number\nRef. BR-407811\n1-bedroom apartment to rent in Universal\nUniversal, Paphos\n1 bedroom\n1 bathroom\n60 m² covered\nGround floor\nDescription\nFully furnished 1-bedroom apartment of 60 m² in Universal, Paphos. Built in 2011, ground floor, energy class B+. Uncovered parking, air conditioning in all rooms. Includes pool and garden.\nFeatures\nBuilt 2011\nFully furnished\nUncovered parking\nPool\nGarden\nProperty facts\nBuilt\n2011\nAir conditioning\nFull, all rooms\nEnergy\nB+\nPets\nPets not allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 16 Jul 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:407811",
+   "image": "https://buyrent.com.cy/storage/17277/conversions/br-407811-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 950,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 950
+    }
+   ],
+   "size_m2": 60,
+   "snippet": "EPC B+",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-407811"
+  },
+  "buyrent:413280": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 2,
+   "description": "1\n/ 4\nAll 4 photos\n€1,100\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-413280\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n1 bathroom\n86 m² covered\nDescription\nFully furnished 2-bedroom apartment of 86 m² in Universal, Paphos. Energy class C. Covered parking, air conditioning in all rooms. Includes pool and balcony.\nFeatures\nFully furnished\nCovered parking\nPool\nBalcony / veranda\nProperty facts\nAir conditioning\nFull, all rooms\nEnergy\nC\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 4 Feb 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:413280",
+   "image": "https://buyrent.com.cy/storage/8807/conversions/br-413280-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 1100,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1100
+    }
+   ],
+   "size_m2": 86,
+   "snippet": "EPC C",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-413280"
+  },
+  "buyrent:420236": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 5\nAll 5 photos\n€1,200\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 97 ••••••\nShow number\nRef. BR-420236\n2-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n2 bedrooms\n2 bathrooms\n80 m² covered\nFloor 1\nDescription\nFully furnished 2-bedroom apartment of 80 m² in Kato Paphos, Paphos. Built in 2018, 1st floor, energy class A. Uncovered parking, air conditioning in all rooms. Pets are allowed. Includes balcony.\nFeatures\nBuilt 2018\nFully furnished\nUncovered parking\nBalcony / veranda\nProperty facts\nBuilt\n2018\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets allowed\nPostal code\n8041\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 15 Apr 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:420236",
+   "image": "https://buyrent.com.cy/storage/20484/conversions/br-420236-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "none",
+   "price_eur": 1200,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1200
+    }
+   ],
+   "size_m2": 80,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-420236"
+  },
+  "buyrent:491485": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 5\nAll 5 photos\n€2,000\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-491485\n2-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n2 bedrooms\n2 bathrooms\n100 m² covered\nFloor 2\nDescription\nFully furnished 2-bedroom apartment of 100 m² in Kato Paphos, Paphos. Built in 2026, 2nd floor, energy class B. Uncovered parking, air conditioning in all rooms. Pets are allowed.\nFeatures\nBuilt 2026\nFully furnished\nUncovered parking\nProperty facts\nBuilt\n2026\nAir conditioning\nFull, all rooms\nEnergy\nB\nPets\nPets allowed\nPostal code\n8036\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 15 Jan 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:491485",
+   "image": "https://buyrent.com.cy/storage/23329/conversions/br-491485-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "none",
+   "price_eur": 2000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2000
+    }
+   ],
+   "size_m2": 100,
+   "snippet": "EPC B",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-491485"
+  },
+  "buyrent:510279": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€1,900\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 97 ••••••\nShow number\nRef. BR-510279\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n2 bathrooms\n92 m² covered\nFloor 1\nDescription\nFully furnished 2-bedroom apartment of 92 m² in Universal, Paphos. Built in 2026, 1st floor, energy class A. Covered parking, air conditioning in all rooms. Includes elevator, alarm system, fireplace, balcony and storage room.\nFeatures\nBuilt 2026\nFully furnished\nCovered parking\nElevator\nAlarm system\nFireplace\nBalcony / veranda\nStorage room\nProperty facts\nBuilt\n2026\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets not allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 7 Jun 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:510279",
+   "image": "https://buyrent.com.cy/storage/2822/conversions/br-510279-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "none",
+   "price_eur": 1900,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1900
+    }
+   ],
+   "size_m2": 92,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-510279"
+  },
+  "buyrent:537253": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€2,350\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-537253\n2-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n2 bedrooms\n2 bathrooms\n86 m² covered\nFloor 2\nDescription\nFully furnished 2-bedroom apartment of 86 m² in Kato Paphos, Paphos. Built in 2010, 2nd floor, energy class A. Uncovered parking, air conditioning in all rooms. Includes balcony.\nFeatures\nBuilt 2010\nFully furnished\nUncovered parking\nBalcony / veranda\nProperty facts\nBuilt\n2010\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets not allowed\nPostal code\n8042\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 5 Jan 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:537253",
+   "image": "https://buyrent.com.cy/storage/10176/conversions/br-537253-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "none",
+   "price_eur": 2350,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2350
+    }
+   ],
+   "size_m2": 86,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-537253"
+  },
+  "buyrent:555678": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 9\nAll 9 photos\n€960\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-555678\n1-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n1 bedroom\n1 bathroom\n68 m² covered\nFloor 1\nDescription\nFully furnished 1-bedroom apartment of 68 m² in Kato Paphos, Paphos. Built in 2020, 1st floor. Uncovered parking, air conditioning in all rooms. Includes balcony.\nFeatures\nBuilt 2020\nFully furnished\nUncovered parking\nBalcony / veranda\nProperty facts\nBuilt\n2020\nAir conditioning\nFull, all rooms\nPets\nPets not allowed\nPostal code\n8041\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 30 May 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:555678",
+   "image": "https://buyrent.com.cy/storage/18956/conversions/br-555678-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "none",
+   "price_eur": 960,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 960
+    }
+   ],
+   "size_m2": 68,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-555678"
+  },
+  "buyrent:577436": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€2,000\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 94 ••••••\nShow number\nRef. BR-577436\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n2 bathrooms\n85 m² covered\nFloor 3\nDescription\n2-bedroom apartment of 85 m² in Universal, Paphos. Built in 2026, 3rd floor, energy class A. Covered parking, air conditioning in all rooms. Includes pool, garden, elevator, alarm system and balcony.\nFeatures\nBuilt 2026\nCovered parking\nPool\nGarden\nElevator\nAlarm system\nBalcony / veranda\nProperty facts\nBuilt\n2026\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets not allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 15 Mar 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:577436",
+   "image": "https://buyrent.com.cy/storage/21524/conversions/br-577436-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 2000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2000
+    }
+   ],
+   "size_m2": 85,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-577436"
+  },
+  "buyrent:622196": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€1,400\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 94 ••••••\nShow number\nRef. BR-622196\n2-bedroom maisonette to rent in Tombs Of the Kings\nTombs Of the Kings, Paphos\n2 bedrooms\n2 bathrooms\n100 m² covered\n100 m² plot\nDescription\nFully furnished 2-bedroom maisonette of 100 m² in Tombs Of the Kings, Paphos. Built in 2007. Uncovered parking, air conditioning in all rooms. Pets are allowed. Includes pool, garden, fireplace and balcony.\nFeatures\nBuilt 2007\nFully furnished\nPool\nGarden\nFireplace\nBalcony / veranda\nProperty facts\nBuilt\n2007\nParking\nUncovered parking\nAir conditioning\nFull, all rooms\nPets\nPets allowed\nPostal code\n8016\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 25 Aug 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:622196",
+   "image": "https://buyrent.com.cy/storage/15683/conversions/br-622196-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Tombs Of the Kings, Paphos",
+   "pool": "yes",
+   "price_eur": 1400,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1400
+    }
+   ],
+   "size_m2": 100,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Maisonette in Tombs Of the Kings, Paphos",
+   "type": "Maisonette",
+   "url": "https://buyrent.com.cy/property/for-rent-maisonette-tombs-of-the-kings-br-622196"
+  },
+  "buyrent:650919": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€2,000\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-650919\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n2 bathrooms\n120 m² covered\nFloor 1\nDescription\nFully furnished 2-bedroom apartment of 120 m² in Universal, Paphos. Built in 2026, 1st floor, energy class A. Uncovered parking, air conditioning in all rooms. Pets are allowed. Includes storage room.\nFeatures\nBuilt 2026\nFully furnished\nUncovered parking\nStorage room\nProperty facts\nBuilt\n2026\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 8 Mar 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:650919",
+   "image": "https://buyrent.com.cy/storage/7225/conversions/br-650919-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "none",
+   "price_eur": 2000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2000
+    }
+   ],
+   "size_m2": 120,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-650919"
+  },
+  "buyrent:666743": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€1,400\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-666743\n1-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n1 bedroom\n1 bathroom\n75 m² covered\nGround floor\nDescription\nFully furnished 1-bedroom apartment of 75 m² in Kato Paphos, Paphos. Built in 2023, ground floor, energy class A. Covered parking, air conditioning in all rooms. Pets are allowed. Includes pool.\nFeatures\nBuilt 2023\nFully furnished\nCovered parking\nPool\nProperty facts\nBuilt\n2023\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets allowed\nPostal code\n8049\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 30 Aug 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:666743",
+   "image": "https://buyrent.com.cy/storage/15482/conversions/br-666743-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "yes",
+   "price_eur": 1400,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1400
+    }
+   ],
+   "size_m2": 75,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-666743"
+  },
+  "buyrent:713227": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€1,000\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-713227\n1-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n1 bedroom\n1 bathroom\n50 m² covered\nFloor 2\nDescription\nFully furnished 1-bedroom apartment of 50 m² in Kato Paphos, Paphos. Built in 2008, 2nd floor, energy class A. Uncovered parking, air conditioning in all rooms. Includes pool, elevator and balcony.\nFeatures\nBuilt 2008\nFully furnished\nUncovered parking\nPool\nElevator\nBalcony / veranda\nProperty facts\nBuilt\n2008\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets not allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 7 Jan 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:713227",
+   "image": "https://buyrent.com.cy/storage/10084/conversions/br-713227-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "yes",
+   "price_eur": 1000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1000
+    }
+   ],
+   "size_m2": 50,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-713227"
+  },
+  "buyrent:750132": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€2,000\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-750132\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n2 bathrooms\n90 m² covered\nFloor 2\nDescription\nFully furnished 2-bedroom apartment of 90 m² in Universal, Paphos. Built in 2026, 2nd floor, energy class A. Covered parking, air conditioning in all rooms. Pets are allowed. Includes pool, garden, alarm system, elevator and balcony.\nFeatures\nBuilt 2026\nFully furnished\nCovered parking\nPool\nGarden\nAlarm system\nElevator\nBalcony / veranda\nProperty facts\nBuilt\n2026\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets allowed\nPostal code\n8036\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 16 Jul 2024. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:750132",
+   "image": "https://buyrent.com.cy/storage/28250/conversions/br-750132-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 2000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2000
+    }
+   ],
+   "size_m2": 90,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-750132"
+  },
+  "buyrent:823618": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 9\nAll 9 photos\n€1,350\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-823618\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n2 bathrooms\n80 m² covered\nGround floor\nDescription\nSemi-furnished 2-bedroom apartment of 80 m² in Universal, Paphos. Built in 2008, ground floor, energy class B. Uncovered parking, air conditioning in all rooms. Pets are allowed. Includes balcony.\nFeatures\nBuilt 2008\nSemi-furnished\nUncovered parking\nBalcony / veranda\nProperty facts\nBuilt\n2008\nAir conditioning\nFull, all rooms\nEnergy\nB\nPets\nPets allowed\nPostal code\n8047\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 17 Jan 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:823618",
+   "image": "https://buyrent.com.cy/storage/23260/conversions/br-823618-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "none",
+   "price_eur": 1350,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1350
+    }
+   ],
+   "size_m2": 80,
+   "snippet": "EPC B",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-823618"
+  },
+  "buyrent:825836": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€1,150\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-825836\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n1 bathroom\n80 m² covered\nFloor 1\nDescription\nFully furnished 2-bedroom apartment of 80 m² in Universal, Paphos. Built in 2010, 1st floor. Uncovered parking, air conditioning in all rooms. Includes pool, garden and balcony.\nFeatures\nBuilt 2010\nFully furnished\nUncovered parking\nPool\nGarden\nBalcony / veranda\nProperty facts\nBuilt\n2010\nAir conditioning\nFull, all rooms\nPets\nPets not allowed\nPostal code\n8036\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 23 Sep 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:825836",
+   "image": "https://buyrent.com.cy/storage/14444/conversions/br-825836-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 1150,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1150
+    }
+   ],
+   "size_m2": 80,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-825836"
+  },
+  "buyrent:831124": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€1,000\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-831124\n1-bedroom apartment to rent in Universal\nUniversal, Paphos\n1 bedroom\n1 bathroom\n55 m² covered\nGround floor\nDescription\nFully furnished 1-bedroom apartment of 55 m² in Universal, Paphos. Built in 2000, ground floor, energy class A. Uncovered parking, air conditioning in all rooms. Pets are allowed. Includes pool, garden and balcony.\nFeatures\nBuilt 2000\nFully furnished\nUncovered parking\nPool\nGarden\nBalcony / veranda\nProperty facts\nBuilt\n2000\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 7 Mar 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:831124",
+   "image": "https://buyrent.com.cy/storage/21799/conversions/br-831124-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 1000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1000
+    }
+   ],
+   "size_m2": 55,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-831124"
+  },
+  "buyrent:835324": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 9\nAll 9 photos\n€970\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-835324\n1-bedroom apartment to rent in Tombs Of the Kings\nTombs Of the Kings, Paphos\n1 bedroom\n1 bathroom\n40 m² covered\nGround floor\nDescription\nFully furnished 1-bedroom apartment of 40 m² in Tombs Of the Kings, Paphos. Ground floor. Uncovered parking, air conditioning in all rooms. Includes pool and garden.\nFeatures\nFully furnished\nUncovered parking\nPool\nGarden\nProperty facts\nAir conditioning\nFull, all rooms\nPostal code\n8015\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 9 Jun 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:835324",
+   "image": "https://buyrent.com.cy/storage/2698/conversions/br-835324-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Tombs Of the Kings, Paphos",
+   "pool": "yes",
+   "price_eur": 970,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 970
+    }
+   ],
+   "size_m2": 40,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Tombs Of the Kings, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-tombs-of-the-kings-br-835324"
+  },
+  "buyrent:857560": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 8\nAll 8 photos\n€1,250\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 97 ••••••\nShow number\nRef. BR-857560\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n2 bathrooms\n87 m² covered\nFloor 1\nDescription\nFully furnished 2-bedroom apartment of 87 m² in Universal, Paphos. Built in 2014, 1st floor, energy class B+. Uncovered parking, air conditioning in all rooms. Includes pool, garden, elevator and balcony.\nFeatures\nBuilt 2014\nFully furnished\nUncovered parking\nPool\nGarden\nElevator\nBalcony / veranda\nProperty facts\nBuilt\n2014\nAir conditioning\nFull, all rooms\nEnergy\nB+\nPets\nPets not allowed\nPostal code\n8036\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 21 Jan 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:857560",
+   "image": "https://buyrent.com.cy/storage/23119/conversions/br-857560-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "yes",
+   "price_eur": 1250,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1250
+    }
+   ],
+   "size_m2": 87,
+   "snippet": "EPC B+",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-857560"
+  },
+  "buyrent:889574": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 2,
+   "description": "1\n/ 9\nAll 9 photos\n€1,500\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-889574\n2-bedroom apartment to rent in Universal\nUniversal, Paphos\n2 bedrooms\n1 bathroom\n80 m² covered\nFloor 1\nDescription\nFully furnished 2-bedroom apartment of 80 m² in Universal, Paphos. 1st floor, energy class C. Uncovered parking, air conditioning in all rooms. Pets are allowed.\nFeatures\nFully furnished\nUncovered parking\nProperty facts\nAir conditioning\nFull, all rooms\nEnergy\nC\nPets\nPets allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 7 Aug 2024. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:889574",
+   "image": "https://buyrent.com.cy/storage/27695/conversions/br-889574-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Universal, Paphos",
+   "pool": "none",
+   "price_eur": 1500,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1500
+    }
+   ],
+   "size_m2": 80,
+   "snippet": "EPC C",
+   "source": "BuyRent",
+   "title": "Apartment in Universal, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-universal-br-889574"
+  },
+  "buyrent:915378": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€1,300\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 94 ••••••\nShow number\nRef. BR-915378\n1-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n1 bedroom\n1 bathroom\n50 m² covered\nFloor 2\nDescription\nFully furnished 1-bedroom apartment of 50 m² in Kato Paphos, Paphos. Built in 2026, 2nd floor, energy class A. Covered parking, air conditioning in all rooms. Includes pool and elevator.\nFeatures\nBuilt 2026\nFully furnished\nCovered parking\nPool\nElevator\nProperty facts\nBuilt\n2026\nAir conditioning\nFull, all rooms\nEnergy\nA\nPostal code\n8046\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 13 Oct 2024. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:915378",
+   "image": "https://buyrent.com.cy/storage/26097/conversions/br-915378-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "yes",
+   "price_eur": 1300,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1300
+    }
+   ],
+   "size_m2": 50,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-915378"
+  },
+  "buyrent:921290": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€1,000\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 96 ••••••\nShow number\nRef. BR-921290\n2-bedroom maisonette to rent in Tombs Of the Kings\nTombs Of the Kings, Paphos\n2 bedrooms\n2 bathrooms\n95 m² covered\nDescription\nFully furnished 2-bedroom maisonette of 95 m² in Tombs Of the Kings, Paphos. Built in 2014, energy class A. Uncovered parking, air conditioning in all rooms. Pets are allowed.\nFeatures\nBuilt 2014\nFully furnished\nUncovered parking\nProperty facts\nBuilt\n2014\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets allowed\nPostal code\n8016\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 29 Jun 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:921290",
+   "image": "https://buyrent.com.cy/storage/1652/conversions/br-921290-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Tombs Of the Kings, Paphos",
+   "pool": "none",
+   "price_eur": 1000,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1000
+    }
+   ],
+   "size_m2": 95,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Maisonette in Tombs Of the Kings, Paphos",
+   "type": "Maisonette",
+   "url": "https://buyrent.com.cy/property/for-rent-maisonette-tombs-of-the-kings-br-921290"
+  },
+  "buyrent:969076": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 2,
+   "description": "1\n/ 6\nAll 6 photos\n€1,600\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-969076\n2-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n2 bedrooms\n1 bathroom\n90 m² covered\nFloor 3\nDescription\nFully furnished 2-bedroom apartment of 90 m² in Kato Paphos, Paphos. 3rd floor. Covered parking, air conditioning in all rooms. Includes pool, elevator and balcony.\nFeatures\nFully furnished\nCovered parking\nPool\nElevator\nBalcony / veranda\nProperty facts\nAir conditioning\nFull, all rooms\nPets\nPets not allowed\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 28 Aug 2024. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:969076",
+   "image": "https://buyrent.com.cy/storage/27194/conversions/br-969076-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "yes",
+   "price_eur": 1600,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1600
+    }
+   ],
+   "size_m2": 90,
+   "snippet": "",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-969076"
+  },
+  "buyrent:977419": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 2,
+   "description": "1\n/ 10\nAll 10 photos\n€1,150\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 94 ••••••\nShow number\nRef. BR-977419\n2-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n2 bedrooms\n1 bathroom\n85 m² covered\nFloor 2\nDescription\nFully furnished 2-bedroom apartment of 85 m² in Kato Paphos, Paphos. Built in 2003, 2nd floor, energy class A. Covered parking, air conditioning in all rooms. Includes balcony and storage room.\nFeatures\nBuilt 2003\nFully furnished\nCovered parking\nBalcony / veranda\nStorage room\nProperty facts\nBuilt\n2003\nAir conditioning\nFull, all rooms\nEnergy\nA\nPostal code\n8042\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 1 Jun 2026. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:977419",
+   "image": "https://buyrent.com.cy/storage/3128/conversions/br-977419-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "none",
+   "price_eur": 1150,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1150
+    }
+   ],
+   "size_m2": 85,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-977419"
+  },
+  "buyrent:978018": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "1\n/ 10\nAll 10 photos\n€1,100\n/month\nFor rent\nAdvertiser\nPrivate advertiser\n+357 99 ••••••\nShow number\nRef. BR-978018\n1-bedroom apartment to rent in Kato Paphos\nKato Paphos, Paphos\n1 bedroom\n1 bathroom\n50 m² covered\nFloor 1\nDescription\nFully furnished 1-bedroom apartment of 50 m² in Kato Paphos, Paphos. Built in 1998, 1st floor, energy class A. Covered parking, air conditioning in all rooms. Includes pool, elevator and balcony.\nFeatures\nBuilt 1998\nFully furnished\nCovered parking\nPool\nElevator\nBalcony / veranda\nProperty facts\nBuilt\n1998\nAir conditioning\nFull, all rooms\nEnergy\nA\nPets\nPets not allowed\nPostal code\n8040\nLocation\nApproximate location shown for privacy. Ask the advertiser for the exact address.\nListed on 19 Jun 2025. Sizes are approximate; availability and terms are to be confirmed with the advertiser.",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "buyrent:978018",
+   "image": "https://buyrent.com.cy/storage/18294/conversions/br-978018-01-card.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos, Paphos",
+   "pool": "yes",
+   "price_eur": 1100,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1100
+    }
+   ],
+   "size_m2": 50,
+   "snippet": "EPC A",
+   "source": "BuyRent",
+   "title": "Apartment in Kato Paphos, Paphos",
+   "type": "Apartment",
+   "url": "https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-978018"
+  },
   "cyprus101:6289": {
    "active": true,
    "address": "City: Kato Paphos State/county: Paphos District Country: Cyprus",
@@ -64,6 +1016,34 @@
    "title": "Lovely, Weekly Holiday Rental In Kato Paphos",
    "type": "Apartments, Rental",
    "url": "https://cyprus101.com/property/kato-paphos-holiday-rental-pool-cyprus/"
+  },
+  "cyprusproperties:42514": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "Sell\nServices\nProperty Management\nValuations\nAuctions\nTools\nCapital Gains Tax Calculator\nTransfer Fees and Stamp Duty Calculator\nHelp & Guides\nAbout\nContact\nFavourites\nBack to search results\nFor Rent\n4,800€\n/month\nLuxury 2-Bedroom Apartment with Panoramic Sea Views | Kato Paphos\nShare\nPDF\nFacebook\nTwitter\nLinkedIn\nWhatsApp\nPinterest\nTumblr\nEmail\nFavourite\nKey Features\nID: 42514\n2\n2\n3\n1\n95sqm\nCategory\nResidential\nType\nApartment\nArea\nPaphos - Kato Paphos, Paphos\nPrice per sqm\n50€\nStatus\nKey ready\nFurnished\nFully furnished\nCovered\n95sqm\nCovered parking\n13sqm\nCovered veranda\n25sqm\nAdditional Features\nAircondition, Central system\nChildrens playground\nElevator\nGym\nHeating, Underfloor\nParking, Covered\nPool, Communal\nSauna\nSolar water heater\nSpa\nStorage\n24-hour security\nAlarm system\nBalcony\nBright\nEasy access to highway\nEasy access to main roads\nGuest WC\nNear bus route\nQuiet area\nSpacious rooms\nWalking distance to beach\nDescription\nExperience luxury coastal living in this stunning 2-bedroom apartment located on the 11th floor, offering breathtaking panoramic sea views and premium finishes in one of the most desirable areas of Kato Paphos.\nDesigned for comfort and elegance, the apartment features spacious interiors, a large covered terrace, underfloor heating, and a VRV air-conditioning system, ensuring year-round comfort.\nProperty Features\n2 Bedrooms\nLocated on the 11th Floor\nPanoramic Sea Views\nCovered Internal Area: 95.15 m²\nCovered Terrace: 25.48 m²\nCommon Area: 14.57 m²\nStorage Room: 5 m²\nCovered Parking Space: 12.5 m²\nTotal Covered Area: 152.7 m²\nUnderfloor Heating\nVRV Air Conditioning System\nResort Facilities\nOutdoor Communal Swimming Pool\nLuxury SPA\nFully Equipped Gym (included in the rent)\n24/7 Security with CCTV and Foot Patrol\nSecure Underground Parking\nAlarm System\nConcierge Service\nHousekeeping Service\nChildren's Playground\nOn-site Café (opening soon)\nThis exceptional apartment is ideal for those seeking luxury, comfort, security, and spectacular sea views in the heart of Kato Paphos.\nThank you for your message!\nPoints of Interest\n6km\nAirport\n800m\nAmenities\n250m\nSea\nNewsletter\nThank you for your submission!\nFor Sale\nFor Rent\nFavourites\nSell\nProperty Management\nValuations\nAuctions\nHelp & Guides\nOur Team\nContact\nAll information provided above is deemed reliable but is not guaranteed and should be independently verified. No warranties or representations are made of any kind.\n© 2026 Cyprus Properties. All Rights Reserved.\nTerms & Conditions\nPrivacy Policy\nCookie Policy\n×\nSell\nServices\nProperty Management\nValuations\nAuctions\nTools\nCapital Gains Tax Calculator\nTransfer Fees and Stamp Duty Calculator\nHelp & Guides\nAbout\nContact\nFavourites\nWe use cookies - by using this site or closing this message you’re agreeing to our cookies policy -\nlearn more here\nOK",
+   "detail_fetched": true,
+   "first_seen": "2026-12-17",
+   "id": "cyprusproperties:42514",
+   "image": "https://estbd.io/1:8ff481ee/42514/medium/6a5f7955cc155.jpg",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Paphos - Kato Paphos, Paphos Luxury 2-Bedroom Apartment with Panoramic Sea Views | Kato Paphos",
+   "pool": "communal",
+   "price_eur": 4800,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 4800
+    }
+   ],
+   "size_m2": 95,
+   "snippet": "",
+   "source": "Cyprus Properties",
+   "title": "Luxury 2-Bedroom Apartment with Panoramic Sea Views | Kato Paphos",
+   "type": "Apartment",
+   "url": "https://www.cyprusproperties.com.cy/property/42514"
   },
   "dom:208994": {
    "active": true,
@@ -927,6 +1907,43 @@
    "title": "2 Bedroom Apartment for Rent in Paphos – Universal",
    "type": "Apartment",
    "url": "https://index.cy/rent/12986686-2-bedroom-apartment-for-rent-in-paphos-universal/"
+  },
+  "index:13025441": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 2,
+   "description": "Enjoy coastal living in Kato Paphos, within easy reach of the beach, marina and local amenities. This renovated, fully furnished apartment combines contemporary finishes with access to a range of shared facilities.\nLocated on the first floor of a two-storey building, the apartment offers an open-plan living, dining and kitchen area, two bedrooms and one bathroom. It has 75 m² of internal space and an additional 5 m² covered veranda.\nRenovated in 2026, the apartment features marble flooring, fitted wardrobes, kitchen appliances and split-unit air conditioning. Residents also have access to shared swimming pool, garden, gym, spa and wellness facilities, as well as concierge or reception services. One parking space is included.\nInternal Area: 75 m² | Covered Veranda: 5 m² | Total Covered Area: 80 m² | Floor: 1 | Renovated: 2026\nKey Features\n• 2 Bedrooms\n• 1 Bathroom\n• Fully furnished\n• Renovated in 2026\n• Open-plan living, dining and kitchen area\n• Split-unit air conditioning\n• Double glazing\n• Kitchen appliances\n• Marble flooring\n• 5 m² covered veranda\n• 1 parking space\n• Shared swimming pool, garden, gym and spa facilities\n• Concierge / reception services\nLocation Highlights\n• Located in Kato Paphos\n• Close to the beach and Paphos Marina\n• Near parks and green areas\n• Convenient access to shops and everyday amenities\n• Quiet setting within a central area",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Construction Year: 1990 and older",
+    "Furnishing: Furnished",
+    "Parking: Covered, Yes",
+    "Pool: Yes",
+    "Air Conditioning: All rooms, Yes"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "index:13025441",
+   "image": "https://index.cy/wp-content/uploads/2026/12/13025441-2-bedroom-apartment-for-rent-in-kato-paphos-1-768x576.webp",
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos",
+   "pool": "communal",
+   "pool_field": "yes",
+   "price_eur": 2500,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2500
+    }
+   ],
+   "size_m2": 80,
+   "snippet": "Enjoy coastal living in Kato Paphos, within easy reach of the beach, marina and local amenities. This renovated, fully furnished apartment combines contemporary finishes with access to a range of shared facilities. Located on the first floor of a two-storey bu…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Rent in Kato Paphos",
+   "type": "Apartment",
+   "url": "https://index.cy/rent/13025441-2-bedroom-apartment-for-rent-in-kato-paphos/"
   },
   "onlinecyprus:123770": {
    "active": true,
@@ -2524,15 +3541,122 @@
      "status": "ok"
     }
    }
+  },
+  {
+   "date": "2026-12-17",
+   "new": [
+    "index:13025441",
+    "buyrent:977419",
+    "buyrent:253758",
+    "buyrent:292459",
+    "buyrent:241257",
+    "buyrent:713227",
+    "buyrent:537253",
+    "buyrent:666743",
+    "buyrent:978018",
+    "buyrent:555678",
+    "buyrent:420236",
+    "buyrent:491485",
+    "buyrent:915378",
+    "buyrent:969076",
+    "buyrent:510279",
+    "buyrent:241822",
+    "buyrent:226390",
+    "buyrent:340479",
+    "buyrent:650919",
+    "buyrent:413280",
+    "buyrent:292177",
+    "buyrent:825836",
+    "buyrent:407811",
+    "buyrent:577436",
+    "buyrent:831124",
+    "buyrent:857560",
+    "buyrent:823618",
+    "buyrent:101920",
+    "buyrent:889574",
+    "buyrent:750132",
+    "buyrent:921290",
+    "buyrent:835324",
+    "buyrent:622196",
+    "buyrent:219994",
+    "buyrent:113751",
+    "cyprusproperties:42514"
+   ],
+   "price_changes": [],
+   "removed": [],
+   "sources": {
+    "BuyRent": {
+     "found": 48,
+     "matched": 34,
+     "status": "ok"
+    },
+    "Chris Michael": {
+     "found": 12,
+     "matched": 0,
+     "status": "ok"
+    },
+    "Cyprus Properties": {
+     "found": 140,
+     "matched": 1,
+     "status": "ok"
+    },
+    "Cyprus101": {
+     "found": 0,
+     "matched": 0,
+     "status": "no results"
+    },
+    "DOM Real Estate": {
+     "found": 49,
+     "matched": 13,
+     "status": "ok"
+    },
+    "INDEX.cy": {
+     "found": 27,
+     "matched": 12,
+     "status": "ok"
+    },
+    "OnlineCyprus": {
+     "found": 21,
+     "matched": 10,
+     "status": "ok"
+    },
+    "Paphos Direct": {
+     "found": 659,
+     "matched": 32,
+     "status": "ok"
+    },
+    "Paphos Long Term Property Rentals": {
+     "found": 25,
+     "matched": 1,
+     "status": "ok"
+    },
+    "The Property Shop Paphos": {
+     "found": 2,
+     "matched": 0,
+     "status": "ok"
+    },
+    "Unique Cyprus Homes": {
+     "found": 7,
+     "matched": 2,
+     "status": "ok"
+    },
+    "Zyprus": {
+     "found": 23,
+     "matched": 1,
+     "status": "ok"
+    }
+   }
   }
  ],
  "skipped_sites": {
   "airbnb.com": "Monthly holiday stays, not 12-month lets, and Airbnb forbids scraping.",
   "bazaraki.com": "Blocks automated visitors with a Cloudflare 'verify you are human' check.",
   "buysellcyprus.com": "Refuses automated requests from GitHub's servers (HTTP 403), so it is turned off. Parser kept in scraper/sources/buysell.py.",
+  "foxrealty.com.cy": "Says automated copying of the site is not permitted (and refuses requests).",
   "home.cy": "Its terms forbid scrapers without written permission, and it rate-limits automated visitors.",
   "propercyprus.com": "Same agency and listings as Unique Cyprus Homes, which is searched.",
+  "remax.com.cy": "Listings only load through JavaScript in a browser, so a plain search can't read them.",
   "spitogatos.gr / spitogatos.com.cy": "Refuses requests from GitHub's servers (HTTP 403)."
  },
- "updated": "2026-12-17T01:04+00:00"
+ "updated": "2026-12-17T03:36+00:00"
 }
