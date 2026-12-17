@@ -47,16 +47,28 @@
   a { color: var(--accent); }
   .empty { color: var(--muted); padding: 40px 0; text-align: center; }
   footer { max-width: 1200px; margin: auto; padding: 0 24px 40px; color: var(--muted); font-size: 13px; }
-</style>
+  .tabs { display: flex; gap: 8px; margin-top: 14px; }
+  .tabs button { font: inherit; padding: 7px 14px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+  .tabs button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .hide { display: none !important; }
+  input[type=date] { font: inherit; padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); }
+  .live { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; margin-bottom: 22px; }
+  .live a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; text-decoration: none; color: var(--ink); }
+  .live a b { color: var(--accent); }
+  .live a span { display: block; color: var(--muted); font-size: 13px; margin-top: 4px; }
+  h2 { font-size: 17px; margin: 8px 0 10px; }
+  .note { color: var(--muted); font-size: 13px; margin: -4px 0 14px; }
+  </style>
 </head>
 <body>
 <header>
   <h1>Paphos apartment rentals</h1>
   <div class="sub" id="criteria"></div>
   <div class="stats" id="stats"></div>
+  <div class="tabs"><button id="t-long" class="on">Long-term (12+ months)</button><button id="t-short">Short stays (1–3 months)</button></div>
 </header>
 
-<div class="controls">
+<div class="controls" id="long-controls">
   <label>Beds <select id="f-beds"><option value="">1 or 2</option><option>1</option><option>2</option></select></label>
   <label>Area <select id="f-area"><option value="">Both</option><option>Kato Paphos</option><option>Universal</option></select></label>
   <label>Site <select id="f-src"><option value="">All</option></select></label>
@@ -71,7 +83,25 @@
   </select></label>
 </div>
 
-<main><div class="grid" id="grid"></div></main>
+<main id="long-main"><div class="grid" id="grid"></div></main>
+
+<div class="controls hide" id="short-controls">
+  <label>Check-in <input type="date" id="s-in"></label>
+  <label>Nights <input type="number" id="s-nights" min="7" max="92" step="1" value="28"></label>
+  <span class="sub" id="s-out"></span>
+  <label>Beds <select id="s-beds"><option value="">1 or 2</option><option>1</option><option>2</option></select></label>
+  <label><input type="checkbox" id="s-pool"> Pool only</label>
+</div>
+<main id="short-main" class="hide">
+  <h2>Live searches on Airbnb and Booking.com</h2>
+  <p class="note">These open the site's own search with your dates, area, beds and filters already set, and the site shows the total price for the stay.
+    Airbnb and Booking.com don't allow automated collection, so their listings can't be copied here.</p>
+  <div class="live" id="s-links"></div>
+  <h2>Short lets found by the daily search</h2>
+  <p class="note">Nightly and weekly lets from the agency sites. Total = listed nightly rate × nights, before any cleaning fee or monthly discount.
+    Kitchen and washing machine are read from listing text, so check the listing to confirm.</p>
+  <div class="grid" id="s-grid"></div>
+</main>
 <footer id="foot"></footer>
 
 <script src="data.js"></script>
@@ -151,6 +181,75 @@ function foot() {
 
 ["f-src", "f-beds", "f-area", "f-max", "f-pool", "f-short", "f-gone", "f-sort"].forEach(id => $(id).addEventListener("input", render));
 stats(); render(); foot();
+
+// ---- Short stays ----
+const iso = d => d.toISOString().slice(0, 10);
+const addDays = (s, n) => { const d = new Date(s + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return iso(d); };
+$("s-in").value = addDays(iso(new Date()), 14);
+
+function shortLinks(cin, cout, beds, pool) {
+  const minBeds = beds || 1;
+  const air = place => "https://www.airbnb.com.au/s/" + place + "--Paphos--Cyprus/homes?" + [
+    "checkin=" + cin, "checkout=" + cout, "adults=2", "min_bedrooms=" + minBeds,
+    "room_types%5B%5D=Entire%20home%2Fapt", "amenities%5B%5D=8", "amenities%5B%5D=33", pool ? "amenities%5B%5D=7" : "",
+  ].filter(Boolean).join("&");
+  const nflt = ["ht_id=201", pool ? "hotelfacility=433" : "",
+    ...(beds ? [beds] : [1, 2]).map(b => "entire_place_bedroom_count=" + b)].filter(Boolean).join(";");
+  const book = place => "https://www.booking.com/searchresults.en-gb.html?ss=" + encodeURIComponent(place + ", Paphos, Cyprus") +
+    "&checkin=" + cin + "&checkout=" + cout + "&group_adults=2&no_rooms=1&group_children=0&nflt=" + encodeURIComponent(nflt);
+  const f = pool ? "pool, " : "";
+  return [
+    ["Airbnb: Kato Paphos", air("Kato-Paphos"), "Entire place, " + minBeds + "+ bed, " + f + "kitchen, washing machine"],
+    ["Airbnb: Universal", air("Universal"), "Entire place, " + minBeds + "+ bed, " + f + "kitchen, washing machine"],
+    ["Booking.com: Kato Paphos", book("Kato Paphos"), "Apartments, " + (beds || "1–2") + " bed, " + f + "no washing machine filter on Booking"],
+    ["Booking.com: Universal", book("Universal"), "Apartments, " + (beds || "1–2") + " bed, " + f + "no washing machine filter on Booking"],
+  ];
+}
+
+function renderShort() {
+  const cin = $("s-in").value || addDays(iso(new Date()), 14);
+  const nights = Math.min(92, Math.max(1, +$("s-nights").value || 28));
+  const cout = addDays(cin, nights);
+  const beds = $("s-beds").value, pool = $("s-pool").checked;
+  $("s-out").textContent = "Check-out " + new Date(cout + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  $("s-links").innerHTML = shortLinks(cin, cout, beds, pool).map(([t, u, d]) =>
+    `<a href="${esc(u)}" target="_blank" rel="noopener"><b>${esc(t)} ↗</b><span>${esc(d)}</span></a>`).join("");
+  const rows = all.filter(l => l.active && l.lease === "short-term" && (!beds || l.beds == beds) && (!pool || hasPool(l)))
+    .map(l => ({ l, night: l.price_night || (l.price_eur ? l.price_eur / 30 : null) }))
+    .sort((a, b) => (hasPool(b.l) - hasPool(a.l)) || (a.night || 1e9) - (b.night || 1e9));
+  $("s-grid").innerHTML = rows.length ? rows.map(({ l, night }) => shortCard(l, night, nights)).join("")
+    : `<div class="empty">No short lets from the agency sites match right now${pool ? " (try unticking Pool)" : ""}. Use the live searches above.</div>`;
+}
+
+function shortCard(l, night, nights) {
+  const total = night ? Math.round(night * nights) : null;
+  const tags = [
+    `<span class="tag ${hasPool(l) ? "pool" : ""}">${poolText[l.pool] || "Pool unknown"}</span>`,
+    l.kitchen ? `<span class="tag">Kitchen</span>` : "",
+    l.washer ? `<span class="tag">Washing machine</span>` : "",
+  ].join("");
+  const facts = [l.beds + " bed", l.baths ? l.baths + " bath" : "", l.size_m2 ? l.size_m2 + " m²" : ""].filter(Boolean).join(" · ");
+  return `<article class="card">
+    ${l.image ? `<div class="img" style="background-image:url('${esc(l.image)}')"></div>` : ""}
+    <div class="body">
+      <div class="price">${euro(total)} <small>for ${nights} nights</small></div>
+      <div class="meta">${l.price_night ? euro(Math.round(l.price_night)) + " a night" : "Listed at " + euro(l.price_eur) + " a month, total is pro rata"}</div>
+      <div class="title">${esc(l.area)} · ${facts}</div>
+      <div class="tags">${tags}</div>
+      <div class="link"><a href="${esc(l.url)}" target="_blank" rel="noopener">Check dates on ${esc(l.source)} ↗</a></div>
+    </div></article>`;
+}
+
+function tab(short) {
+  $("t-short").classList.toggle("on", short); $("t-long").classList.toggle("on", !short);
+  ["long-controls", "long-main"].forEach(id => $(id).classList.toggle("hide", short));
+  ["short-controls", "short-main"].forEach(id => $(id).classList.toggle("hide", !short));
+  if (short) renderShort();
+  history.replaceState(null, "", short ? "#short" : "#");
+}
+$("t-long").onclick = () => tab(false); $("t-short").onclick = () => tab(true);
+["s-in", "s-nights", "s-beds", "s-pool"].forEach(id => $(id).addEventListener("input", renderShort));
+tab(location.hash === "#short");
 </script>
 </body>
 </html>

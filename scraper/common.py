@@ -170,3 +170,12 @@ def generic_detail(html):
     text = re.sub(r"\n\s*\n+", "\n", main.get_text("\n", strip=True))
     og = soup.find("meta", attrs={"property": "og:image"})
     return {"description": text[:4000], "image": og["content"] if og and og.get("content") else None}
+
+
+_WASHER = re.compile(r"washing machine|washer|laundry", re.I)
+_KITCHEN = re.compile(r"kitchen|cooker|hob|oven|fridge", re.I)
+
+
+def classify_facilities(text):
+    """Which everyday facilities the listing text mentions."""
+    return {"washer": bool(_WASHER.search(text or "")), "kitchen": bool(_KITCHEN.search(text or ""))}

@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 from . import config
-from .common import area_label, area_matches, classify_lease, classify_pool, excluded_type
+from .common import area_label, area_matches, classify_facilities, classify_lease, classify_pool, excluded_type
 from .sources import (buyrent, buysell, chrismichael, cyprusproperties, dom, houzez, indexcy, onlinecyprus,
                       paphosdirect, propertyshop, unique, zyprus)
 
@@ -38,7 +38,8 @@ def wanted(item):
     )
 
 
-KEEP = ("features", "description", "pool", "lease", "baths", "size_m2", "image", "pool_field", "lease_field")
+KEEP = ("features", "description", "pool", "lease", "baths", "size_m2", "image", "pool_field", "lease_field",
+        "washer", "kitchen")
 
 
 def enrich(item, source, old):
@@ -48,6 +49,11 @@ def enrich(item, source, old):
             if item.get(k) in (None, "", []) and old.get(k) not in (None, "", []):
                 item[k] = old[k]
         item["detail_fetched"] = True
+        if item.get("lease_field"):
+            item["lease"] = item["lease_field"]
+        if "washer" not in old:
+            text = " ".join([item.get("title", ""), " ".join(item.get("features", [])), item.get("description", "")])
+            item.update(classify_facilities(text))
         return item
     det = None if item.get("detail_fetched") else source.details(item["url"])
     if det:
@@ -61,6 +67,7 @@ def enrich(item, source, old):
         pool = item["pool_field"]
     item["pool"] = pool
     item["lease"] = item.get("lease_field") or classify_lease(text)
+    item.update(classify_facilities(text))
     return item
 
 

@@ -19,8 +19,12 @@ def parse_results(html):
         m = re.search(r"-br-(\d+)", url)
         price_el = card.select_one(".price")
         price_txt = price_el.get_text(" ", strip=True) if price_el else ""
-        if re.search(r"night|week|day", price_txt, re.I):
-            continue  # holiday lets
+        price = price_from(price_txt)
+        nightly = None
+        if price and re.search(r"night|day", price_txt, re.I):
+            nightly = price
+        elif price and re.search(r"week", price_txt, re.I):
+            nightly = round(price / 7)
         kind = card.select_one(".t-head")
         kind = kind.get_text(" ", strip=True) if kind else ""
         loc = card.select_one(".loc-t")
@@ -42,7 +46,9 @@ def parse_results(html):
             "beds": beds,
             "baths": int(nums[1]) if len(nums) > 1 else None,
             "size_m2": size,
-            "price_eur": price_from(price_txt),
+            "price_eur": nightly * 30 if nightly else price,
+            "price_night": nightly,
+            "lease_field": "short-term" if nightly else None,
             "image": imgs[0] if imgs else None,
             "snippet": " ".join(t.get_text(" ", strip=True) for t in card.select(".meta-row .tag")),
         })

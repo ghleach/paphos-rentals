@@ -78,7 +78,14 @@ class Site:
                 seen[i["id"]] = i
             if not new:
                 break
-        return [i for i in seen.values() if not i.pop("per_week")]
+        out = []
+        for i in seen.values():
+            if i.pop("per_week") and i.get("price_eur"):
+                i["price_night"] = round(i["price_eur"] / 7)
+                i["price_eur"] = i["price_night"] * 30
+                i["lease_field"] = "short-term"
+            out.append(i)
+        return out
 
     def details(self, url):
         html = fetch(url)

@@ -5,8 +5,11 @@ from tests.test_parsers import read
 
 def test_buyrent():
     items = buyrent.parse_results(read("buyrent_results.html"))
-    assert len(items) == 2  # the per-night holiday let is dropped
-    office, apt = items
+    assert len(items) == 3  # the per-night holiday let is kept as a short stay
+    office, apt = items[0], items[1]
+    night = items[2]
+    assert night["price_night"] and night["lease_field"] == "short-term"
+    assert night["price_eur"] == round(night["price_night"] * 30) or night["price_eur"] == night["price_night"] * 30
     assert apt["beds"] == 2 and apt["price_eur"] == 1150 and apt["location"].startswith("Kato Paphos")
     assert wanted(apt) and not wanted(office)
 

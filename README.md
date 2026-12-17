@@ -50,7 +50,8 @@ It then records new listings, price changes and listings that have disappeared, 
 | [Fox Realty](https://foxrealty.com.cy) | Skipped | Says automated copying is not permitted |
 | [RE/MAX Cyprus](https://www.remax.com.cy) | Skipped | Listings only load through JavaScript |
 | [home.cy](https://home.cy) | Skipped | Terms forbid scrapers without written permission |
-| [Airbnb monthly stays](https://www.airbnb.com.au/paphos-cyprus/stays/monthly) | Out of scope | Holiday stays, not 12-month lets; Airbnb forbids scraping |
+| [Airbnb](https://www.airbnb.com.au/) | Live search link | Terms forbid scraping and there is no open API, so the dashboard's Short stays tab opens a pre-filled search instead |
+| [Booking.com](https://www.booking.com/) | Live search link | Same: terms forbid scraping and the API is for approved partners only |
 
 Only apartments are kept (villas, houses, bungalows, townhouses and commercial property are dropped; see
 `EXCLUDE_TYPES` in `scraper/config.py`). Tombs of the Kings counts as Kato Paphos.
@@ -68,3 +69,14 @@ python -m scraper.run      # real search; writes data/, reports/ and docs/data.j
 
 Open `docs/index.html` in a browser to see the dashboard, or enable GitHub Pages (Settings → Pages → branch `main`,
 folder `/docs`). You can also start a run any time from the Actions tab → "Daily rental search" → Run workflow.
+
+## Short stays (1–3 months)
+
+The dashboard's **Short stays** tab (`#short`) takes a check-in date and a number of nights (default 28) and shows:
+
+- Live Airbnb and Booking.com searches for Kato Paphos and Universal, pre-filled with the dates, entire place / apartment,
+  bedrooms, kitchen, washing machine (Airbnb only) and an optional pool filter. Those sites show the total for the stay.
+- Nightly and weekly lets found by the daily search on the agency sites (BuyRent, Cyprus101 and others), with
+  total = nightly rate × nights. Kitchen and washing machine tags are read from listing text.
+
+Short lets stay out of the long-term view and the daily report.

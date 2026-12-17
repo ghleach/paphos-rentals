@@ -71,5 +71,6 @@ SKIPPED_SITES = {
     "propercyprus.com": "Same agency and listings as Unique Cyprus Homes, which is searched.",
     "foxrealty.com.cy": "Says automated copying of the site is not permitted (and refuses requests).",
     "remax.com.cy": "Listings only load through JavaScript in a browser, so a plain search can't read them.",
-    "airbnb.com": "Monthly holiday stays, not 12-month lets, and Airbnb forbids scraping.",
+    "airbnb.com": "Forbids scraping; the Short stays tab links to a pre-filled search instead.",
+    "booking.com": "Forbids scraping; the Short stays tab links to a pre-filled search instead.",
 }
