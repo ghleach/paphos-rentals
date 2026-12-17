@@ -1874,6 +1874,78 @@
    "url": "https://dom.com.cy/en/catalog/rent/249948/",
    "washer": false
   },
+  "dom:250582": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": null,
+   "beds": 2,
+   "description": "For rent: a 2-bedroom apartment of 75 m² in Kato Paphos, Paphos. The apartment is on the first floor, accessed by stairs. Recently renovated, it is offered furnished and equipped, available from the first week of March 2027. The living room is open-plan with a fully equipped kitchen. Both bedrooms have built-in wardrobes, and the bathroom has a shower and an LED-lit mirror. Appliances include a smart TV and a dishwasher. Inverter air conditioning and remote-controlled ceiling fans with LED lights are installed throughout. There is a balcony, and the energy rating is B+. The complex has a garden, a large communal swimming pool and a gym, plus an uncovered parking space for one car. Shopping centres, restaurants, schools and parks are nearby.",
+   "detail_fetched": true,
+   "features": [
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "Appliances"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:250582",
+   "image": "https://dom.com.cy/img/2/og/1200/679602c43855b582/NmI0ZTlkNWYtOGM2NC00NWEwLWEzZDUtOTk1NDA4NGJhZWZkLTIwMjYxMjE3LTZkYmFiNDUxYzJiNjhmOGU1YWE1OWI0NjNiYzdmNjY5LTIwMjYxMjE3LXBob3RvLWVkaXRlZC5qcGc",
+   "kitchen": true,
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos · Paphos",
+   "pool": "communal",
+   "price_eur": 2500,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 2500
+    }
+   ],
+   "size_m2": 75,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "2-bedroom apartment in Paphos / Kato Paphos",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/250582/",
+   "washer": true
+  },
+  "dom:250583": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "For rent: a furnished 2-bedroom, 2-bathroom apartment (one en-suite) in the centre of Paphos, in Kato Paphos, behind Kings Avenue Mall and the American University of Beirut. The apartment has a total area of 75 m² and is on the 2nd floor of a building completed in 2022. The kitchen is open-plan with the living room. Both bathrooms have a hydromassage system, and every room has air conditioning. The apartment comes with a very large veranda with sea views and one covered parking space. The sea is very close, with a bus stop, restaurants and cafés nearby. The apartment is located above a butcher's shop and a kiosk.",
+   "detail_fetched": true,
+   "features": [
+    "Heating",
+    "Parking",
+    "Furniture",
+    "Air conditioning"
+   ],
+   "first_seen": "2026-12-17",
+   "id": "dom:250583",
+   "image": "https://dom.com.cy/img/2/og/1200/1e1962a41a94a35e/MGJiMzFkZTUtYmI3My00ZWRmLThjZmEtM2FiMTQzMGNiYTg3LTIwMjYxMjE3LWVhNzMwZjFkYmU0NmNhMjYyODdlNGEwOWU2NzMxNTJiLTIwMjYxMjE3LXBob3RvLWVkaXRlZC5qcGc",
+   "kitchen": true,
+   "last_seen": "2026-12-17",
+   "lease": "unknown",
+   "location": "Kato Paphos · Paphos",
+   "pool": "none",
+   "price_eur": 1300,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 1300
+    }
+   ],
+   "size_m2": 75,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "2-bedroom apartment in Paphos / Kato Paphos",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/250583/",
+   "washer": false
+  },
   "index:10777551": {
    "active": true,
    "area": "Kato Paphos",
@@ -4194,6 +4266,77 @@
      "status": "ok"
     }
    }
+  },
+  {
+   "date": "2026-12-17",
+   "new": [
+    "dom:250583",
+    "dom:250582"
+   ],
+   "price_changes": [],
+   "removed": [],
+   "sources": {
+    "BuyRent": {
+     "found": 57,
+     "matched": 40,
+     "status": "ok"
+    },
+    "Chris Michael": {
+     "found": 12,
+     "matched": 0,
+     "status": "ok"
+    },
+    "Cyprus Properties": {
+     "found": 141,
+     "matched": 1,
+     "status": "ok"
+    },
+    "Cyprus101": {
+     "found": 2,
+     "matched": 1,
+     "status": "ok"
+    },
+    "DOM Real Estate": {
+     "found": 50,
+     "matched": 15,
+     "status": "ok"
+    },
+    "INDEX.cy": {
+     "found": 27,
+     "matched": 12,
+     "status": "ok"
+    },
+    "OnlineCyprus": {
+     "found": 21,
+     "matched": 10,
+     "status": "ok"
+    },
+    "Paphos Direct": {
+     "found": 659,
+     "matched": 32,
+     "status": "ok"
+    },
+    "Paphos Long Term Property Rentals": {
+     "found": 25,
+     "matched": 1,
+     "status": "ok"
+    },
+    "The Property Shop Paphos": {
+     "found": 2,
+     "matched": 0,
+     "status": "ok"
+    },
+    "Unique Cyprus Homes": {
+     "found": 7,
+     "matched": 2,
+     "status": "ok"
+    },
+    "Zyprus": {
+     "found": 23,
+     "matched": 1,
+     "status": "ok"
+    }
+   }
   }
  ],
  "skipped_sites": {
@@ -4207,5 +4350,5 @@
   "remax.com.cy": "Listings only load through JavaScript in a browser, so a plain search can't read them.",
   "spitogatos.gr / spitogatos.com.cy": "Refuses requests from GitHub's servers (HTTP 403)."
  },
- "updated": "2026-12-17T05:01+00:00"
+ "updated": "2026-12-17T23:18+00:00"
 }
