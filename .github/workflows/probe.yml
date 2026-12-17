@@ -1,0 +1,32 @@
+name: Probe sites
+on:
+  push:
+    branches: [probe]
+    paths: [".github/workflows/probe.yml"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          set +e
+          mkdir -p pages
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          get() { code=$(curl -s -L -m 30 -A "$UA" -o "pages/$1.html" -w "%{http_code} %{url_effective}" "$2"); echo "$1 $code $(wc -c < pages/$1.html)" | tee -a pages/status.txt; sleep 2; }
+          get buyrent_robots "https://buyrent.com.cy/robots.txt"
+          get buyrent "https://buyrent.com.cy/to-rent/paphos"
+          get fox_robots "https://foxrealty.com.cy/robots.txt"
+          get fox "https://foxrealty.com.cy/for-rent/properties/paphos/"
+          get remax_robots "https://www.remax.com.cy/robots.txt"
+          get remax "https://www.remax.com.cy/_/Cyprus/Paphos"
+          get cyprop_robots "https://www.cyprusproperties.com.cy/robots.txt"
+          get cyprop "https://www.cyprusproperties.com.cy/rent/search"
+          get chris_robots "https://chris-michael.com.cy/robots.txt"
+          get chris "https://chris-michael.com.cy/property-for-rent-in-cyprus/paphos-property/"
+          get tps_robots "https://www.thepropertyshoppaphos.com/robots.txt"
+          get tps "https://www.thepropertyshoppaphos.com/"
+          git config user.name probe; git config user.email probe@users.noreply.github.com
+          git add pages; git commit -qm "probe pages"; git push
