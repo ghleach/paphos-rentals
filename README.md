@@ -29,14 +29,28 @@ It then records new listings, price changes and listings that have disappeared, 
 
 ## Sites
 
-| Site | Status |
-|---|---|
-| [BuySellCyprus](https://www.buysellcyprus.com) | Off: refuses automated requests from GitHub's servers (HTTP 403). Parser is kept for if that changes. |
-| [DOM Real Estate](https://dom.com.cy) | Searched. |
-| [Bazaraki](https://www.bazaraki.com) | Skipped: shows a Cloudflare "verify you are human" check to automated visitors. |
+| Site | Status | How it is searched |
+|---|---|---|
+| [DOM Real Estate](https://dom.com.cy) | Searched | Paphos apartments for rent, filtered by area |
+| [INDEX.cy](https://index.cy/for-rent/paphos/) | Searched | Its Kato Paphos and Universal area searches; detail pages give pool and minimum term |
+| [OnlineCyprus](https://www.onlinecyprus.com/paphos_long_term_rentals-b568_0-en.html) | Searched | Its Kato Paphos and Universal Area searches |
+| [Paphos Direct](https://paphosdirect.com/longTermRental.html) | Searched | Its long-term rentals table (some entries show old availability dates) |
+| [Paphos Long Term Property Rentals](https://paphoslongtermpropertyrentals.com/) | Searched | "For rent" listings, filtered by area |
+| [Cyprus101](https://cyprus101.com/rental-properties/) | Searched | Rental listings, skipping ones marked rented |
+| [Zyprus](https://www.zyprus.com) | Searched | Kato Paphos search, keeping only cards located in Kato Paphos / Universal |
+| [Unique Cyprus Homes](https://uniquecyprushomes.com/long-term-rentals-paphos/) | Searched | Rental pages from its sitemap; each is opened once and cached in `data/unique_cache.json` |
+| [Proper Cyprus](https://propercyprus.com/properties-for-rent/) | Not needed | Same agency and listings as Unique Cyprus Homes |
+| [BuySellCyprus](https://www.buysellcyprus.com) | Off | Refuses automated requests from GitHub's servers (HTTP 403). Parser kept in case that changes |
+| [Bazaraki](https://www.bazaraki.com) | Skipped | Cloudflare "verify you are human" check |
+| [Spitogatos](https://www.spitogatos.gr/en/to_rent-homes/paphos) | Skipped | Refuses requests from GitHub's servers (HTTP 403) |
+| [home.cy](https://home.cy) | Skipped | Terms forbid scrapers without written permission |
+| [Airbnb monthly stays](https://www.airbnb.com.au/paphos-cyprus/stays/monthly) | Out of scope | Holiday stays, not 12-month lets; Airbnb forbids scraping |
+
+Only apartments are kept (villas, houses, bungalows, townhouses and commercial property are dropped; see
+`EXCLUDE_TYPES` in `scraper/config.py`). Tombs of the Kings counts as Kato Paphos.
 
 robots.txt is checked before every request, and requests to each site are spaced 2 seconds apart.
-To add a site, copy `scraper/sources/dom.py`, change the parser, and add it to `SOURCES` in `scraper/run.py`.
+To add a site, copy one of the files in `scraper/sources/`, change the parser, and add it to `SOURCES` in `scraper/run.py`.
 
 ## Running it yourself
 

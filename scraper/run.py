@@ -8,8 +8,8 @@ import json
 from pathlib import Path
 
 from . import config
-from .common import area_label, area_matches, classify_lease, classify_pool
-from .sources import buysell, dom
+from .common import area_label, area_matches, classify_lease, classify_pool, excluded_type
+from .sources import buysell, dom, houzez, indexcy, onlinecyprus, paphosdirect, unique, zyprus
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "listings.json"
@@ -17,7 +17,7 @@ DASH_DATA = ROOT / "docs" / "data.js"
 REPORTS = ROOT / "reports"
 
 # buysell is off: the site returns 403 to requests from GitHub Actions. Add it back if that changes.
-SOURCES = [dom]
+SOURCES = [dom, indexcy, onlinecyprus, paphosdirect, *houzez.SITES, zyprus, unique]
 
 
 def load_history():
@@ -30,28 +30,35 @@ def wanted(item):
     return (
         item.get("beds") in config.BEDROOMS
         and area_matches(item.get("location"))
+        and not excluded_type(item.get("type"), item.get("title"))
         and item.get("price_eur") is not None
         and config.MIN_RENT <= item["price_eur"] <= config.MAX_RENT
     )
 
 
+KEEP = ("features", "description", "pool", "lease", "baths", "size_m2", "image", "pool_field", "lease_field")
+
+
 def enrich(item, source, old):
     """Add pool/lease info. Detail pages are only fetched for listings we have not seen before."""
     if old and old.get("detail_fetched"):
-        for k in ("features", "description", "pool", "lease", "baths", "size_m2", "image"):
+        for k in KEEP:
             if item.get(k) in (None, "", []) and old.get(k) not in (None, "", []):
                 item[k] = old[k]
         item["detail_fetched"] = True
         return item
-    det = source.details(item["url"])
+    det = None if item.get("detail_fetched") else source.details(item["url"])
     if det:
         for k, v in det.items():
             if v not in (None, "", []) and item.get(k) in (None, "", []):
                 item[k] = v
         item["detail_fetched"] = True
     text = " ".join([item.get("title", ""), item.get("snippet", ""), " ".join(item.get("features", [])), item.get("description", "")])
-    item["pool"] = classify_pool(text) if det or "pool" in text.lower() else "unknown"
-    item["lease"] = classify_lease(text)
+    pool = classify_pool(text) if item.get("detail_fetched") or "pool" in text.lower() else "unknown"
+    if pool in ("none", "unknown") and item.get("pool_field"):
+        pool = item["pool_field"]
+    item["pool"] = pool
+    item["lease"] = item.get("lease_field") or classify_lease(text)
     return item
 
 

@@ -59,6 +59,7 @@
 <div class="controls">
   <label>Beds <select id="f-beds"><option value="">1 or 2</option><option>1</option><option>2</option></select></label>
   <label>Area <select id="f-area"><option value="">Both</option><option>Kato Paphos</option><option>Universal</option></select></label>
+  <label>Site <select id="f-src"><option value="">All</option></select></label>
   <label>Max € <input type="number" id="f-max" step="50" placeholder="any"></label>
   <label><input type="checkbox" id="f-pool"> Pool only</label>
   <label><input type="checkbox" id="f-short"> Include short-term</label>
@@ -100,12 +101,15 @@ function stats() {
   ].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
 }
 
+const srcSel = $("f-src");
+[...new Set(all.map(l => l.source))].sort().forEach(n => srcSel.insertAdjacentHTML("beforeend", `<option>${esc(n)}</option>`));
+
 function render() {
-  const beds = $("f-beds").value, area = $("f-area").value, max = +$("f-max").value || Infinity;
+  const src = srcSel.value, beds = $("f-beds").value, area = $("f-area").value, max = +$("f-max").value || Infinity;
   const poolOnly = $("f-pool").checked, short = $("f-short").checked, gone = $("f-gone").checked, sort = $("f-sort").value;
   let rows = all.filter(l =>
     (gone || l.active) && (short || l.lease !== "short-term") && (!beds || l.beds == beds) &&
-    (!area || l.area === area) && (l.price_eur || 0) <= max && (!poolOnly || hasPool(l)));
+    (!area || l.area === area) && (!src || l.source === src) && (l.price_eur || 0) <= max && (!poolOnly || hasPool(l)));
   const by = {
     price: (a, b) => a.price_eur - b.price_eur,
     new: (a, b) => b.first_seen.localeCompare(a.first_seen) || a.price_eur - b.price_eur,
@@ -145,7 +149,7 @@ function foot() {
   $("foot").innerHTML = [src, skipped, "Pool and lease are read from listing text, so check the listing to confirm."].filter(Boolean).join("<br>");
 }
 
-["f-beds", "f-area", "f-max", "f-pool", "f-short", "f-gone", "f-sort"].forEach(id => $(id).addEventListener("input", render));
+["f-src", "f-beds", "f-area", "f-max", "f-pool", "f-short", "f-gone", "f-sort"].forEach(id => $(id).addEventListener("input", render));
 stats(); render(); foot();
 </script>
 </body>

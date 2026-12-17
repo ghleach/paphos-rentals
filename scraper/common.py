@@ -60,6 +60,12 @@ def to_int(text):
     return int(digits) if digits else None
 
 
+def price_from(text):
+    """First euro amount in text ('€1,300 €1,300 /Per Month' -> 1300)."""
+    m = re.search(r"€\s*([\d][\d,.]*)", text or "")
+    return to_int(m.group(1).split(".")[0]) if m else to_int(text)
+
+
 def area_matches(location):
     loc = (location or "").lower()
     return any(k in loc for k in config.AREA_KEYWORDS)
@@ -69,9 +75,40 @@ def area_label(location):
     loc = (location or "").lower()
     if "universal" in loc:
         return "Universal"
-    if "kato" in loc:
+    if "kato" in loc or "tomb" in loc:
         return "Kato Paphos"
     return location or ""
+
+
+def excluded_type(*texts):
+    """True when the type/title says it is not an apartment (villa, house, office...)."""
+    t = " ".join(x or "" for x in texts).lower()
+    if re.search(r"building|office|shop|commercial|warehouse|\bplot\b|\bland\b", t):
+        return True
+    if re.search(r"apartment|flat|penthouse|studio", t) and not re.search(r"villa|bungalow|detached", t):
+        return False
+    return bool(re.search(config.EXCLUDE_TYPES, t))
+
+
+def beds_from(text):
+    m = re.search(r"(\d+)[\s-]*(bed|bdr|bedroom)", text or "", re.I)
+    if m:
+        return int(m.group(1))
+    if re.search(r"\bstudio\b", text or "", re.I):
+        return 0
+    words = {"one": 1, "two": 2, "three": 3, "four": 4}
+    m = re.search(r"\b(one|two|three|four)[\s-]*bed", text or "", re.I)
+    return words[m.group(1).lower()] if m else None
+
+
+def lease_from_term(term):
+    """Map a structured minimum-term field like '12 Months' or '6 months' to a lease class."""
+    n = to_int(term)
+    if n is None:
+        return None
+    if "year" in (term or "").lower():
+        n *= 12
+    return "long-term" if n >= 12 else "short-term"
 
 
 _POOL_NONE = re.compile(r"\bno (swimming )?pool\b|\bwithout (a )?pool\b", re.I)
