@@ -1,0 +1,36 @@
+name: Daily rental search
+
+on:
+  schedule:
+    # 20:00 UTC = 7:00 am Melbourne in summer (AEDT), 6:00 am in winter (AEST); 10 pm in Cyprus.
+    - cron: "0 20 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-search
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python -m scraper.run
+      - name: Commit report and data
+        run: |
+          git config user.name "paphos-rentals-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports docs/data.js
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Daily search $(date -u +%Y-%m-%d)"
+          git push

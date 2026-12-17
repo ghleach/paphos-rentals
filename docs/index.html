@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paphos rentals</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #fff; --ink: #1d1f23; --muted: #6b6f76; --line: #e3e1da;
+    --accent: #0b6e8a; --new: #1f8a4c; --warn: #b4531a; --pool: #0b6e8a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171a; --card: #1e2125; --ink: #ecebe7; --muted: #9a9ea5; --line: #30343a;
+            --accent: #5bb6d0; --new: #5fc68a; --warn: #e3935c; --pool: #5bb6d0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
+  header { padding: 28px 24px 8px; max-width: 1200px; margin: auto; }
+  h1 { margin: 0 0 4px; font-size: 26px; }
+  .sub { color: var(--muted); }
+  .stats { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0 6px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px; min-width: 120px; }
+  .stat b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--muted); font-size: 13px; }
+  .controls { max-width: 1200px; margin: auto; padding: 10px 24px; display: flex; gap: 14px; flex-wrap: wrap; align-items: center;
+              position: sticky; top: 0; background: var(--bg); z-index: 2; border-bottom: 1px solid var(--line); }
+  select, input[type=number] { font: inherit; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); }
+  input[type=number] { width: 90px; }
+  label { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); }
+  main { max-width: 1200px; margin: auto; padding: 16px 24px 40px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+  .card.gone { opacity: .55; }
+  .img { aspect-ratio: 16/10; background: var(--line) center/cover no-repeat; }
+  .body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .price { font-size: 20px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .price small { font-size: 13px; color: var(--muted); font-weight: 400; }
+  .drop { color: var(--new); font-size: 13px; } .rise { color: var(--warn); font-size: 13px; }
+  .title { font-weight: 550; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { font-size: 12px; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); }
+  .tag.pool { border-color: var(--pool); color: var(--pool); }
+  .tag.new { background: var(--new); border-color: var(--new); color: #fff; }
+  .tag.short { border-color: var(--warn); color: var(--warn); }
+  .link { margin-top: auto; padding-top: 6px; }
+  a { color: var(--accent); }
+  .empty { color: var(--muted); padding: 40px 0; text-align: center; }
+  footer { max-width: 1200px; margin: auto; padding: 0 24px 40px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Paphos apartment rentals</h1>
+  <div class="sub" id="criteria"></div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<div class="controls">
+  <label>Beds <select id="f-beds"><option value="">1 or 2</option><option>1</option><option>2</option></select></label>
+  <label>Area <select id="f-area"><option value="">Both</option><option>Kato Paphos</option><option>Universal</option></select></label>
+  <label>Max € <input type="number" id="f-max" step="50" placeholder="any"></label>
+  <label><input type="checkbox" id="f-pool"> Pool only</label>
+  <label><input type="checkbox" id="f-short"> Include short-term</label>
+  <label><input type="checkbox" id="f-gone"> Include removed</label>
+  <label>Sort <select id="f-sort">
+    <option value="pool">Pool first, then price</option>
+    <option value="price">Price, low to high</option>
+    <option value="new">Newest first</option>
+  </select></label>
+</div>
+
+<main><div class="grid" id="grid"></div></main>
+<footer id="foot"></footer>
+
+<script src="data.js"></script>
+<script>
+const D = window.LISTINGS_DATA || { listings: {}, runs: [] };
+const all = Object.values(D.listings);
+const $ = id => document.getElementById(id);
+const euro = n => n == null ? "?" : "€" + n.toLocaleString("en-GB");
+const daysAgo = d => Math.round((Date.now() - new Date(d + "T00:00:00Z")) / 864e5);
+const hasPool = l => ["communal", "private", "yes"].includes(l.pool);
+const poolText = { communal: "Communal pool", private: "Private pool", yes: "Pool", none: "No pool listed", unknown: "Pool unknown" };
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+const lastRun = D.runs[D.runs.length - 1];
+$("criteria").textContent = "1–2 bedroom apartments in Kato Paphos and Universal, 12+ month lets, communal pool preferred. " +
+  (D.updated ? "Last checked " + new Date(D.updated).toLocaleString() + "." : "Not run yet.");
+
+function stats() {
+  const live = all.filter(l => l.active && l.lease !== "short-term");
+  const week = live.filter(l => daysAgo(l.first_seen) <= 7).length;
+  const pool = live.filter(hasPool).length;
+  const prices = live.map(l => l.price_eur).filter(Boolean).sort((a, b) => a - b);
+  const med = prices.length ? prices[Math.floor(prices.length / 2)] : null;
+  $("stats").innerHTML = [
+    [live.length, "current matches"], [lastRun ? lastRun.new.length : 0, "new in last run"],
+    [week, "new this week"], [pool, "with a pool"], [euro(med), "median rent"],
+  ].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+}
+
+function render() {
+  const beds = $("f-beds").value, area = $("f-area").value, max = +$("f-max").value || Infinity;
+  const poolOnly = $("f-pool").checked, short = $("f-short").checked, gone = $("f-gone").checked, sort = $("f-sort").value;
+  let rows = all.filter(l =>
+    (gone || l.active) && (short || l.lease !== "short-term") && (!beds || l.beds == beds) &&
+    (!area || l.area === area) && (l.price_eur || 0) <= max && (!poolOnly || hasPool(l)));
+  const by = {
+    price: (a, b) => a.price_eur - b.price_eur,
+    new: (a, b) => b.first_seen.localeCompare(a.first_seen) || a.price_eur - b.price_eur,
+    pool: (a, b) => (hasPool(b) - hasPool(a)) || (b.active - a.active) || a.price_eur - b.price_eur,
+  };
+  rows.sort(by[sort]);
+  $("grid").innerHTML = rows.length ? rows.map(card).join("") : `<div class="empty">No listings match these filters.</div>`;
+}
+
+function card(l) {
+  const h = l.price_history || [];
+  const first = h.length ? h[0].price : l.price_eur;
+  const diff = l.price_eur - first;
+  const change = diff < 0 ? `<span class="drop">▼ ${euro(-diff)}</span>` : diff > 0 ? `<span class="rise">▲ ${euro(diff)}</span>` : "";
+  const isNew = l.active && daysAgo(l.first_seen) <= 2;
+  const tags = [
+    isNew ? `<span class="tag new">New</span>` : "",
+    `<span class="tag ${hasPool(l) ? "pool" : ""}">${poolText[l.pool] || "Pool unknown"}</span>`,
+    l.lease === "long-term" ? `<span class="tag">Long-term</span>` : l.lease === "short-term" ? `<span class="tag short">Short-term</span>` : "",
+    l.active ? "" : `<span class="tag short">Removed ${esc(l.removed_on || "")}</span>`,
+  ].join("");
+  const facts = [l.beds + " bed", l.baths ? l.baths + " bath" : "", l.size_m2 ? l.size_m2 + " m²" : "", esc(l.type)].filter(Boolean).join(" · ");
+  return `<article class="card ${l.active ? "" : "gone"}">
+    ${l.image ? `<div class="img" style="background-image:url('${esc(l.image)}')"></div>` : ""}
+    <div class="body">
+      <div class="price">${euro(l.price_eur)} <small>/ month</small> ${change}</div>
+      <div class="title">${esc(l.area)} · ${facts}</div>
+      <div class="tags">${tags}</div>
+      <div class="meta">First seen ${esc(l.first_seen)} (${daysAgo(l.first_seen)} days ago)</div>
+      <div class="link"><a href="${esc(l.url)}" target="_blank" rel="noopener">View on ${esc(l.source)} ↗</a></div>
+    </div></article>`;
+}
+
+function foot() {
+  const src = lastRun ? Object.entries(lastRun.sources).map(([n, s]) => `${esc(n)}: ${esc(s.status)}, ${s.matched} matched`).join(" · ") : "";
+  const skipped = Object.entries(D.skipped_sites || {}).map(([n, why]) => `${esc(n)} skipped (${esc(why)})`).join(" · ");
+  $("foot").innerHTML = [src, skipped, "Pool and lease are read from listing text, so check the listing to confirm."].filter(Boolean).join("<br>");
+}
+
+["f-beds", "f-area", "f-max", "f-pool", "f-short", "f-gone", "f-sort"].forEach(id => $(id).addEventListener("input", render));
+stats(); render(); foot();
+</script>
+</body>
+</html>

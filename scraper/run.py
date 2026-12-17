@@ -1,0 +1,152 @@
+"""Daily run: search each source, filter to the criteria, merge with history, write report + dashboard data.
+
+Usage:  python -m scraper.run
+"""
+
+import datetime as dt
+import json
+from pathlib import Path
+
+from . import config
+from .common import area_label, area_matches, classify_lease, classify_pool
+from .sources import buysell, dom
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_FILE = ROOT / "data" / "listings.json"
+DASH_DATA = ROOT / "docs" / "data.js"
+REPORTS = ROOT / "reports"
+
+SOURCES = [buysell, dom]
+
+
+def load_history():
+    if DATA_FILE.exists():
+        return json.loads(DATA_FILE.read_text())
+    return {"listings": {}, "runs": []}
+
+
+def wanted(item):
+    return (
+        item.get("beds") in config.BEDROOMS
+        and area_matches(item.get("location"))
+        and item.get("price_eur") is not None
+        and config.MIN_RENT <= item["price_eur"] <= config.MAX_RENT
+    )
+
+
+def enrich(item, source, old):
+    """Add pool/lease info. Detail pages are only fetched for listings we have not seen before."""
+    if old and old.get("detail_fetched"):
+        for k in ("features", "description", "pool", "lease", "baths", "size_m2", "image"):
+            if item.get(k) in (None, "", []) and old.get(k) not in (None, "", []):
+                item[k] = old[k]
+        item["detail_fetched"] = True
+        return item
+    det = source.details(item["url"])
+    if det:
+        for k, v in det.items():
+            if v not in (None, "", []) and item.get(k) in (None, "", []):
+                item[k] = v
+        item["detail_fetched"] = True
+    text = " ".join([item.get("title", ""), item.get("snippet", ""), " ".join(item.get("features", [])), item.get("description", "")])
+    item["pool"] = classify_pool(text) if det or "pool" in text.lower() else "unknown"
+    item["lease"] = classify_lease(text)
+    return item
+
+
+def main():
+    today = dt.date.today().isoformat()
+    hist = load_history()
+    listings = hist["listings"]
+    run = {"date": today, "sources": {}, "new": [], "price_changes": [], "removed": []}
+    seen_today = set()
+    ok_sources = set()
+
+    for src in SOURCES:
+        print(f"Searching {src.NAME}")
+        try:
+            found = src.search()
+        except Exception as e:  # keep other sources running
+            print(f"  {src.NAME} failed: {e}")
+            run["sources"][src.NAME] = {"status": f"error: {e}", "found": 0, "matched": 0}
+            continue
+        matches = [i for i in found if wanted(i)]
+        print(f"  {len(found)} listings read, {len(matches)} match beds/area/price")
+        run["sources"][src.NAME] = {"status": "ok" if found else "no results", "found": len(found), "matched": len(matches)}
+        if found:
+            ok_sources.add(src.NAME)
+        for item in matches:
+            old = listings.get(item["id"])
+            item = enrich(item, src, old)
+            item["area"] = area_label(item["location"])
+            seen_today.add(item["id"])
+            if old is None:
+                item["first_seen"] = today
+                item["price_history"] = [{"date": today, "price": item["price_eur"]}]
+                run["new"].append(item["id"])
+            else:
+                item["first_seen"] = old["first_seen"]
+                item["price_history"] = old.get("price_history", [])
+                if item["price_eur"] != old.get("price_eur"):
+                    item["price_history"].append({"date": today, "price": item["price_eur"]})
+                    run["price_changes"].append({"id": item["id"], "from": old.get("price_eur"), "to": item["price_eur"]})
+            item["last_seen"] = today
+            item["active"] = True
+            listings[item["id"]] = item
+
+    # Mark listings gone, but only for sources that answered today (a blocked site shouldn't wipe its listings).
+    for lid, l in listings.items():
+        if l.get("active") and lid not in seen_today and l["source"] in ok_sources:
+            l["active"] = False
+            l["removed_on"] = today
+            run["removed"].append(lid)
+
+    hist["runs"] = (hist.get("runs", []) + [run])[-60:]
+    hist["updated"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
+    hist["skipped_sites"] = config.SKIPPED_SITES
+    hist["criteria"] = {
+        "bedrooms": sorted(config.BEDROOMS),
+        "areas": ["Kato Paphos", "Universal"],
+        "lease": "12 months minimum (short-term lets hidden)",
+        "pool": "communal pool preferred",
+    }
+
+    DATA_FILE.parent.mkdir(exist_ok=True)
+    DATA_FILE.write_text(json.dumps(hist, indent=1, ensure_ascii=False, sort_keys=True))
+    DASH_DATA.write_text("window.LISTINGS_DATA = " + json.dumps(hist, ensure_ascii=False) + ";\n")
+    write_report(today, hist, run)
+    print(f"Done: {len(run['new'])} new, {len(run['price_changes'])} price changes, {len(run['removed'])} removed")
+
+
+def _row(l):
+    pool = {"communal": "Communal", "private": "Private", "yes": "Yes", "none": "No", "unknown": "?"}.get(l.get("pool"), "?")
+    return (f"| {l.get('area','')} | {l.get('beds')} | €{l.get('price_eur'):,} | {pool} | {l.get('lease','unknown')} "
+            f"| {l.get('first_seen')} | [{l.get('source')}]({l['url']}) |")
+
+
+def write_report(today, hist, run):
+    L = hist["listings"]
+    active = [l for l in L.values() if l.get("active") and l.get("lease") != "short-term"]
+    active.sort(key=lambda l: (l.get("pool") not in ("communal", "private", "yes"), l.get("price_eur") or 0))
+    head = "| Area | Beds | Rent / month | Pool | Lease | First seen | Link |\n|---|---|---|---|---|---|---|"
+    lines = [f"# Paphos rentals – {today}", "",
+             "1–2 bed apartments in Kato Paphos / Universal, 12+ month lets, communal pool preferred.", ""]
+    for name, s in run["sources"].items():
+        lines.append(f"- **{name}**: {s['status']}, {s['found']} read, {s['matched']} matched")
+    for site, why in hist.get("skipped_sites", {}).items():
+        lines.append(f"- **{site}**: skipped. {why}")
+    lines += ["", f"## New today ({len(run['new'])})", ""]
+    new = [L[i] for i in run["new"] if L[i].get("lease") != "short-term"]
+    lines += [head] + [_row(l) for l in new] if new else ["None."]
+    lines += ["", f"## Price changes ({len(run['price_changes'])})", ""]
+    lines += [f"- [{L[c['id']]['title']}]({L[c['id']]['url']}): €{c['from']:,} → €{c['to']:,}" for c in run["price_changes"]] or ["None."]
+    lines += ["", f"## No longer listed ({len(run['removed'])})", ""]
+    lines += [f"- [{L[i]['title']}]({L[i]['url']}) (€{L[i]['price_eur']:,})" for i in run["removed"]] or ["None."]
+    lines += ["", f"## All current matches ({len(active)})", "", head] + [_row(l) for l in active]
+    REPORTS.mkdir(exist_ok=True)
+    (REPORTS / f"{today}.md").write_text("\n".join(lines) + "\n")
+    (REPORTS / "latest.md").write_text("\n".join(lines) + "\n")
+
+
+if __name__ == "__main__":
+    main()
