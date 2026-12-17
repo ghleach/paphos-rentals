@@ -15,18 +15,16 @@ jobs:
           set +e
           mkdir -p pages
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-          get() { code=$(curl -s -L -m 30 -A "$UA" -o "pages/$1.html" -w "%{http_code} %{url_effective}" "$2"); echo "$1 $code $(wc -c < pages/$1.html)" | tee -a pages/status.txt; sleep 2; }
-          get buyrent_robots "https://buyrent.com.cy/robots.txt"
-          get buyrent "https://buyrent.com.cy/to-rent/paphos"
-          get fox_robots "https://foxrealty.com.cy/robots.txt"
-          get fox "https://foxrealty.com.cy/for-rent/properties/paphos/"
-          get remax_robots "https://www.remax.com.cy/robots.txt"
-          get remax "https://www.remax.com.cy/_/Cyprus/Paphos"
-          get cyprop_robots "https://www.cyprusproperties.com.cy/robots.txt"
-          get cyprop "https://www.cyprusproperties.com.cy/rent/search"
-          get chris_robots "https://chris-michael.com.cy/robots.txt"
-          get chris "https://chris-michael.com.cy/property-for-rent-in-cyprus/paphos-property/"
-          get tps_robots "https://www.thepropertyshoppaphos.com/robots.txt"
-          get tps "https://www.thepropertyshoppaphos.com/"
+          get() { code=$(curl -s -L -m 30 -A "$UA" -o "pages/$1.html" -w "%{http_code} %{url_effective}" "$2"); echo "$1 $code $(wc -c < pages/$1.html)" | tee -a pages/status2.txt; sleep 2; }
+          get br_kato "https://buyrent.com.cy/to-rent/paphos/kato-paphos"
+          get br_univ "https://buyrent.com.cy/to-rent/paphos/universal"
+          get br_tomb "https://buyrent.com.cy/to-rent/paphos/tombs-of-the-kings"
+          get tps_lr "https://www.thepropertyshoppaphos.com/listing/longrent/"
+          get tps_d "https://www.thepropertyshoppaphos.com/listing/longrent/tombs-of-kings-3-bedroom-apartment-rtl519/"
+          get cp_kato "https://www.cyprusproperties.com.cy/rent/search?area_1%5B%5D=3&area_2%5B%5D=903"
+          get cp_univ "https://www.cyprusproperties.com.cy/rent/search?area_1%5B%5D=3&area_2%5B%5D=743&area_3%5B%5D=1058"
+          get cp_d "https://www.cyprusproperties.com.cy/property/44151"
+          get chris_d "https://chris-michael.com.cy/property/paphos-properties-modern-two-bedroom-apartment-19441/"
+          get chris_p2 "https://chris-michael.com.cy/property-for-rent-in-cyprus/paphos-property/page/2/"
           git config user.name probe; git config user.email probe@users.noreply.github.com
           git add pages; git commit -qm "probe pages"; git push
