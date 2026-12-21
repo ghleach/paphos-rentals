@@ -6,12 +6,12 @@
 - **INDEX.cy**: ok, 27 read, 12 matched
 - **OnlineCyprus**: ok, 21 read, 10 matched
 - **Paphos Direct**: ok, 659 read, 31 matched
-- **Paphos Long Term Property Rentals**: ok, 25 read, 1 matched
-- **Cyprus101**: no results, 0 read, 0 matched
+- **Paphos Long Term Property Rentals**: ok, 26 read, 1 matched
+- **Cyprus101**: ok, 2 read, 1 matched
 - **Zyprus**: ok, 23 read, 1 matched
 - **Unique Cyprus Homes**: ok, 7 read, 2 matched
 - **BuyRent**: ok, 57 read, 40 matched
-- **Cyprus Properties**: ok, 141 read, 1 matched
+- **Cyprus Properties**: ok, 139 read, 1 matched
 - **The Property Shop Paphos**: ok, 2 read, 0 matched
 - **Chris Michael**: ok, 12 read, 0 matched
 - **bazaraki.com**: skipped. Blocks automated visitors with a Cloudflare 'verify you are human' check.
