@@ -47,7 +47,7 @@
   a { color: var(--accent); }
   .empty { color: var(--muted); padding: 40px 0; text-align: center; }
   footer { max-width: 1200px; margin: auto; padding: 0 24px 40px; color: var(--muted); font-size: 13px; }
-  .tabs { display: flex; gap: 8px; margin-top: 14px; }
+  .tabs { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; align-items: center; }
   .tabs button { font: inherit; padding: 7px 14px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
   .tabs button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
   .hide { display: none !important; }
@@ -65,14 +65,15 @@
   <h1>Paphos apartments</h1>
   <div class="sub" id="criteria"></div>
   <div class="stats" id="stats"></div>
-  <div class="tabs"><button id="t-long" class="on">Long-term (12+ months)</button><button id="t-short">Short stays (1–3 months)</button><button id="t-sale">For sale</button></div>
+  <div class="tabs"><button id="t-long" class="on">Long-term (12+ months)</button><button id="t-short">Short stays (1–3 months)</button><button id="t-sale">For sale</button>
+    <label style="margin-left:auto">Currency <select id="cur"><option value="EUR">Euro (€)</option><option value="AUD">Australian dollar (A$)</option></select></label></div>
 </header>
 
 <div class="controls" id="long-controls">
   <label>Beds <select id="f-beds"><option value="">1 or 2</option><option>1</option><option>2</option></select></label>
   <label>Area <select id="f-area"><option value="">Both</option><option>Kato Paphos</option><option>Universal</option></select></label>
   <label>Site <select id="f-src"><option value="">All</option></select></label>
-  <label>Max € <input type="number" id="f-max" step="50" placeholder="any"></label>
+  <label>Max <span class="cur-sym">€</span> <input type="number" id="f-max" step="50" placeholder="any"></label>
   <label><input type="checkbox" id="f-pool"> Pool only</label>
   <label id="l-short"><input type="checkbox" id="f-short"> Include short-term</label>
   <label><input type="checkbox" id="f-gone"> Include removed</label>
@@ -104,14 +105,17 @@
 </main>
 <footer id="foot"></footer>
 
-<script>const V = Date.now(); document.write('<script src="data.js?v=' + V + '"><\/script><script src="sales-data.js?v=' + V + '"><\/script>');</script>
+<script>const V = Date.now(); document.write('<script src="data.js?v=' + V + '"><\/script><script src="sales-data.js?v=' + V + '"><\/script><script src="fx.js?v=' + V + '"><\/script>');</script>
 <script>
 const RENT = window.LISTINGS_DATA || { listings: {}, runs: [] };
 const SALE = window.SALES_DATA || { listings: {}, runs: [] };
 const rentAll = Object.values(RENT.listings);
 let saleMode = false, D = RENT, all = rentAll;
 const $ = id => document.getElementById(id);
-const euro = n => n == null ? "?" : "€" + n.toLocaleString("en-GB");
+const FX = window.FX || null;
+let cur = (localStorage.getItem("cur") === "AUD" && FX) ? "AUD" : "EUR";
+const rate = () => cur === "AUD" ? FX.AUD : 1;
+const euro = n => n == null ? "?" : (cur === "AUD" ? "A$" : "€") + Math.round(n * rate()).toLocaleString("en-GB");
 const daysAgo = d => Math.round((Date.now() - new Date(d + "T00:00:00Z")) / 864e5);
 const hasPool = l => ["communal", "private", "yes"].includes(l.pool);
 const poolText = { communal: "Communal pool", private: "Private pool", yes: "Pool", none: "No pool listed", unknown: "Pool unknown" };
@@ -123,7 +127,8 @@ function header() {
   $("criteria").textContent = (saleMode
     ? "1–2 bedroom apartments for sale in Kato Paphos and Universal, communal pool preferred. "
     : "1–2 bedroom apartments in Kato Paphos and Universal, 12+ month lets, communal pool preferred. ") +
-    (D.updated ? "Last checked " + new Date(D.updated).toLocaleString() + "." : "Not run yet.");
+    (D.updated ? "Last checked " + new Date(D.updated).toLocaleString() + "." : "Not run yet.") +
+    (cur === "AUD" ? ` Prices converted at €1 = A$${FX.AUD} (European Central Bank, ${FX.date}); the listing's own price is in euros.` : "");
 }
 
 function stats() {
@@ -149,7 +154,7 @@ function render() {
   const poolOnly = $("f-pool").checked, short = $("f-short").checked, gone = $("f-gone").checked, sort = $("f-sort").value;
   let rows = all.filter(l =>
     (gone || l.active) && (short || l.lease !== "short-term") && (!beds || l.beds == beds) &&
-    (!area || l.area === area) && (!src || l.source === src) && (l.price_eur || 0) <= max && (!poolOnly || hasPool(l)));
+    (!area || l.area === area) && (!src || l.source === src) && (l.price_eur || 0) * rate() <= max && (!poolOnly || hasPool(l)));
   const by = {
     price: (a, b) => a.price_eur - b.price_eur,
     new: (a, b) => b.first_seen.localeCompare(a.first_seen) || a.price_eur - b.price_eur,
@@ -263,6 +268,16 @@ function tab(name) {
   if (short) renderShort();
   history.replaceState(null, "", name === "long" ? "#" : "#" + name);
 }
+$("cur").value = cur;
+if (!FX) $("cur").disabled = true;
+$("cur").addEventListener("input", () => {
+  cur = $("cur").value; localStorage.setItem("cur", cur);
+  document.querySelectorAll(".cur-sym").forEach(e => e.textContent = cur === "AUD" ? "A$" : "€");
+  $("f-max").value = "";
+  header(); stats(); render();
+  if (!$("short-main").classList.contains("hide")) renderShort();
+});
+document.querySelectorAll(".cur-sym").forEach(e => e.textContent = cur === "AUD" ? "A$" : "€");
 $("t-long").onclick = () => tab("long"); $("t-short").onclick = () => tab("short"); $("t-sale").onclick = () => tab("sale");
 ["s-in", "s-nights", "s-beds", "s-pool"].forEach(id => $(id).addEventListener("input", renderShort));
 tab(["#short", "#sale"].includes(location.hash) ? location.hash.slice(1) : "long");

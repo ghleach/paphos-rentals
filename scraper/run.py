@@ -202,4 +202,8 @@ def write_report(today, hist, run):
 if __name__ == "__main__":
     if "--sale" in sys.argv[1:]:
         use_sale_mode()
+    else:
+        from . import fx
+        print("Exchange rate")
+        fx.update()
     main()
