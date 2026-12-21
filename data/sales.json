@@ -1461,6 +1461,98 @@
    "url": "https://www.cyprusproperties.com.cy/property/43724",
    "washer": false
   },
+  "dom:167505": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "For sale 1 bedroom apartment under construction, located on the beach in the area of Kato Paphos, Paphos. The project consists of 2 towers and a complex of villas that have already been built. Considering the fact that permits for the construction of high-rise buildings in Paphos will no longer be issued, this is the only high-rise in the premium segment in the city. The project has a large communal swimming pool, an indoor heated pool and a large-scale SPA area with thermal rooms and beauty treatments, as well as a gym with a yoga area. There will be a store with branded clothes and a restaurant on the territory of the complex. The apartment has high ceilings, underfloor heating and VRF air conditioning system. Natural marble, granite, and wood were used in the decoration. Spacious bedrooms with panoramic sea views. Underground parking and a dedicated storage room. The apartment is fully ready to move in. Different forms of payment are accepted. The completion date is September 2026.",
+   "detail_fetched": true,
+   "features": [
+    "Heating",
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "New building",
+    "Gated complex",
+    "Appliances",
+    "Title deed",
+    "Storage room"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "dom:167505",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9mMDYvZjA2OTBiZGQ1NDM5Mzg2NmNiZjcyNDliZjRmZGU0N2UuanBn",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Kato Paphos · Paphos",
+   "pool": "communal",
+   "price_eur": 850000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 850000
+    }
+   ],
+   "size_m2": 117,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "New 1-bedroom apartment in Paphos / Kato Paphos",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/sale/167505/",
+   "washer": false
+  },
+  "dom:167535": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "For sale 2 bedroom apartment under construction, located on the beach in the area of Kato Paphos, Paphos. The project consists of 2 towers and a complex of villas that have already been built. Considering the fact that permits for the construction of high-rise buildings in Paphos will no longer be issued - this is the only premium high-rise in the city. The project has a large communal swimming pool, an indoor heated pool and a large-scale SPA area with thermal rooms and beauty treatments, as well as a gym with a yoga area. There will be a store with branded clothes and a restaurant on the territory of the complex. The apartment has high ceilings, underfloor heating and VRF air conditioning system. Natural marble, granite, and wood were used in the decoration. Spacious bedrooms with panoramic sea views. Underground parking and a dedicated storage room. The apartment is fully ready to move in. Various forms of payment are accepted. The completion date is in September 2026.",
+   "detail_fetched": true,
+   "features": [
+    "Heating",
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "New building",
+    "Gated complex",
+    "Appliances",
+    "Title deed",
+    "Storage room"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "dom:167535",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay81ZDAvNWQwYWI2ZTY0YzVhMDQ5ODgwOTI1ODgwZGU4YTg3NjQuanBn",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Kato Paphos · Paphos",
+   "pool": "communal",
+   "price_eur": 1780000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 1780000
+    }
+   ],
+   "size_m2": 176,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "New 2-bedroom apartment in Paphos / Kato Paphos",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/sale/167535/",
+   "washer": false
+  },
   "dom:183880": {
    "active": true,
    "area": "Kato Paphos",
@@ -2579,7 +2671,7 @@
    "washer": false
   },
   "dom:245270": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -2598,6 +2690,7 @@
      "price": 440000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 105,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2607,7 +2700,7 @@
    "washer": false
   },
   "dom:245271": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -2626,6 +2719,7 @@
      "price": 440000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 105,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2635,7 +2729,7 @@
    "washer": false
   },
   "dom:245272": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -2654,6 +2748,7 @@
      "price": 450000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 105,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2663,7 +2758,7 @@
    "washer": false
   },
   "dom:245273": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -2682,6 +2777,7 @@
      "price": 450000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 105,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2691,7 +2787,7 @@
    "washer": false
   },
   "dom:245274": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -2710,6 +2806,7 @@
      "price": 460000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 105,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2719,7 +2816,7 @@
    "washer": false
   },
   "dom:245275": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -2738,6 +2835,7 @@
      "price": 460000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 105,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2747,7 +2845,7 @@
    "washer": false
   },
   "dom:245370": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -2766,6 +2864,7 @@
      "price": 425000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 95,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2775,7 +2874,7 @@
    "washer": false
   },
   "dom:245441": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -2794,6 +2893,7 @@
      "price": 490000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 109,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2803,7 +2903,7 @@
    "washer": false
   },
   "dom:245442": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -2822,6 +2922,7 @@
      "price": 495000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 117,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2831,7 +2932,7 @@
    "washer": false
   },
   "dom:245443": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -2850,6 +2951,7 @@
      "price": 465000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 114,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2859,7 +2961,7 @@
    "washer": false
   },
   "dom:246286": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -2878,6 +2980,7 @@
      "price": 455000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 115,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2887,7 +2990,7 @@
    "washer": false
   },
   "dom:246287": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -2906,6 +3009,7 @@
      "price": 495000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 124,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2915,7 +3019,7 @@
    "washer": false
   },
   "dom:246288": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -2934,6 +3038,7 @@
      "price": 505000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 169,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2943,7 +3048,7 @@
    "washer": false
   },
   "dom:246291": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -2962,6 +3067,7 @@
      "price": 380000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 97,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2971,7 +3077,7 @@
    "washer": false
   },
   "dom:246292": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -2990,6 +3096,7 @@
      "price": 370000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 97,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2999,7 +3106,7 @@
    "washer": false
   },
   "dom:246293": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -3018,6 +3125,7 @@
      "price": 415000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 97,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -3027,7 +3135,7 @@
    "washer": false
   },
   "dom:246294": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -3046,6 +3154,7 @@
      "price": 405000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 97,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -3055,7 +3164,7 @@
    "washer": false
   },
   "dom:246295": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -3074,6 +3183,7 @@
      "price": 529000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 150,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -3083,7 +3193,7 @@
    "washer": false
   },
   "dom:246296": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -3102,6 +3212,7 @@
      "price": 490000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 146,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -3111,7 +3222,7 @@
    "washer": false
   },
   "dom:246344": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 1,
    "beds": 1,
@@ -3130,6 +3241,7 @@
      "price": 380000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 76,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -3139,7 +3251,7 @@
    "washer": false
   },
   "dom:246345": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -3158,6 +3270,7 @@
      "price": 525000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 114,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -3167,7 +3280,7 @@
    "washer": false
   },
   "dom:246346": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -3186,6 +3299,7 @@
      "price": 530000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 104,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -3195,7 +3309,7 @@
    "washer": false
   },
   "dom:246384": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -3214,6 +3328,7 @@
      "price": 650000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 127,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -3227,14 +3342,27 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246413",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay81YjQvNWI0MWM0NjQzNzZmOTM4Y2M3MGI2MDAwMmI3NjcyNzkuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 555000,
    "price_history": [
     {
@@ -3255,14 +3383,26 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246414",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9mYTYvZmE2ZjQwNGM1MWVjODI2ZTBlNTY5MTZhMWExZDVmNDYuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 575000,
    "price_history": [
     {
@@ -3283,14 +3423,27 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246415",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9hZTEvYWUxYTVjYjc0OTY4ZjU0NDFiNWI1MjIxZjgyOTk1MDAuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 700000,
    "price_history": [
     {
@@ -3311,14 +3464,27 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in the Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 400 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna, and Jacuzzi; reception and recreation area, a gym, and a children's playground. The complex is conveniently located: 400 m from the Lidl supermarket, 200 m from the Private British School, 1 km from the Tombs of the Kings Archaeological Park, and within walking distance of cafes, restaurants, and bars. This is a comprehensive investment solution that delivers high, stable rental income, including professional rental management and a full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246421",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yNDMvMjQzNTMzZDRjODRmMTQ2YWRlOTgwZGYxYWE2M2VmMzguanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 590000,
    "price_history": [
     {
@@ -3339,14 +3505,27 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246427",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9hMWIvYTFiYTJiZjJlNjM1NGYxM2E2NzYwYTRmNmM4MWIwNzEuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 530000,
    "price_history": [
     {
@@ -3367,14 +3546,26 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246428",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yNTQvMjU0MjA5Y2ZiYjg3M2QyMmY0ZjllZTVlNDJiNWY1MWEuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 530000,
    "price_history": [
     {
@@ -3395,14 +3586,27 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246436",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay85YTYvOWE2ZmU4ODRhNGI4NDA1MjhjODIxMDM5NTg1YjhhYWEuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 530000,
    "price_history": [
     {
@@ -3423,14 +3627,27 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246439",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay82MzQvNjM0NTE1MWRhZjk3OGVlY2I1MGJmNjg1NDEwYmY4MDMuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 555000,
    "price_history": [
     {
@@ -3451,14 +3668,27 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246444",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9jYzYvY2M2ZGNlNTZjODMwYzQ1ODI5YzEyMDE0YWY3NjZjNzkuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 575000,
    "price_history": [
     {
@@ -3479,14 +3709,27 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246453",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay81NmQvNTZkM2RkZmQwZWNiYWIyNDU1ODQwODYyOTQ5NTg0ZmMuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 575000,
    "price_history": [
     {
@@ -3507,14 +3750,26 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246455",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9jZWQvY2VkM2Q2MTFiYWZmM2VjYTlmOTM5YTRiYjJkMDMxNGQuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 730000,
    "price_history": [
     {
@@ -3535,14 +3790,26 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. It is a residential apartment complex with developed infrastructure, located just 500 meters from the Paphos promenade and Venus Beach, the most popular beach in Paphos. The complex's infrastructure includes: an outdoor swimming pool and recreation area, a landscaped green park, a spa center with a heated pool, sauna and Jacuzzi; reception and recreation area, a gym and a children's playground.The complex has a convenient location: 400 m from Lidl supermarket, 200 m from Private British School, 1 km from Tombs of the Kings Archaeological Park, within walking distance from cafes, restaurants and bars.This is an excellent comprehensive investment solution aimed at obtaining a high and stable rental income, which includes professional rental management and full VAT refund on real estate.",
+   "detail_fetched": true,
+   "features": [
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Jacuzzi",
+    "Pool",
+    "New building"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246457",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9lM2EvZTNhZDg1ODA2ZGFhNzllYTE3MDdmYTVlNzAzZmEzMTAuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 610000,
    "price_history": [
     {
@@ -3563,14 +3830,24 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. Exclusive residential, investment complex in Paphos, located just 200 meters from the beach and the promenade. The project includes modern studios, apartments with 1-3 bedrooms and penthouses, most of which have panoramic sea views. Infrastructure of the complex: lobby, restaurant, spa, gym, shop, three outdoor pools. The complex is located in one of the most sought-after locations in the city: first line on one of the most prestigious streets of Paphos, opposite the UNESCO World Heritage Site, walking distance to the promenade and Venus Beach, a few minutes to Kato Paphos Harbor, near Kings Avenue Mall, restaurants and all urban infrastructure, convenient access to main roads and public transport.",
+   "detail_fetched": true,
+   "features": [
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246470",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9lODMvZTgzMGYwOTU0MzQ3OTBlYjM3ODZjYzI0ZjkwNjU0NjAuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 530000,
    "price_history": [
     {
@@ -3591,14 +3868,24 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. Exclusive residential, investment complex in Paphos, located just 200 meters from the beach and the promenade. The project includes modern studios, apartments with 1-3 bedrooms and penthouses, most of which have panoramic sea views. Infrastructure of the complex: lobby, restaurant, spa, gym, shop, three outdoor pools. The complex is located in one of the most sought-after locations in the city: first line on one of the most prestigious streets of Paphos, opposite the UNESCO World Heritage Site, walking distance to the promenade and Venus Beach, a few minutes to Kato Paphos Harbor, near Kings Avenue Mall, restaurants and all urban infrastructure, convenient access to main roads and public transport.",
+   "detail_fetched": true,
+   "features": [
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246480",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9kNjYvZDY2NzlhZmFkOWEwOTdmOTAwZWY3YTdjMDA3MjU5NjIuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 540000,
    "price_history": [
     {
@@ -3619,14 +3906,24 @@
    "area": "Kato Paphos",
    "baths": 1,
    "beds": 1,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. Exclusive residential, investment complex in Paphos, located just 200 meters from the beach and the promenade. The project includes modern studios, apartments with 1-3 bedrooms and penthouses, most of which have panoramic sea views. Infrastructure of the complex: lobby, restaurant, spa, gym, shop, three outdoor pools. The complex is located in one of the most sought-after locations in the city: first line on one of the most prestigious streets of Paphos, opposite the UNESCO World Heritage Site, walking distance to the promenade and Venus Beach, a few minutes to Kato Paphos Harbor, near Kings Avenue Mall, restaurants and all urban infrastructure, convenient access to main roads and public transport.",
+   "detail_fetched": true,
+   "features": [
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246481",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay84MzQvODM0M2Y4MWNmYzZkOWY2MDdjMjBkODVlMjY4YWQ0OTIuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 430000,
    "price_history": [
     {
@@ -3647,14 +3944,24 @@
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
+   "description": "Apartment for sale in Tombs of the Kings, Paphos. Exclusive residential, investment complex in Paphos, located just 200 meters from the beach and the promenade. The project includes modern studios, apartments with 1-3 bedrooms and penthouses, most of which have panoramic sea views. Infrastructure of the complex: lobby, restaurant, spa, gym, shop, three outdoor pools. The complex is located in one of the most sought-after locations in the city: first line on one of the most prestigious streets of Paphos, opposite the UNESCO World Heritage Site, walking distance to the promenade and Venus Beach, a few minutes to Kato Paphos Harbor, near Kings Avenue Mall, restaurants and all urban infrastructure, convenient access to main roads and public transport.",
+   "detail_fetched": true,
+   "features": [
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Pool",
+    "New building",
+    "Storage room"
+   ],
    "first_seen": "2026-12-21",
    "id": "dom:246482",
-   "image": null,
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8zYTYvM2E2NDhiNDMxMWYxOTczMjlkYmViZmVmZGYzMDdiMmEuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
    "lease": null,
    "location": "Tombs Of the Kings · Paphos",
-   "pool": "unknown",
+   "pool": "communal",
    "price_eur": 655000,
    "price_history": [
     {
@@ -3690,7 +3997,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay85ZmUvOWZlZDg2ODIyODRhOWI4ZTJkODBmNzMyMzYwNGJkN2MuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 430000,
@@ -3728,7 +4034,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay80MzAvNDMwOWVmMTk4NDAxNjg2NTQzMjdiODc2YzVkNDQ1ZjUuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 690000,
@@ -3767,7 +4072,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yNDAvMjQwMWQ4Y2Y0MTBkYzZmYjI3OGQxZjdiZTY3MThhN2MuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 700000,
@@ -3806,7 +4110,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yODQvMjg0M2NmNTc0N2YwOWJjYjVmODU3NWE3OTU5NTg2NGMuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 600000,
@@ -3845,7 +4148,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9kOGMvZDhjMWQ1M2M3MmY4M2ZkZDc2ODVkYzM4MzAxZmE2OGEuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 630000,
@@ -3884,7 +4186,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9lNmIvZTZiYWQ4MGY3ZDNiMGYzMTM3NDhkNWEzYzc4NTM1YzcuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 600000,
@@ -3923,7 +4224,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8xNzQvMTc0MzUwMGE1YjUyNGUwMTc1MWM1OGVkYmYyMDlkODAuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 630000,
@@ -3962,7 +4262,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9iN2EvYjdhNzMwZDg3NDM3OGQyMzdjNTBkNTQ3MmU1NjIzZTEuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 710000,
@@ -4001,7 +4300,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9jOTkvYzk5ZmYzYWY5ZWFkYWQ4YmU3M2ExMWY2ODNmMWRjYzIuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 700000,
@@ -4040,7 +4338,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9iMjEvYjIxNDVmMTVjYjc4MTFkZmNjMTFjNzQ1NmI5NTU3MjQuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 715000,
@@ -4079,7 +4376,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay85NTEvOTUxMmM4M2Q1NGZiNDRmYzM0ZjQ1YjM3NmE3OTZlYjQuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 680000,
@@ -4118,7 +4414,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay82MmQvNjJkMmJlMzk0YzRlNGE1MTI2OGEyNjYwOTJhZDVjNTUuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 690000,
@@ -4157,7 +4452,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9jOTAvYzkwZmI0YzNlNmJmNDNjNWQ3MjIyNDI1ZDliNDJmOTQuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 715000,
@@ -4195,7 +4489,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay80NTAvNDUwMTBjMjkyYTc2Y2QyNDE3MzFkYTFiMGUxMjAzMGUuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 560000,
@@ -4233,7 +4526,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8zMGEvMzBhYmQ0YTI0NGNjODYzNjQyY2EwYjJjNTVjZDI1YjcuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 795000,
@@ -4271,7 +4563,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8wODkvMDg5NGU1NjhjNjBiOGI1YzdlMDc4NmRiYjk4M2E5YTMuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 795000,
@@ -4309,7 +4600,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9mY2MvZmNjY2RhYmNiM2QwYzQwMWQ1Yzg0MDAxY2ZlZmQ0N2YuanBlZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 660000,
@@ -4352,7 +4642,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay80NGMvNDRjN2U2MmNlMzIwNmMzYzUyNDM2MDJlN2ZhMjk3ZGMuanBn",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 510000,
@@ -4395,7 +4684,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8zMjgvMzI4NTM0MjliNjQzOGE1MGU4NTVkYTM3YTMwZGFkNTAuanBn",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 510000,
@@ -4438,7 +4726,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9hZDQvYWQ0MTZlZjNhOWU3YWM0YjY3Y2RlNDdkMzA5NDUzNTcuanBn",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 530000,
@@ -4481,7 +4768,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9mNzgvZjc4Mzc4OTI5ZTI3ZjQwY2M3NDUwNTE4NzAzYWI3MTguanBn",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 360000,
@@ -4524,7 +4810,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9lZTQvZWU0M2NjYjMxYTQ3ZWJhYjEzN2U0ZjRkYTc0M2QzODYuanBn",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 530000,
@@ -4567,7 +4852,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9mOTMvZjkzZGVmNWQwYmZkM2ZmZDI0MjVhMWE3MDA5ZWVlNDEuanBn",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 670000,
@@ -4610,7 +4894,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9jM2QvYzNkMjc1NmM3NWNiYTE4ZWJhMmJlYTExNmQ4ZDU1MDIuanBn",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 670000,
@@ -4649,7 +4932,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yZGYvMmRmNTQ2NGM3MjNkM2I4MmEwZDIyYzE2ZmU3ZjhmOTMuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 330000,
@@ -4688,7 +4970,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay85MTUvOTE1NGIzNzAzNDBjOTk1NzU0ZGMzMGRhYjVlN2RmMzEuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 405000,
@@ -4727,7 +5008,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay80YWIvNGFiNTNiYTJiM2VmYzJiYjFmYmQ0Njk2ZjllNzUzMmYuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs Of the Kings · Paphos",
    "pool": "communal",
    "price_eur": 405000,
@@ -4765,7 +5045,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/ZDYzMmZiYTItZTAxYS00OTZmLWIxMTEtMDk1OWEyMjg3MGM1LTIwMjYxMTEwLWM0NmY5MTZmZWM4ZTcyMjZkY2FiMjg1Yjc3NDQ1ODJiLTIwMjYxMTEwLXNjcmVlbnNob3QtMjAyNi0xMS0xMC0xMjQ2MzktZWRpdGVkLmpwZw",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos · Paphos",
    "pool": "none",
    "price_eur": 380000,
@@ -4802,7 +5081,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9mZjgvZmY4YzY3NGNmMjRhOTI5ODYzMTczNTM3YTFiMmVhYzguanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal · Paphos",
    "pool": "none",
    "price_eur": 277000,
@@ -4839,7 +5117,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8wOTMvMDkzOWM4ZjRkNmJlM2Y5ODJkZGVlNGIzNGIxYzAxYzcuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal · Paphos",
    "pool": "none",
    "price_eur": 294000,
@@ -4876,7 +5153,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9lMDgvZTA4OGQzMmM3YWI1NmZlMmE3MWU5MDA3NjBhOGM1MWUuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos · Paphos",
    "pool": "communal",
    "price_eur": 533000,
@@ -4913,7 +5189,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9iYmMvYmJjYTk1YjhhYjk5YmI5MTYxMDQ3ZGFhMDkwOWRlZDIuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos · Paphos",
    "pool": "communal",
    "price_eur": 541000,
@@ -4950,7 +5225,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8zZDcvM2Q3NzExNTFiODI4MjI2ZWU3OGIwZjg0Mzg5ZGIxMDIuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal · Paphos",
    "pool": "communal",
    "price_eur": 423000,
@@ -4987,7 +5261,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9jZTcvY2U3MTc1Y2VkNjgzNjcwNTUzMmNlZDVmNGFjNTllMTEuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos · Paphos",
    "pool": "communal",
    "price_eur": 700000,
@@ -5024,7 +5297,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9lMjUvZTI1YWNiYzQ3OTBhODVhODI0Zjg4MzkyZDdmMTgwYjYuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos · Paphos",
    "pool": "communal",
    "price_eur": 750000,
@@ -5061,7 +5333,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yM2YvMjNmMjNjOWU4ZTMwNmZhY2RmZDQwOGVkN2YzZThkNGUuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos · Paphos",
    "pool": "communal",
    "price_eur": 680000,
@@ -5098,7 +5369,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9hNzUvYTc1NDEyMDAzYWMyNzg3NjU2NDZkYjViNzEwNDIwMTcuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos · Paphos",
    "pool": "communal",
    "price_eur": 660000,
@@ -5138,7 +5408,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay9jZWIvY2ViMThmOWY5Y2M2ZGE5ZTJkMDVlNWIxM2Y3ZjY0N2MuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal · Paphos",
    "pool": "communal",
    "price_eur": 340000,
@@ -5178,7 +5447,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay85NTkvOTU5YzAyMTVkNjk1MDAwMjEyNWYxZTQ1NDViYjViNGUuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal · Paphos",
    "pool": "communal",
    "price_eur": 350000,
@@ -5218,7 +5486,6 @@
    "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay85NWUvOTVlY2QwYjcwZjRmODBkZTVmNWEwNzkzYmQzOTg2N2QuanBn",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal · Paphos",
    "pool": "communal",
    "price_eur": 465000,
@@ -5387,6 +5654,98 @@
    "url": "https://dom.com.cy/en/catalog/sale/250190/",
    "washer": false
   },
+  "dom:250709": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 1,
+   "description": "An off-plan apartment for sale, located on the seafront in the Kato Paphos area of Paphos. The development consists of two towers and a complex of villas, which have already been completed. Given that building permits for high-rise buildings in Paphos will no longer be issued, this is the only premium-segment high-rise in the city. The project features a large communal pool, a heated indoor pool, and a spacious spa area with thermal treatment rooms and beauty treatments, as well as a gym with a yoga area. The complex will also include a boutique selling designer clothing and a restaurant. The apartment features high ceilings, water-based underfloor heating, and a VRF air conditioning system. The finishes include natural marble, granite, and wood. Spacious bedrooms offer panoramic sea views. Underground parking and a dedicated storage room are included. The apartment is fully move-in ready. Various payment methods are accepted. Completion is scheduled for September 2026.",
+   "detail_fetched": true,
+   "features": [
+    "Heating",
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "New building",
+    "Gated complex",
+    "Appliances",
+    "Title deed",
+    "Storage room"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "dom:250709",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay81MmIvNTJiZmU4NDM3OWQyMzkwMzcyMDYyMTkzMTBhZmI3MTEuanBn",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Kato Paphos · Paphos",
+   "pool": "communal",
+   "price_eur": 880000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 880000
+    }
+   ],
+   "size_m2": 80,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "New 1-bedroom apartment in Paphos / Kato Paphos",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/sale/250709/",
+   "washer": false
+  },
+  "dom:250710": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "For sale 2 bedroom apartment under construction, located on the beach in the area of Kato Paphos, Paphos. The project consists of 2 towers and a complex of villas that have already been built. Considering the fact that permits for the construction of high-rise buildings in Paphos will no longer be issued - this is the only premium high-rise in the city. The project has a large communal swimming pool, an indoor heated pool and a large-scale SPA area with thermal rooms and beauty treatments, as well as a gym with a yoga area. There will be a store with branded clothes and a restaurant on the territory of the complex. The apartment has high ceilings, underfloor heating and VRF air conditioning system. Natural marble, granite, and wood were used in the decoration. Spacious bedrooms with panoramic sea views. Underground parking and a dedicated storage room. The apartment is fully ready to move in. Various forms of payment are accepted. The completion date is in September 2026.",
+   "detail_fetched": true,
+   "features": [
+    "Heating",
+    "Children’s Playground",
+    "Sauna",
+    "Elevator",
+    "Parking",
+    "Gym",
+    "Furniture",
+    "Pool",
+    "Air conditioning",
+    "New building",
+    "Gated complex",
+    "Appliances",
+    "Title deed",
+    "Storage room"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "dom:250710",
+   "image": "https://dom.com.cy/img/2/og/1200/1/dXBsb2FkL2libG9jay8yMDcvMjA3MzUxYzcyZTJkMmVkY2QwNjM0YmIzZTk4NzY5NGEuanBn",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Kato Paphos · Paphos",
+   "pool": "communal",
+   "price_eur": 1600000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 1600000
+    }
+   ],
+   "size_m2": 128,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "New 2-bedroom apartment in Paphos / Kato Paphos",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/sale/250710/",
+   "washer": false
+  },
   "dom:71573": {
    "active": true,
    "area": "Universal",
@@ -5466,6 +5825,47 @@
    "url": "https://index.cy/sale/10039187-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
+  "index:10059989": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "Introducing a new development of luxury apartments in a prime location in the heart of Kato Paphos, just steps away from the sparkling Mediterranean Sea.\nNestled in a coveted address, these exquisite residences offer an unrivaled lifestyle combining comfort, convenience, and modern elegance. Rising six levels high and featuring striking contemporary architecture, the development stands out as a landmark within the city.\nResidents enjoy spacious living areas, floor-to-ceiling windows that flood the interiors with natural light, and private balconies designed for relaxation while taking in panoramic views.\nInside, the apartments and penthouses are finished to exacting standards using contemporary materials that enhance the spacious open-plan layouts. The modern luxury specifications include underfloor heating in the penthouses, concealed VRV air-conditioning systems, and Italian-designed kitchens with Corian worktops, all thoughtfully selected to create a sophisticated and minimalist aesthetic.\nThe ground floor is dedicated to lifestyle and convenience, offering a range of leisure facilities designed to enhance everyday living. Planned amenities include:\n✔ Fully equipped gym\n✔ Coffee shop\n✔ Boutique retail stores\n✔ Beautiful communal swimming pool\n✔ Spacious sun deck\n✔ Landscaped gardens for residents\nThis exceptional development offers the opportunity to embrace a luxurious seaside lifestyle, where the sound of the waves and the beauty of the Mediterranean become an integral part of everyday living. Combining premium finishes, modern amenities, and a prestigious location, it is an ideal choice for both permanent residence and investment.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 85 m²",
+    "Covered Veranda: 22 m²",
+    "Floor: 1",
+    "Total Floors: 6",
+    "Parking: Covered, Yes",
+    "Pool: Common, Yes",
+    "Heating: Underfloor Heating, Yes",
+    "Energy Efficiency: A"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:10059989",
+   "image": "https://index.cy/wp-content/uploads/2026/10/10059989-2-bedroom-apartment-for-sale-in-kato-paphos-1-768x465.webp",
+   "kitchen": true,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Kato Paphos",
+   "pool": "communal",
+   "price_eur": 565000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 565000
+    }
+   ],
+   "size_m2": 107,
+   "snippet": "Introducing a new development of luxury apartments in a prime location in the heart of Kato Paphos, just steps away from the sparkling Mediterranean Sea. Nestled in a coveted address, these exquisite residences offer an unrivaled lifestyle combining comfort, c…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Kato Paphos",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/10059989-2-bedroom-apartment-for-sale-in-kato-paphos/",
+   "washer": false
+  },
   "index:10060097": {
    "active": true,
    "area": "Kato Paphos",
@@ -5506,7 +5906,7 @@
    "washer": false
   },
   "index:10060148": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -5537,6 +5937,7 @@
      "price": 565000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 103,
    "snippet": "Introducing a new development of luxury apartments in a prime location in the heart of Kato Paphos, just steps away from the sparkling Mediterranean Sea. Nestled in a coveted address, these exquisite residences offer an unrivaled lifestyle combining comfort, c…",
    "source": "INDEX.cy",
@@ -6121,6 +6522,39 @@
    "title": "2 Bedroom Apartment for Sale in Kato Paphos",
    "type": "Apartment",
    "url": "https://index.cy/sale/10402927-2-bedroom-apartment-for-sale-in-kato-paphos/",
+   "washer": false
+  },
+  "index:10422295": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "Two Bedroom Apartment For Sale In Universal, Paphos- Title Deeds (New Build Process)\r\rOnly 1 Two bedroom apartment with private roof terrace !! - 204\r\rThis residence is an exclusive collection of 10 elegant and cozy apartments, which offers an unparalleled residential experience. The project is designed to ensure comfort and sophistication for every resident, whether looking for a permanent home or investment. Each apartment features spacious floor plans, high ceilings and private balconies. The prime location provides an array of dining, shopping and entertainment establishments all within walking distance.\r\r- Master bedroom with ensuite facilities and fitted wardrobes\r\r- 2nd Bedroom with fitted wardrobes\r\r- Open plan living - dining - kitchen area\r\r- Family bathroom\r\r- Unfurnished\r\r- Provision for air-conditioning\r\r- Modern design\r\r- Optional underfloor heating\r\r- Optional furniture package\r\r- Private roof terrace\r\r- Lobby area\r\r- Gated entrance\r\r- Covered parking\r\r- Storage Area\r\r- Internal 75 m2\r\r- Covered veranda 23 m2\r\r- Roof terrace 47 m2\r\r- Communal Fee TBC\r\r- 4 Minutes to the nearest beach\r\r- 6 Minutes to Paphos Harbour with its wide selection of restaurants, bars and amenities\r\r- 16 Minutes to the nearest golf course\r\r- 21 Minutes to Paphos International Airport\r\r- Suitable for Cyprus Permanent Residency - Fast Track\r\r- Subject to VAT\r\r- Energy Efficiency TBC\r\rUniversal\r\rPaphos is a beautiful coastal city in the southwest of Cyprus and the capital of this district. Paphos is broken down into two parts Kato Paphos (lower) and Pano Paphos (upper). This is a vibrant city full of the hustle and bustle of local life with plenty of restaurants, tavernas, bars and nightlife. Paphos was selected as a European Capital of Culture for 2017 and has undergone an exciting regeneration program. The Old Centre of Paphos is visually pleasing with many historic colonial buildings which house the areas government institutions.\r\r------------\r\r* Title Deeds (New Build Process)\r* Private Roof Terrace\r* Communal Roof Terrace, BBQ & Jacuzzi\r* Suitable for Cyprus Permanent Residency - Fast Track\r* Subject To VAT\r* Off Plan - Completion October 2027\r* Energy Efficiency TBC\r\rUniversal\rUniversal\r\rCounty: Paphos\r\rSale Type: For Sale\r\rRef #: PRO024N2/204",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:10422295",
+   "image": "https://index.cy/wp-content/uploads/2026/12/10422295-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x599.webp",
+   "kitchen": true,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "none",
+   "price_eur": 480000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 480000
+    }
+   ],
+   "size_m2": 75,
+   "snippet": "Two Bedroom Apartment For Sale In Universal, Paphos- Title Deeds (New Build Process) Only 1 Two bedroom apartment with private roof terrace !! - 204 This residence is an exclusive collection of 10 elegant and cozy apartments, which offers an unparalleled resid…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/10422295-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
   "index:10426562": {
@@ -6962,7 +7396,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/11111258-1-bedroom-apartment-for-sale-in-paphos-universal-1-768x538.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 350000,
@@ -7633,8 +8066,45 @@
    "url": "https://index.cy/sale/11395613-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": true
   },
-  "index:11395831": {
+  "index:11395809": {
    "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 1,
+   "description": "An exciting new mixed-use development is coming to the heart of Paphos, offering a unique combination of modern residences, wellness, fitness, leisure, and everyday convenience within one thoughtfully designed community.\nThe development comprises 58 contemporary apartments, available in spacious 1- and 2-bedroom layouts, designed with comfortable interiors, generous verandas, modern specifications, and high-quality finishes.\nKey Features\nRooftop infinity pool overlooking the city\nLarge chlorine-free swimming pool with dedicated children's area\nFully equipped 111 m² fitness centre\n93 m² spa and wellness area with sauna, hammam, and massage rooms\nPrivate padel court\n24/7 concierge service to assist with bookings, deliveries, trips, and everyday needs\nLaundry facilities within the complex\nFamily-friendly and communal areas designed to encourage relaxation and social interaction\nThe development also presents an attractive opportunity for investors seeking early-stage entry into a premium central Paphos development. It offers a contractually secured fixed 6% return, together with an estimated 20–25% capital appreciation upon completion, subject to the relevant contractual terms and market conditions.\nAVAILABILITY\nApartment 1st floor\nInternal area 54 sq.m.\nCovered verandas 9 sq.m.\nThere are more apartments available in this project.\nStatus: Off plan\nDelivery in 24 months",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Construction Year: 2028",
+    "Pool: Private, Yes",
+    "Heating: Yes",
+    "Air Conditioning: Yes"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:11395809",
+   "image": "https://index.cy/wp-content/uploads/2026/10/11395809-1-bedroom-apartment-for-sale-in-paphos-universal-1-768x429.webp",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 300000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 300000
+    }
+   ],
+   "size_m2": 63,
+   "snippet": "An exciting new mixed-use development is coming to the heart of Paphos, offering a unique combination of modern residences, wellness, fitness, leisure, and everyday convenience within one thoughtfully designed community. The development comprises 58 contempora…",
+   "source": "INDEX.cy",
+   "title": "1 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/11395809-1-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": true
+  },
+  "index:11395831": {
+   "active": false,
    "area": "Universal",
    "baths": 1,
    "beds": 1,
@@ -7661,6 +8131,7 @@
      "price": 320000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 66,
    "snippet": "An exciting new mixed-use development is coming to the heart of Paphos, offering a unique combination of modern residences, wellness, fitness, leisure, and everyday convenience within one thoughtfully designed community. The development comprises 58 contempora…",
    "source": "INDEX.cy",
@@ -9116,7 +9587,7 @@
    "washer": false
   },
   "index:12338208": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 1,
    "beds": 1,
@@ -9144,12 +9615,51 @@
      "price": 285000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 73,
    "snippet": "Located in the heart of Paphos city center, this modern residential development combines contemporary architecture with premium living standards. Residents will enjoy exclusive access to a communal swimming pool and the convenience of private covered parking.…",
    "source": "INDEX.cy",
    "title": "1 Bedroom Apartment for Sale in Paphos – Universal",
    "type": "Apartment",
    "url": "https://index.cy/sale/12338208-1-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:12338212": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 1,
+   "description": "Located in the heart of Paphos city center, this modern residential development combines contemporary architecture with premium living standards. Residents will enjoy exclusive access to a communal swimming pool and the convenience of private covered parking. With its prime location, just steps away from all essential amenities, this building presents an excellent choice for both living and investment in Paphos.\nApartment 102 in the Pafia City 3 project: 1 bedroom, 1 bathroom. Internal area 56 m²; Covered veranda 18 m²; Open veranda 5 m²; Total area 74 m². 3 floors in the building.\nOff plan. Property class: Business. Setting: residential area.\nDistances: sea 6 min by car, school 12 min on foot, shops 6 min on foot, hospital 5 min on foot.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 56 m²",
+    "Covered Veranda: 18 m²",
+    "Uncovered Veranda: 5 m²",
+    "Total Floors: 3",
+    "Pool: Common, Yes"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:12338212",
+   "image": "https://index.cy/wp-content/uploads/2026/10/12338212-11-7a428a.jpg",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 285000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 285000
+    }
+   ],
+   "size_m2": 74,
+   "snippet": "Located in the heart of Paphos city center, this modern residential development combines contemporary architecture with premium living standards. Residents will enjoy exclusive access to a communal swimming pool and the convenience of private covered parking.…",
+   "source": "INDEX.cy",
+   "title": "1 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/12338212-1-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
   "index:12338339": {
@@ -9208,7 +9718,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/12342105-1-886584-768x460.jpg",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 576800,
@@ -9226,8 +9735,46 @@
    "url": "https://index.cy/sale/12342105-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
-  "index:12343655": {
+  "index:12343637": {
    "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "A new elegant residential complex in the Universal area, close to all necessary amenities and just a few minutes' drive from the beaches.\nApartment 101 in the Arca project: 2 bedrooms, 2 bathrooms. Internal area 79 m²; Covered veranda 27.05 m²; Total area 106.05 m². 3 floors in the building, construction year 2028.\nOff plan, handover Q4 2028. Property class: Business.\nKey features: Communal pool.\nDistances: sea 5 min by car, school 11 min on foot, shops 2 min on foot, hospital 4 min on foot.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 79 m²",
+    "Covered Veranda: 27.1 m²",
+    "Total Floors: 3",
+    "Construction Year: 2028",
+    "Pool: Common, Yes"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:12343637",
+   "image": "https://index.cy/wp-content/uploads/2026/10/12343637-1-0b644f-768x550.jpg",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 400800,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 400800
+    }
+   ],
+   "size_m2": 1061,
+   "snippet": "A new elegant residential complex in the Universal area, close to all necessary amenities and just a few minutes' drive from the beaches. Apartment 101 in the Arca project: 2 bedrooms, 2 bathrooms. Internal area 79 m²; Covered veranda 27.05 m²; Total area 106.…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/12343637-2-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:12343655": {
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -9255,6 +9802,7 @@
      "price": 399800
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 1007,
    "snippet": "A new elegant residential complex in the Universal area, close to all necessary amenities and just a few minutes' drive from the beaches. Apartment 202 in the Arca project: 2 bedrooms, 2 bathrooms. Internal area 79 m²; Covered veranda 21.7 m²; Total area 100.7…",
    "source": "INDEX.cy",
@@ -9264,7 +9812,7 @@
    "washer": false
   },
   "index:12343727": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 1,
    "beds": 1,
@@ -9292,12 +9840,51 @@
      "price": 268800
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 634,
    "snippet": "A new elegant residential complex in the Universal area, close to all necessary amenities and just a few minutes' drive from the beaches. Apartment 108 in the Arca project: 1 bedroom, 1 bathroom. Internal area 50 m²; Covered veranda 13.4 m²; Total area 63.4 m²…",
    "source": "INDEX.cy",
    "title": "1 Bedroom Apartment for Sale in Paphos – Universal",
    "type": "Apartment",
    "url": "https://index.cy/sale/12343727-1-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:12343761": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 1,
+   "description": "A new elegant residential complex in the Universal area, close to all necessary amenities and just a few minutes' drive from the beaches.\nApartment 308 in the Arca project: 1 bedroom, 1 bathroom. Internal area 50 m²; Covered veranda 13.4 m²; Total area 63.4 m². 3 floors in the building, construction year 2028.\nOff plan, handover Q4 2028. Property class: Business.\nKey features: Communal pool.\nDistances: sea 5 min by car, school 11 min on foot, shops 2 min on foot, hospital 4 min on foot.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 50 m²",
+    "Covered Veranda: 13.4 m²",
+    "Total Floors: 3",
+    "Construction Year: 2028",
+    "Pool: Common, Yes"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:12343761",
+   "image": "https://index.cy/wp-content/uploads/2026/10/12343761-8-e086a4-768x432.jpg",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 276800,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 276800
+    }
+   ],
+   "size_m2": 634,
+   "snippet": "A new elegant residential complex in the Universal area, close to all necessary amenities and just a few minutes' drive from the beaches. Apartment 308 in the Arca project: 1 bedroom, 1 bathroom. Internal area 50 m²; Covered veranda 13.4 m²; Total area 63.4 m²…",
+   "source": "INDEX.cy",
+   "title": "1 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/12343761-1-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
   "index:12346715": {
@@ -9321,7 +9908,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/12346715-1-137698-768x543.jpg",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "yes",
    "price_eur": 423000,
@@ -9401,7 +9987,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/12347803-1-49739e-768x590.jpg",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "yes",
    "price_eur": 500000,
@@ -9607,7 +10192,7 @@
    "washer": false
   },
   "index:12350403": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 1,
    "beds": 1,
@@ -9636,12 +10221,52 @@
      "price": 260000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 61,
    "snippet": "Welcome to Otello, a stunning residential development set in one of Pafos’ most desirable locations, Universal. Apartment B202 in the Otello project: 1 bedroom, 1 bathroom. Internal area 50 m²; Covered veranda 11 m²; Total area 61 m². 4 floors in the building,…",
    "source": "INDEX.cy",
    "title": "1 Bedroom Apartment for Sale in Paphos – Universal",
    "type": "Apartment",
    "url": "https://index.cy/sale/12350403-1-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:12350434": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 1,
+   "description": "Welcome to Otello, a stunning residential development set in one of Pafos’ most desirable locations, Universal.\nApartment B103 in the Otello project: 1 bedroom, 1 bathroom. Internal area 50 m²; Covered veranda 11 m²; Total area 61 m². 4 floors in the building, construction year 2028.\nOff plan, handover Q4 2028. Property class: Business.\nKey features: A/C split units, Intercom, Security System, communal swimming pool, changing rooms, showers, a fully equipped gym, sauna, jacuzzi, BBQ and recreational area, landscaped gardens, lobby.\nDistances: sea 3 min by car, school 13 min on foot, shops 4 min by car, hospital 4 min by car.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 50 m²",
+    "Covered Veranda: 11 m²",
+    "Total Floors: 4",
+    "Construction Year: 2028",
+    "Pool: Common, Yes",
+    "Air Conditioning: Yes"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:12350434",
+   "image": "https://index.cy/wp-content/uploads/2026/10/12350434-3-5ce1f9-768x512.jpg",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 250000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 250000
+    }
+   ],
+   "size_m2": 61,
+   "snippet": "Welcome to Otello, a stunning residential development set in one of Pafos’ most desirable locations, Universal. Apartment B103 in the Otello project: 1 bedroom, 1 bathroom. Internal area 50 m²; Covered veranda 11 m²; Total area 61 m². 4 floors in the building,…",
+   "source": "INDEX.cy",
+   "title": "1 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/12350434-1-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
   "index:12350464": {
@@ -9762,7 +10387,7 @@
    "washer": false
   },
   "index:12352965": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 1,
    "beds": 1,
@@ -9793,12 +10418,54 @@
      "price": 269700
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 650,
    "snippet": "A brand-new premium project in one of Paphos's most sought-after areas – Universal. All the essential infrastructure is right at your doorstep. Apartment 104B in the Ember project: 1 bedroom, 1 bathroom. Internal area 52.97 m²; Covered veranda 12.02 m²; Total…",
    "source": "INDEX.cy",
    "title": "1 Bedroom Apartment for Sale in Paphos – Universal",
    "type": "Apartment",
    "url": "https://index.cy/sale/12352965-1-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:12352989": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 1,
+   "description": "A brand-new premium project in one of Paphos's most sought-after areas – Universal. All the essential infrastructure is right at your doorstep.\nApartment 203A in the Ember project: 1 bedroom, 1 bathroom. Internal area 52.97 m²; Covered veranda 12.02 m²; Total area 64.99 m². 3 floors in the building, construction year 2028.\nUnder construction, handover Q4 2028. Property class: Business. Setting: residential area.\nKey features: Private gated grounds, a shared swimming pool, a lounge area, a barbecue zone, a children's playground, an outdoor fitness area, a photovoltaic system, pre-installation for concealed air conditioning and underfloor heating, plus a covered parking space and a storage room.\nDistances: sea 7 min by car, school 13 min on foot, shops 14 min on foot, hospital 4 min by car.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 53.0 m²",
+    "Covered Veranda: 12.0 m²",
+    "Total Floors: 3",
+    "Construction Year: 2028",
+    "Parking: Covered, Yes",
+    "Pool: Common, Yes",
+    "Heating: Underfloor Heating, Yes",
+    "Air Conditioning: Yes"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:12352989",
+   "image": "https://index.cy/wp-content/uploads/2026/10/12352989-8-cf7f69-768x512.jpg",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 276200,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 276200
+    }
+   ],
+   "size_m2": 650,
+   "snippet": "A brand-new premium project in one of Paphos's most sought-after areas – Universal. All the essential infrastructure is right at your doorstep. Apartment 203A in the Ember project: 1 bedroom, 1 bathroom. Internal area 52.97 m²; Covered veranda 12.02 m²; Total…",
+   "source": "INDEX.cy",
+   "title": "1 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/12352989-1-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
   "index:12353715": {
@@ -9898,7 +10565,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/12354112-1-2f4dcf-768x768.jpg",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 277000,
@@ -9937,7 +10603,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/12355360-1-179fa5-768x418.jpg",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 450000,
@@ -10046,7 +10711,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/12357489-2-6c5070.jpg",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 575000,
@@ -10298,7 +10962,7 @@
    "washer": false
   },
   "index:12611650": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -10328,12 +10992,53 @@
      "price": 428400
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 104,
    "snippet": "Located in the popular Universal area of Paphos, this contemporary gated residential development comprises 39 apartments across three low-rise buildings, offering a selection of 1-, 2- and 3-bedroom residences together with selected penthouses featuring privat…",
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
    "type": "Apartment",
    "url": "https://index.cy/sale/12611650-2-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:12611730": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "Located in the popular Universal area of Paphos, this contemporary gated residential development comprises 39 apartments across three low-rise buildings, offering a selection of 1-, 2- and 3-bedroom residences together with selected penthouses featuring private roof terraces and roof gardens.\nThe U-shaped architectural layout creates a protected landscaped inner courtyard designed as the heart of the development, combining privacy with a relaxed community atmosphere. Residents can enjoy a range of shared leisure and lifestyle facilities, while thoughtfully planned interiors, modern finishes and energy-efficient technologies provide a high level of everyday comfort.\nThe location offers excellent connectivity to key destinations in Paphos, with the sea, supermarkets, the Old Town and international schools approximately 5 minutes away, while Kings Avenue Mall is around 6 minutes from the development.\nProject features:\n✔ 39 apartments\n✔ 1-, 2- and 3-bedroom residences\n✔ Selected penthouses with private roof terraces and roof gardens\n✔ Class A energy performance\n✔ Photovoltaic system\n✔ Provision for VRV air conditioning\n✔ Provision for underfloor heating\n✔ Double-glazed ALUMIL sliding doors\n✔ Glazed balcony balustrades\n✔ Italian fitted kitchens\n✔ Composite stone kitchen worktops and backsplash\n✔ Built-in wardrobes\n✔ Laminate flooring in living areas and bedrooms\n✔ European-brand sanitary ware\n✔ Covered verandas\n✔ Covered parking\n✔ Designated storage for each apartment\n✔ Additional parking for selected 3-bedroom apartments and penthouses\nComplex facilities:\n✔ Gated complex\n✔ Large communal swimming pool\n✔ Poolside sun deck\n✔ Landscaped gardens\n✔ Protected inner courtyard\n✔ BBQ area\n✔ Outdoor lounge and dining area\n✔ Children’s playground\n✔ Outdoor fitness area",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 83 m²",
+    "Covered Veranda: 21 m²",
+    "Floor: 2",
+    "Total Floors: 3",
+    "Parking: Covered, Yes",
+    "Pool: Common, Yes",
+    "Energy Efficiency: A"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:12611730",
+   "image": "https://index.cy/wp-content/uploads/2026/11/12611730-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x434.webp",
+   "kitchen": true,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 438800,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 438800
+    }
+   ],
+   "size_m2": 104,
+   "snippet": "Located in the popular Universal area of Paphos, this contemporary gated residential development comprises 39 apartments across three low-rise buildings, offering a selection of 1-, 2- and 3-bedroom residences together with selected penthouses featuring privat…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/12611730-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
   "index:12620111": {
@@ -12771,7 +13476,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/12/13004926-3-cd74de-768x384.png",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 571000,
@@ -12827,6 +13531,45 @@
    "url": "https://index.cy/sale/13005293-2-bedroom-apartment-for-sale-in-kato-paphos/",
    "washer": false
   },
+  "index:13005355": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "A contemporary development in one of Paphos' finest residential neighbourhoods\nApartment B102 in the Galaxy project: 2 bedrooms, 2 bathrooms. Internal area 77.55 m²; Covered veranda 20.22 m²; Total area 97.77 m². 3 floors in the building, construction year 2028.\nUnder construction, handover Q2 2028. Property class: Business.\nKey features: smart home, video intercom, remote controlled gates, common swimming pool, covered parking, storage rooms.\nDistances: sea 3 min by car, school 5 min on foot, shops 2 min on foot, hospital 14 min on foot.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 77.6 m²",
+    "Covered Veranda: 20.2 m²",
+    "Total Floors: 3",
+    "Construction Year: 2028",
+    "Parking: Covered, Yes",
+    "Pool: Common, Yes"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:13005355",
+   "image": "https://index.cy/wp-content/uploads/2026/12/13005355-1-ed3816-768x432.jpg",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 380000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 380000
+    }
+   ],
+   "size_m2": 978,
+   "snippet": "A contemporary development in one of Paphos' finest residential neighbourhoods Apartment B102 in the Galaxy project: 2 bedrooms, 2 bathrooms. Internal area 77.55 m²; Covered veranda 20.22 m²; Total area 97.77 m². 3 floors in the building, construction year 202…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/13005355-2-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
   "index:13006359": {
    "active": true,
    "area": "Universal",
@@ -12845,7 +13588,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/12/13006359-1-1d1996-768x460.jpg",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 469800,
@@ -12884,7 +13626,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/12/13006557-1-ba4994-768x609.jpg",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 360000,
@@ -12903,7 +13644,7 @@
    "washer": false
   },
   "index:13006866": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -12932,6 +13673,7 @@
      "price": 385000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 978,
    "snippet": "A contemporary development in one of Paphos' finest residential neighbourhoods Apartment A102 in the Galaxy project: 2 bedrooms, 2 bathrooms. Internal area 77.55 m²; Covered veranda 20.22 m²; Total area 97.77 m². 3 floors in the building, construction year 202…",
    "source": "INDEX.cy",
@@ -13289,7 +14031,7 @@
    "washer": false
   },
   "index:13037526": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -13312,12 +14054,46 @@
      "price": 260000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 50,
    "snippet": "Welcome to Otello, a stunning residential development set in one of Pafos' most desirable locations, Universal. The project consists of 25 thoughtfully designed apartments, including 3 studios, 14 one-bedroom units, and 8 two-bedroom units. Residents will enjo…",
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
    "type": "Apartment",
    "url": "https://index.cy/sale/13037526-2-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:13037562": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "Welcome to Otello, a stunning residential development set in one of Pafos' most desirable locations, Universal. The project consists of 25 thoughtfully designed apartments, including 3 studios, 14 one-bedroom units, and 8 two-bedroom units.\r\rResidents will enjoy premium lifestyle amenities such as a large communal swimming pool, changing rooms, showers, a fully equipped gym, sauna, jacuzzi, BBQ and recreational area, landscaped gardens, and a welcoming lobby.\r\rOtello has been designed to blend harmoniously with its natural surroundings, enhanced by tall trees that ensure both privacy and tranquillity, creating a true oasis just a 10-minute walk from the sea. Ideally located, Otello is only a short drive from Pafos Town Centre and within walking distance of Iasis Private Hospital, Neapolis University, and the coastline.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:13037562",
+   "image": "https://index.cy/wp-content/uploads/2026/12/13037562-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x491.webp",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 270000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 270000
+    }
+   ],
+   "size_m2": 50,
+   "snippet": "Welcome to Otello, a stunning residential development set in one of Pafos' most desirable locations, Universal. The project consists of 25 thoughtfully designed apartments, including 3 studios, 14 one-bedroom units, and 8 two-bedroom units. Residents will enjo…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/13037562-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
   "index:13051470": {
@@ -13390,7 +14166,7 @@
    "washer": false
   },
   "index:1388798": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": null,
    "beds": 2,
@@ -13421,6 +14197,7 @@
      "price": 2820000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 196,
    "snippet": "3 Bedroom Apartment. This is the first and only development of its kind in Paphos, introducing an entirely new dimension of luxury coastal living. Set on an impressive 46,000 m² seafront plot, the exclusive residential and hotel complex features a collection o…",
    "source": "INDEX.cy",
@@ -13481,7 +14258,6 @@
    "image": "https://cdn1.index.cy/wp-content/uploads/2024/05/3173405-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x406.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 500000,
@@ -13518,7 +14294,6 @@
    "image": "https://cdn1.index.cy/wp-content/uploads/2024/05/3179985-2-bedroom-apartment-for-sale-in-kato-paphos-1-768x432.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos",
    "pool": "private",
    "price_eur": 1780000,
@@ -13588,7 +14363,6 @@
    "image": "https://cdn1.index.cy/wp-content/uploads/2024/05/3200789-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x440.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 325000,
@@ -13625,7 +14399,6 @@
    "image": "https://cdn3.index.cy/wp-content/uploads/2024/05/3203321-2-bedroom-apartment-for-sale-in-paphos-universal-1.webp",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 320000,
@@ -13733,7 +14506,6 @@
    "image": "https://cdn2.index.cy/wp-content/uploads/2024/05/3257708-2-bedroom-apartment-for-sale-in-paphos-universal-1.webp",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 500000,
@@ -13751,8 +14523,44 @@
    "url": "https://index.cy/sale/3257708-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
-  "index:3258269": {
+  "index:3258254": {
    "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "A stunning multifunctional complex at entrance of Paphos. Close to services, museums, schools, shopping, and dining.\nKey Features\nOutstanding construction quality\nSwimming pool 10x4m\nStunning views of both the sea and the city\nGated complex\nRestaurant and gym\nEnergy class A\nAVAILABILITY\nApartment 2nd floor\nIndoor area 93 sq.m.\nCovered balconies 34,5 sq.m.\nSea View\nThere are more apartments available in this project.\nCompletion date: End of 2025",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Construction Year: 2025",
+    "Pool: Private, Yes",
+    "Air Conditioning: Yes"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:3258254",
+   "image": "https://cdn1.index.cy/wp-content/uploads/2024/05/3258254-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x406.webp",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 467500,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 467500
+    }
+   ],
+   "size_m2": 127,
+   "snippet": "A stunning multifunctional complex at entrance of Paphos. Close to services, museums, schools, shopping, and dining. Key Features Outstanding construction quality Swimming pool 10x4m Stunning views of both the sea and the city Gated complex Restaurant and gym…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/3258254-2-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:3258269": {
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -13779,6 +14587,7 @@
      "price": 490000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 140,
    "snippet": "A stunning multifunctional complex at entrance of Paphos. Close to services, museums, schools, shopping, and dining. Key Features Outstanding construction quality Swimming pool 10x4m Stunning views of both the sea and the city Gated complex Restaurant and gym…",
    "source": "INDEX.cy",
@@ -14805,7 +15614,6 @@
    "image": "https://cdn3.index.cy/wp-content/uploads/2024/11/4849143-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x429.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 330000,
@@ -14841,7 +15649,6 @@
    "image": "https://cdn2.index.cy/wp-content/uploads/2024/11/4849149-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x442.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 310000,
@@ -14877,7 +15684,6 @@
    "image": "https://cdn3.index.cy/wp-content/uploads/2024/11/4849168-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x436.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 330000,
@@ -14981,7 +15787,6 @@
    "image": "https://cdn1.index.cy/wp-content/uploads/2025/01/6110068-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x406.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 419500,
@@ -15467,7 +16272,6 @@
    "image": "https://cdn1.index.cy/wp-content/uploads/2025/06/7663298-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x428.webp",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "yes",
    "price_eur": 495000,
@@ -15739,7 +16543,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/03/7782894-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x384.webp",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 531000,
@@ -15778,7 +16581,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/03/7782929-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x384.webp",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 536000,
@@ -16197,7 +16999,6 @@
    "image": "https://cdn1.index.cy/wp-content/uploads/2025/09/8282772-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x392.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 445000,
@@ -16524,7 +17325,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/8679109-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x614.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 500000,
@@ -16664,7 +17464,7 @@
    "washer": false
   },
   "index:8811303": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 1,
    "beds": 2,
@@ -16695,6 +17495,7 @@
      "price": 515000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 111,
    "snippet": "This elegant 2-bedroom apartment provides generous contemporary living in a vibrant residential community in Universal, Paphos. Its prime location offers excellent access to the beach, amenities, schools, and central Paphos, making it ideal for families, profe…",
    "source": "INDEX.cy",
@@ -17182,7 +17983,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/9200476-1-bedroom-apartment-for-sale-in-paphos-universal-1-768x422.webp",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 280000,
@@ -17223,7 +18023,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/9200480-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x422.webp",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 450000,
@@ -17264,7 +18063,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/9200482-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x422.webp",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "none",
    "price_eur": 465000,
@@ -17463,7 +18261,7 @@
    "washer": false
   },
   "index:9375351": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -17486,6 +18284,7 @@
      "price": 380000
     }
    ],
+   "removed_on": "2026-12-21",
    "size_m2": 75,
    "snippet": "Two Bedroom Apartment For Sale In Universal, Paphos- Title Deeds (New Build Process) This residence is an exclusive collection of 10 elegant and cosy apartments, which offers an unparalleled residential experience. The project is designed to ensure comfort and…",
    "source": "INDEX.cy",
@@ -18258,7 +19057,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/9885293-1-bedroom-apartment-for-sale-in-paphos-universal-1-768x768.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 335000,
@@ -18293,7 +19091,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/9885295-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x768.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 515000,
@@ -18309,6 +19106,41 @@
    "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
    "type": "Apartment",
    "url": "https://index.cy/sale/9885295-2-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:9885301": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "An exclusive residential in Paphos Town.\nThe complex consists of 12 buildings and 200 elegant apartments surrounded by spacious landscaped gardens.\nKey Features\nPools for adults and children\nSPA center, a fitness pavilion\nProfessional padel court\nChildren's play area and a club\nSpacious lounge areas\nRestaurant, cafe and mini market\nAVAILABILITY\nApartment 3rd floor\nInternal area 85 sq.m.\nCovered verandas 15 sq.m.\nPrice 551.000 - 576.000 euro plus VAT\nApartment 4th floor\nInternal area 85 sq.m.\nCovered verandas 15 sq.m.\nPrice 541.000 euro plus VAT\nThere are more apartments available in this project.\nCompletion date: October 2028",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Construction Year: 2028",
+    "Pool: Private, Yes"
+   ],
+   "first_seen": "2026-12-21",
+   "id": "index:9885301",
+   "image": "https://index.cy/wp-content/uploads/2026/10/9885301-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x768.webp",
+   "kitchen": false,
+   "last_seen": "2026-12-21",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 541000,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 541000
+    }
+   ],
+   "size_m2": 100,
+   "snippet": "An exclusive residential in Paphos Town. The complex consists of 12 buildings and 200 elegant apartments surrounded by spacious landscaped gardens. Key Features Pools for adults and children SPA center, a fitness pavilion Professional padel court Children's pl…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/9885301-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
   "index:9885333": {
@@ -18366,7 +19198,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/9885409-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x512.webp",
    "kitchen": false,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "yes",
    "price_eur": 480000,
@@ -19388,7 +20219,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-penthouse-sale-universal-kato-paphos-paphos-29806-373955.jpg?itok=oiPtA-6j",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 330000,
@@ -19447,7 +20277,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/1-bedroom-flat-sale-kato-paphos-paphos-30126-379274.jpg?itok=Tfl-q07g",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 850000,
@@ -19506,7 +20335,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-flat-sale-kato-paphos-paphos-30135-379365.jpg?itok=--sYi19t",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 1900000,
@@ -19551,7 +20379,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/1-bedroom-flat-sale-universal-kato-paphos-paphos-30232-380911.jpg?itok=zAaBkwUX",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 200000,
@@ -19600,7 +20427,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-penthouse-sale-tombs-kings-kato-paphos-paphos-30851-391401.png?itok=bKTSMkd2",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs of the Kings, Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 285000,
@@ -19648,7 +20474,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-flat-sale-universal-kato-paphos-paphos-31201-397186.jpg?itok=VUjsrM58",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 325000,
@@ -19699,7 +20524,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/1-bedroom-flat-sale-tombs-kings-kato-paphos-paphos-31252-398112.jpg?itok=KFc2Rnf8",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs of the Kings, Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 300000,
@@ -19750,7 +20574,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-penthouse-sale-tombs-kings-kato-paphos-paphos-31632-404306.jpg?itok=K9-Mrzr3",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs of the Kings, Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 275000,
@@ -19800,7 +20623,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-penthouse-sale-universal-kato-paphos-paphos-32093-412632.jpeg?itok=s2ROPeVf",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 470000,
@@ -19992,7 +20814,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/kato-paphos-paphos-35285-506882.png?itok=3N3FIIad",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 352000,
@@ -20043,7 +20864,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/1-bedroom-flat-sale-kato-paphos-paphos-35286-506891.png?itok=3cwiPTsr",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 476000,
@@ -20094,7 +20914,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-flat-sale-kato-paphos-paphos-35287-506990.png?itok=Cm79DrD6",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 725000,
@@ -20142,7 +20961,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/universal-kato-paphos-paphos-35304-507830.jpg?itok=PbSCEiUW",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 399000,
@@ -20194,7 +21012,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/universal-kato-paphos-paphos-35349-511633.png?itok=NgqCfO5d",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 240000,
@@ -20247,7 +21064,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-flat-sale-universal-kato-paphos-paphos-35350-511642.png?itok=wGdexT0z",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 410000,
@@ -20295,7 +21111,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/residential-building-591-sqm-sale-universal-kato-paphos-paphos-35367-512672.png?itok=W0AaUry7",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 320000,
@@ -20341,7 +21156,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/1-bedroom-flat-sale-universal-kato-paphos-paphos-35368-512910.png?itok=qLR_cHS2",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 215000,
@@ -20392,7 +21206,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-flat-sale-universal-kato-paphos-paphos-35369-512969.png?itok=2knldGDM",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 535000,
@@ -20442,7 +21255,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/1-bedroom-flat-sale-tombs-kings-kato-paphos-paphos-35685-528237.jpg?itok=E6BxPq7X",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs of the Kings, Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 350000,
@@ -20494,7 +21306,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-flat-sale-tombs-kings-kato-paphos-paphos-35686-528250.jpg?itok=bTBif66A",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Tombs of the Kings, Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 510000,
@@ -20547,7 +21358,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-flat-sale-universal-kato-paphos-paphos-36136-546406.jpg?itok=CGR4tUkm",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "communal",
    "price_eur": 240000,
@@ -20792,7 +21602,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/1-bedroom-studio-sale-universal-kato-paphos-paphos-36980-579557.jpeg?itok=FfO74h6-",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 170000,
@@ -20838,7 +21647,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/1-bedroom-flat-sale-universal-kato-paphos-paphos-36981-579566.jpeg?itok=6sX5a81H",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 185000,
@@ -20886,7 +21694,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-flat-sale-universal-kato-paphos-paphos-36982-579656.jpeg?itok=SpsrvLNt",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 340000,
@@ -20936,7 +21743,6 @@
    "image": "https://www.zyprus.com/sites/default/files/styles/property_mobile/public/2-bedroom-penthouse-sale-universal-kato-paphos-paphos-36983-579892.jpg?itok=XffaZgqf",
    "kitchen": true,
    "last_seen": "2026-12-21",
-   "lease": null,
    "location": "Universal, Kato Paphos, Paphos",
    "pool": "none",
    "price_eur": 440000,
@@ -26171,6 +26977,110 @@
      "status": "ok"
     }
    }
+  },
+  {
+   "date": "2026-12-21",
+   "new": [
+    "dom:167535",
+    "dom:250710",
+    "dom:250709",
+    "dom:167505",
+    "index:10059989",
+    "index:12611730",
+    "index:13005355",
+    "index:12352989",
+    "index:12338212",
+    "index:13037562",
+    "index:12350434",
+    "index:10422295",
+    "index:12343637",
+    "index:11395809",
+    "index:12343761",
+    "index:9885301",
+    "index:3258254"
+   ],
+   "price_changes": [],
+   "removed": [
+    "dom:245270",
+    "dom:245271",
+    "dom:245272",
+    "dom:245273",
+    "dom:245274",
+    "dom:245275",
+    "dom:245370",
+    "dom:245441",
+    "dom:245442",
+    "dom:245443",
+    "dom:246286",
+    "dom:246287",
+    "dom:246288",
+    "dom:246291",
+    "dom:246292",
+    "dom:246293",
+    "dom:246294",
+    "dom:246295",
+    "dom:246296",
+    "dom:246344",
+    "dom:246345",
+    "dom:246346",
+    "dom:246384",
+    "index:10060148",
+    "index:11395831",
+    "index:12338208",
+    "index:12343655",
+    "index:12343727",
+    "index:12350403",
+    "index:12352965",
+    "index:12611650",
+    "index:13006866",
+    "index:13037526",
+    "index:1388798",
+    "index:3258269",
+    "index:8811303",
+    "index:9375351"
+   ],
+   "sources": {
+    "BuyRent": {
+     "found": 27,
+     "matched": 14,
+     "status": "ok"
+    },
+    "Chris Michael": {
+     "found": 18,
+     "matched": 1,
+     "status": "ok"
+    },
+    "Cyprus Properties": {
+     "found": 348,
+     "matched": 34,
+     "status": "ok"
+    },
+    "DOM Real Estate": {
+     "found": 500,
+     "matched": 95,
+     "status": "ok"
+    },
+    "INDEX.cy": {
+     "found": 549,
+     "matched": 341,
+     "status": "ok"
+    },
+    "The Property Shop Paphos": {
+     "found": 8,
+     "matched": 1,
+     "status": "ok"
+    },
+    "Unique Cyprus Homes": {
+     "found": 17,
+     "matched": 13,
+     "status": "ok"
+    },
+    "Zyprus": {
+     "found": 297,
+     "matched": 125,
+     "status": "ok"
+    }
+   }
   }
  ],
  "skipped_sites": {
@@ -26184,5 +27094,5 @@
   "remax.com.cy": "Listings only load through JavaScript in a browser, so a plain search can't read them.",
   "spitogatos.gr / spitogatos.com.cy": "Refuses requests from GitHub's servers (HTTP 403)."
  },
- "updated": "2026-12-21T06:32+00:00"
+ "updated": "2026-12-21T10:37+00:00"
 }
