@@ -16,6 +16,9 @@ MAX_RENT = 5000
 # Pause between requests to the same site, in seconds.
 REQUEST_DELAY = 2.0
 
+# Most detail pages to open per source in one run (keeps a first run with many new listings short).
+MAX_DETAILS = 40
+
 # Maximum result pages to read per search URL (safety stop).
 MAX_PAGES = 10
 

@@ -26,6 +26,7 @@ def use_sale_mode():
     """Point the run at the for-sale searches and their own data, report and dashboard files."""
     global DATA_FILE, DASH_DATA, REPORTS, SOURCES
     config.SALE = True
+    config.MAX_PAGES = 25  # sale searches have many more pages than rentals
     DATA_FILE = ROOT / "data" / "sales.json"
     DASH_DATA = ROOT / "docs" / "sales-data.js"
     REPORTS = ROOT / "reports" / "sales"
@@ -54,6 +55,9 @@ def wanted(item):
     )
 
 
+# Detail pages opened per source per run; the rest are opened on later runs.
+DETAIL_BUDGET = {}
+
 KEEP = ("features", "description", "pool", "lease", "baths", "size_m2", "image", "pool_field", "lease_field",
         "washer", "kitchen")
 
@@ -71,7 +75,11 @@ def enrich(item, source, old):
             text = " ".join([item.get("title", ""), " ".join(item.get("features", [])), item.get("description", "")])
             item.update(classify_facilities(text))
         return item
-    det = None if item.get("detail_fetched") else source.details(item["url"])
+    budget = DETAIL_BUDGET.setdefault(source.NAME, config.MAX_DETAILS)
+    det = None
+    if not item.get("detail_fetched") and budget > 0:
+        DETAIL_BUDGET[source.NAME] = budget - 1
+        det = source.details(item["url"])
     if det:
         for k, v in det.items():
             if v not in (None, "", []) and item.get(k) in (None, "", []):
