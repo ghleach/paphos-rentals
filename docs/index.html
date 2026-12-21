@@ -104,7 +104,7 @@
 </main>
 <footer id="foot"></footer>
 
-<script src="data.js"></script>
+<script>document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');</script>
 <script>
 const D = window.LISTINGS_DATA || { listings: {}, runs: [] };
 const all = Object.values(D.listings);
