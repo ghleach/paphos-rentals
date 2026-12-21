@@ -63,7 +63,12 @@ def to_int(text):
 def price_from(text):
     """First euro amount in text ('€1,300 €1,300 /Per Month' -> 1300)."""
     m = re.search(r"€\s*([\d][\d,.]*)", text or "")
-    return to_int(m.group(1).split(".")[0]) if m else to_int(text)
+    if not m:
+        return to_int(text)
+    num = m.group(1).rstrip(".,")
+    if re.fullmatch(r"\d{1,3}(\.\d{3})+", num):  # European thousands: €250.000
+        return to_int(num)
+    return to_int(num.split(".")[0])
 
 
 def area_matches(location):

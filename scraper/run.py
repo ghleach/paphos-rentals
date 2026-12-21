@@ -1,10 +1,12 @@
 """Daily run: search each source, filter to the criteria, merge with history, write report + dashboard data.
 
-Usage:  python -m scraper.run
+Usage:  python -m scraper.run          (rentals)
+        python -m scraper.run --sale   (apartments for sale)
 """
 
 import datetime as dt
 import json
+import sys
 from pathlib import Path
 
 from . import config
@@ -16,6 +18,19 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "listings.json"
 DASH_DATA = ROOT / "docs" / "data.js"
 REPORTS = ROOT / "reports"
+
+SALE_SOURCES = [dom, indexcy, zyprus, unique, buyrent, cyprusproperties, propertyshop, chrismichael]
+
+
+def use_sale_mode():
+    """Point the run at the for-sale searches and their own data, report and dashboard files."""
+    global DATA_FILE, DASH_DATA, REPORTS, SOURCES
+    config.SALE = True
+    DATA_FILE = ROOT / "data" / "sales.json"
+    DASH_DATA = ROOT / "docs" / "sales-data.js"
+    REPORTS = ROOT / "reports" / "sales"
+    SOURCES = SALE_SOURCES
+
 
 # buysell is off: the site returns 403 to requests from GitHub Actions. Add it back if that changes.
 SOURCES = [dom, indexcy, onlinecyprus, paphosdirect, *houzez.SITES, zyprus, unique,
@@ -34,7 +49,8 @@ def wanted(item):
         and area_matches(item.get("location"))
         and not excluded_type(item.get("type"), item.get("title"))
         and item.get("price_eur") is not None
-        and config.MIN_RENT <= item["price_eur"] <= config.MAX_RENT
+        and ((config.MIN_SALE <= item["price_eur"] <= config.MAX_SALE) if config.SALE
+             else (config.MIN_RENT <= item["price_eur"] <= config.MAX_RENT))
     )
 
 
@@ -66,7 +82,7 @@ def enrich(item, source, old):
     if pool in ("none", "unknown") and item.get("pool_field"):
         pool = item["pool_field"]
     item["pool"] = pool
-    item["lease"] = item.get("lease_field") or classify_lease(text)
+    item["lease"] = None if config.SALE else item.get("lease_field") or classify_lease(text)
     item.update(classify_facilities(text))
     return item
 
@@ -124,33 +140,43 @@ def main():
     hist["criteria"] = {
         "bedrooms": sorted(config.BEDROOMS),
         "areas": ["Kato Paphos", "Universal"],
-        "lease": "12 months minimum (short-term lets hidden)",
         "pool": "communal pool preferred",
     }
+    if config.SALE:
+        hist["criteria"]["price"] = f"€{config.MIN_SALE:,} to €{config.MAX_SALE:,}"
+    else:
+        hist["criteria"]["lease"] = "12 months minimum (short-term lets hidden)"
 
     DATA_FILE.parent.mkdir(exist_ok=True)
     DATA_FILE.write_text(json.dumps(hist, indent=1, ensure_ascii=False, sort_keys=True))
-    DASH_DATA.write_text("window.LISTINGS_DATA = " + json.dumps(hist, ensure_ascii=False) + ";\n")
+    var = "SALES_DATA" if config.SALE else "LISTINGS_DATA"
+    DASH_DATA.write_text(f"window.{var} = " + json.dumps(hist, ensure_ascii=False) + ";\n")
     write_report(today, hist, run)
     print(f"Done: {len(run['new'])} new, {len(run['price_changes'])} price changes, {len(run['removed'])} removed")
 
 
 def _row(l):
     pool = {"communal": "Communal", "private": "Private", "yes": "Yes", "none": "No", "unknown": "?"}.get(l.get("pool"), "?")
-    return (f"| {l.get('area','')} | {l.get('beds')} | €{l.get('price_eur'):,} | {pool} | {l.get('lease','unknown')} "
-            f"| {l.get('first_seen')} | [{l.get('source')}]({l['url']}) |")
+    lease = "" if config.SALE else f" {l.get('lease') or 'unknown'} |"
+    return (f"| {l.get('area','')} | {l.get('beds')} | €{l.get('price_eur'):,} | {pool} |{lease} "
+            f"{l.get('first_seen')} | [{l.get('source')}]({l['url']}) |")
 
 
 def write_report(today, hist, run):
     L = hist["listings"]
     active = [l for l in L.values() if l.get("active") and l.get("lease") != "short-term"]
     active.sort(key=lambda l: (l.get("pool") not in ("communal", "private", "yes"), l.get("price_eur") or 0))
-    head = "| Area | Beds | Rent / month | Pool | Lease | First seen | Link |\n|---|---|---|---|---|---|---|"
-    lines = [f"# Paphos rentals – {today}", "",
-             "1–2 bed apartments in Kato Paphos / Universal, 12+ month lets, communal pool preferred.", ""]
+    if config.SALE:
+        head = "| Area | Beds | Price | Pool | First seen | Link |\n|---|---|---|---|---|---|"
+        lines = [f"# Paphos apartments for sale – {today}", "",
+                 "1–2 bed apartments for sale in Kato Paphos / Universal, communal pool preferred.", ""]
+    else:
+        head = "| Area | Beds | Rent / month | Pool | Lease | First seen | Link |\n|---|---|---|---|---|---|---|"
+        lines = [f"# Paphos rentals – {today}", "",
+                 "1–2 bed apartments in Kato Paphos / Universal, 12+ month lets, communal pool preferred.", ""]
     for name, s in run["sources"].items():
         lines.append(f"- **{name}**: {s['status']}, {s['found']} read, {s['matched']} matched")
-    for site, why in hist.get("skipped_sites", {}).items():
+    for site, why in ({} if config.SALE else hist.get("skipped_sites", {})).items():
         lines.append(f"- **{site}**: skipped. {why}")
     lines += ["", f"## New today ({len(run['new'])})", ""]
     new = [L[i] for i in run["new"] if L[i].get("lease") != "short-term"]
@@ -160,10 +186,12 @@ def write_report(today, hist, run):
     lines += ["", f"## No longer listed ({len(run['removed'])})", ""]
     lines += [f"- [{L[i]['title']}]({L[i]['url']}) (€{L[i]['price_eur']:,})" for i in run["removed"]] or ["None."]
     lines += ["", f"## All current matches ({len(active)})", "", head] + [_row(l) for l in active]
-    REPORTS.mkdir(exist_ok=True)
+    REPORTS.mkdir(parents=True, exist_ok=True)
     (REPORTS / f"{today}.md").write_text("\n".join(lines) + "\n")
     (REPORTS / "latest.md").write_text("\n".join(lines) + "\n")
 
 
 if __name__ == "__main__":
+    if "--sale" in sys.argv[1:]:
+        use_sale_mode()
     main()

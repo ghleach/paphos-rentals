@@ -18,7 +18,7 @@ def parse_results(html):
         url = w["data-modal-link"]
         title = w.get("data-modal-title", "")
         status = w.select_one(".status-wrapper")
-        if status and not re.search(r"rent", status.get_text(), re.I):
+        if status and not re.search(r"sale" if config.SALE else r"rent", status.get_text(), re.I):
             continue
         m = re.search(r"-(\d+)/?$", url)
         snippet = w.select_one(".listing_details")
@@ -46,7 +46,7 @@ def parse_results(html):
 
 
 def search():
-    html = fetch(config.CHRISMICHAEL_SEARCH)
+    html = fetch(config.searches("CHRISMICHAEL")[0])
     return parse_results(html) if html else []
 
 

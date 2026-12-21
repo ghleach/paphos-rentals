@@ -46,7 +46,7 @@ def parse_results(html):
 def search():
     seen = {}
     for page in range(1, 30):
-        html = fetch(config.CYPRUSPROPERTIES_SEARCH.format(page=page))
+        html = fetch(config.searches("CYPRUSPROPERTIES")[0].format(page=page))
         if not html:
             break
         new = [i for i in parse_results(html) if i["id"] not in seen]

@@ -57,7 +57,7 @@ def parse_results(html):
 
 def search():
     seen = {}
-    for template in config.BUYRENT_SEARCHES:
+    for template in config.searches("BUYRENT"):
         for page in range(1, config.MAX_PAGES + 1):
             html = fetch(template.format(page=page))
             if not html:

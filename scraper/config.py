@@ -74,3 +74,38 @@ SKIPPED_SITES = {
     "airbnb.com": "Forbids scraping; the Short stays tab links to a pre-filled search instead.",
     "booking.com": "Forbids scraping; the Short stays tab links to a pre-filled search instead.",
 }
+
+# ---- Apartments for sale (python -m scraper.run --sale) ----
+# Set to True by run.py for the sale search; sources then read the SALE_ lists below.
+SALE = False
+
+# Sale price sanity range in EUR.
+MIN_SALE = 30_000
+MAX_SALE = 3_000_000
+
+SALE_SEARCHES = {
+    "DOM": ["https://dom.com.cy/en/catalog/sale/city-paphos/type-apartment/?page={page}"],
+    "INDEX": [
+        "https://index.cy/for-sale/paphos/?location2=kato&pg={page}",
+        "https://index.cy/for-sale/paphos/?location2=paphos-universal&pg={page}",
+    ],
+    "ZYPRUS": ["https://www.zyprus.com/search/sale/grid?location=Kato%20Paphos%2C%20Paphos&page={page0}"],
+    "BUYRENT": [
+        "https://buyrent.com.cy/for-sale/paphos/kato-paphos?page={page}",
+        "https://buyrent.com.cy/for-sale/paphos/universal?page={page}",
+        "https://buyrent.com.cy/for-sale/paphos/tombs-of-the-kings?page={page}",
+    ],
+    "CYPRUSPROPERTIES": [("https://www.cyprusproperties.com.cy/properties?p={page}&category=sale&sort=latest"
+                          "&area_1%5B%5D=CY&bedroomsmin=1&bedroomsmax=2&type=apartment")],
+    "PROPERTYSHOP": ["https://www.thepropertyshoppaphos.com/listing/sale/?page={page}"],
+    "CHRISMICHAEL": ["https://chris-michael.com.cy/buy/apartments/paphos/"],
+}
+RENT_SEARCHES = {
+    "DOM": DOM_SEARCHES, "INDEX": INDEX_SEARCHES, "ZYPRUS": ZYPRUS_SEARCHES, "BUYRENT": BUYRENT_SEARCHES,
+    "CYPRUSPROPERTIES": [CYPRUSPROPERTIES_SEARCH], "PROPERTYSHOP": [PROPERTYSHOP_SEARCH], "CHRISMICHAEL": [CHRISMICHAEL_SEARCH],
+}
+
+
+def searches(key):
+    """Search URL templates for a source, for the current mode (rent or sale)."""
+    return (SALE_SEARCHES if SALE else RENT_SEARCHES)[key]

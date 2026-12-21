@@ -80,3 +80,10 @@ The dashboard's **Short stays** tab (`#short`) takes a check-in date and a numbe
   total = nightly rate × nights. Kitchen and washing machine tags are read from listing text.
 
 Short lets stay out of the long-term view and the daily report.
+
+## Apartments for sale
+
+`python -m scraper.run --sale` runs the same daily search for 1–2 bed apartments **for sale** in Kato Paphos and Universal
+(€30,000 to €3,000,000). It reads the sale searches in `SALE_SEARCHES` in `scraper/config.py` from DOM, INDEX.cy, Zyprus,
+Unique Cyprus Homes, BuyRent, Cyprus Properties, The Property Shop Paphos and Chris Michael, and writes
+`data/sales.json`, `reports/sales/` and `docs/sales-data.js`, shown on the dashboard's **For sale** tab (`#sale`).

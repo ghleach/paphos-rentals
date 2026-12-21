@@ -22,7 +22,7 @@ def parse_results(html):
         facts = {s.get("title", "").lower(): s.get_text(strip=True) for s in card.select(".lv2-lcard-facts span[title]")}
         img = card.select_one(".lv2-lcard-media img[src]")
         excerpt = card.select_one(".sv2-excerpt")
-        m = re.search(r"for rent in (.+)$", title, re.I)
+        m = re.search(r"for (?:rent|sale) in (.+)$", title, re.I)
         out.append({
             "id": f"index:{card['data-id']}",
             "source": NAME,
@@ -61,7 +61,7 @@ def parse_detail(html):
 
 def search():
     seen = {}
-    for template in config.INDEX_SEARCHES:
+    for template in config.searches("INDEX"):
         for page in range(1, config.MAX_PAGES + 1):
             html = fetch(template.format(page=page))
             if not html:

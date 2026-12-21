@@ -13,6 +13,7 @@ from ..common import area_matches, beds_from, fetch, price_from, to_int
 NAME = "Unique Cyprus Homes"
 CACHE = Path(__file__).resolve().parent.parent.parent / "data" / "unique_cache.json"
 RENT_URL = re.compile(r"/property/(\d+)/[^/]*(rent|letting)", re.I)
+SALE_URL = re.compile(r"/property/(\d+)/(?![^/]*(rent|letting))[^/]*(apartment|flat|penthouse|studio)", re.I)
 # Slugs that name a place outside the wanted areas: skip without opening the page.
 OTHER_PLACE = re.compile(r"peyia|pegeia|tala|coral-bay|minthis|tsada|chlorak|akamas|polis|kissonerga|emba|"
                          r"empa|konia|mesogi|tremithousa|geroskipou|yeroskipou|kouklia|aphrodite|latchi|"
@@ -71,7 +72,7 @@ def search():
     cache = _load_cache()
     out = []
     for url, lastmod in parse_sitemap(xml):
-        m = RENT_URL.search(url)
+        m = (SALE_URL if config.SALE else RENT_URL).search(url)
         if not m or OTHER_PLACE.search(url):
             continue
         hit = cache.get(url)

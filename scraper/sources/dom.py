@@ -16,11 +16,11 @@ def parse_results(html):
     soup = BeautifulSoup(html, "html.parser")
     out = []
     for card in soup.select(".property-card"):
-        link = card.select_one("a.card-title-link[href]") or card.select_one("a[href*='/catalog/rent/']")
+        link = card.select_one("a.card-title-link[href]") or card.select_one("a[href*='/catalog/']")
         if not link:
             continue
         url = urljoin(BASE, link["href"])
-        m = re.search(r"/catalog/rent/(\d+)", url)
+        m = re.search(r"/catalog/(?:rent|sale)/(\d+)", url)
         if not m:
             continue
         title_el = card.select_one(".card-title")
@@ -74,7 +74,7 @@ def parse_detail(html):
 
 def search():
     seen = {}
-    for template in config.DOM_SEARCHES:
+    for template in config.searches("DOM"):
         for page in range(1, config.MAX_PAGES + 1):
             html = fetch(template.format(page=page))
             if not html:

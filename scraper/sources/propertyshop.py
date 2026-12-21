@@ -23,7 +23,7 @@ def parse_results(html):
         if status and not re.search(r"available", status.get_text(), re.I):
             continue
         title = a.get_text(" ", strip=True)
-        m = re.search(r"\((RTL\d+)\)", title) or re.search(r"(rtl\d+)", a["href"], re.I)
+        m = re.search(r"\(([A-Z]{2,4}\d+)\)", title) or re.search(r"-([a-z]{2,4}\d+)/?$", a["href"], re.I)
         info = [p.get_text(" ", strip=True) for p in row.select(".info-line")]
         price = row.select_one("h4")
         img = row.select_one("img[src]")
@@ -38,7 +38,7 @@ def parse_results(html):
             "baths": next((to_int(i) for i in info if "bath" in i.lower()), None),
             "price_eur": price_from(price.get_text()) if price else None,
             "image": urljoin(BASE, img["src"]) if img else None,
-            "snippet": "Long term rental",
+            "snippet": "" if config.SALE else "Long term rental",
         })
     return out
 
@@ -46,7 +46,7 @@ def parse_results(html):
 def search():
     seen = {}
     for page in range(1, config.MAX_PAGES + 1):
-        html = fetch(config.PROPERTYSHOP_SEARCH.format(page=page))
+        html = fetch(config.searches("PROPERTYSHOP")[0].format(page=page))
         if not html:
             break
         new = [i for i in parse_results(html) if i["id"] not in seen]
