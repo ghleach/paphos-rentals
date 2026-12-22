@@ -1,8 +1,8 @@
-# Paphos apartments for sale – 2026-12-21
+# Paphos apartments for sale – 2026-12-22
 
 1–2 bed apartments for sale in Kato Paphos / Universal, communal pool preferred.
 
-- **DOM Real Estate**: ok, 500 read, 95 matched
+- **DOM Real Estate**: ok, 500 read, 91 matched
 - **INDEX.cy**: ok, 549 read, 341 matched
 - **Zyprus**: ok, 297 read, 125 matched
 - **Unique Cyprus Homes**: ok, 17 read, 13 matched
@@ -11,73 +11,27 @@
 - **The Property Shop Paphos**: ok, 8 read, 1 matched
 - **Chris Michael**: ok, 18 read, 1 matched
 
-## New today (17)
+## New today (2)
 
 | Area | Beds | Price | Pool | First seen | Link |
 |---|---|---|---|---|---|
-| Kato Paphos | 2 | €1,780,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/167535/) |
-| Kato Paphos | 2 | €1,600,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/250710/) |
-| Kato Paphos | 1 | €880,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/250709/) |
-| Kato Paphos | 1 | €850,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/167505/) |
-| Kato Paphos | 2 | €565,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/10059989-2-bedroom-apartment-for-sale-in-kato-paphos/) |
-| Universal | 2 | €438,800 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12611730-2-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 2 | €380,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13005355-2-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 1 | €276,200 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12352989-1-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 1 | €285,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12338212-1-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 2 | €270,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13037562-2-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 1 | €250,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12350434-1-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 2 | €480,000 | No | 2026-12-21 | [INDEX.cy](https://index.cy/sale/10422295-2-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 2 | €400,800 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12343637-2-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 1 | €300,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11395809-1-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 1 | €276,800 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12343761-1-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 2 | €541,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/9885301-2-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 2 | €467,500 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/3258254-2-bedroom-apartment-for-sale-in-paphos-universal/) |
+| Kato Paphos | 2 | €595,000 | Communal | 2026-12-22 | [INDEX.cy](https://index.cy/sale/10060131-2-bedroom-apartment-for-sale-in-kato-paphos/) |
+| Universal | 2 | €555,000 | Communal | 2026-12-22 | [INDEX.cy](https://index.cy/sale/13070297-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 
 ## Price changes (0)
 
 None.
 
-## No longer listed (37)
+## No longer listed (6)
 
-- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/245270/) (€440,000)
-- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/245271/) (€440,000)
-- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/245272/) (€450,000)
-- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/245273/) (€450,000)
-- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/245274/) (€460,000)
-- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/245275/) (€460,000)
-- [New 2-bedroom apartment in Paphos / Kato Paphos](https://dom.com.cy/en/catalog/sale/245370/) (€425,000)
-- [New 2-bedroom apartment in Paphos / Universal](https://dom.com.cy/en/catalog/sale/245441/) (€490,000)
-- [New 2-bedroom apartment in Paphos / Universal](https://dom.com.cy/en/catalog/sale/245442/) (€495,000)
-- [New 2-bedroom apartment in Paphos / Universal](https://dom.com.cy/en/catalog/sale/245443/) (€465,000)
-- [New 2-bedroom apartment in Paphos / Universal](https://dom.com.cy/en/catalog/sale/246286/) (€455,000)
-- [New 2-bedroom apartment in Paphos / Universal](https://dom.com.cy/en/catalog/sale/246287/) (€495,000)
-- [New 2-bedroom apartment in Paphos / Universal](https://dom.com.cy/en/catalog/sale/246288/) (€505,000)
-- [New 2-bedroom apartment in Paphos / Universal](https://dom.com.cy/en/catalog/sale/246291/) (€380,000)
-- [New 2-bedroom apartment in Paphos / Universal](https://dom.com.cy/en/catalog/sale/246292/) (€370,000)
-- [New 2-bedroom apartment in Paphos / Universal](https://dom.com.cy/en/catalog/sale/246293/) (€415,000)
-- [New 2-bedroom apartment in Paphos / Universal](https://dom.com.cy/en/catalog/sale/246294/) (€405,000)
-- [New 2-bedroom penthouse in Paphos / Universal](https://dom.com.cy/en/catalog/sale/246295/) (€529,000)
-- [New 2-bedroom penthouse in Paphos / Universal](https://dom.com.cy/en/catalog/sale/246296/) (€490,000)
-- [New 1-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/246344/) (€380,000)
-- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/246345/) (€525,000)
-- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/246346/) (€530,000)
-- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/246384/) (€650,000)
-- [2 Bedroom Apartment for Sale in Kato Paphos](https://index.cy/sale/10060148-2-bedroom-apartment-for-sale-in-kato-paphos/) (€565,000)
-- [1 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/11395831-1-bedroom-apartment-for-sale-in-paphos-universal/) (€320,000)
-- [1 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/12338208-1-bedroom-apartment-for-sale-in-paphos-universal/) (€285,000)
-- [2 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/12343655-2-bedroom-apartment-for-sale-in-paphos-universal/) (€399,800)
-- [1 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/12343727-1-bedroom-apartment-for-sale-in-paphos-universal/) (€268,800)
-- [1 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/12350403-1-bedroom-apartment-for-sale-in-paphos-universal/) (€260,000)
-- [1 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/12352965-1-bedroom-apartment-for-sale-in-paphos-universal/) (€269,700)
-- [2 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/12611650-2-bedroom-apartment-for-sale-in-paphos-universal/) (€428,400)
-- [2 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/13006866-2-bedroom-apartment-for-sale-in-paphos-universal/) (€385,000)
-- [2 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/13037526-2-bedroom-apartment-for-sale-in-paphos-universal/) (€260,000)
-- [2 Bedroom Apartment for Sale in Kato Paphos](https://index.cy/sale/1388798-2-bedroom-apartment-for-sale-in-kato-paphos/) (€2,820,000)
-- [2 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/3258269-2-bedroom-apartment-for-sale-in-paphos-universal/) (€490,000)
-- [2 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/8811303-2-bedroom-apartment-for-sale-in-paphos-universal/) (€515,000)
-- [2 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/9375351-2-bedroom-apartment-for-sale-in-paphos-universal/) (€380,000)
+- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/246413/) (€555,000)
+- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/246414/) (€575,000)
+- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/246415/) (€700,000)
+- [New 2-bedroom apartment in Paphos / Tombs Of the Kings](https://dom.com.cy/en/catalog/sale/246421/) (€590,000)
+- [2 Bedroom Apartment for Sale in Kato Paphos](https://index.cy/sale/10059989-2-bedroom-apartment-for-sale-in-kato-paphos/) (€565,000)
+- [2 Bedroom Apartment for Sale in Paphos – Universal](https://index.cy/sale/12607766-2-bedroom-apartment-for-sale-in-paphos-universal/) (€568,000)
 
-## All current matches (624)
+## All current matches (620)
 
 | Area | Beds | Price | Pool | First seen | Link |
 |---|---|---|---|---|---|
@@ -105,8 +59,8 @@ None.
 | Universal | 2 | €240,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/36136/2-bedrooms-apartment-flat-in-universal-kato-paphos-paphos) |
 | Universal | 2 | €240,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/42564/2-bedrooms-apartment-in-universal-kato-paphos-paphos) |
 | Universal | 2 | €249,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/10864411-2-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 1 | €250,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13016523-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €250,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12350434-1-bedroom-apartment-for-sale-in-paphos-universal/) |
+| Universal | 1 | €250,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13016523-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 2 | €252,000 | Communal | 2026-12-21 | [Cyprus Properties](https://www.cyprusproperties.com.cy/property/43724) |
 | Kato Paphos | 2 | €258,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/10568567-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €258,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/1351547-2-bedroom-apartment-for-sale-in-kato-paphos/) |
@@ -130,19 +84,19 @@ None.
 | Universal | 1 | €270,000 | Communal | 2026-12-21 | [Cyprus Properties](https://www.cyprusproperties.com.cy/property/40830) |
 | Universal | 2 | €270,000 | Communal | 2026-12-21 | [Cyprus Properties](https://www.cyprusproperties.com.cy/property/42845) |
 | Universal | 2 | €270,000 | Communal | 2026-12-21 | [Cyprus Properties](https://www.cyprusproperties.com.cy/property/43287) |
+| Universal | 2 | €270,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13037562-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €270,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/8969040-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €270,000 | Communal | 2026-12-21 | [Unique Cyprus Homes](https://uniquecyprushomes.com/property/4726/two-bedroom-penthouse-in-kato-paphos-universal-for-sale/) |
 | Universal | 1 | €270,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/42544/1-bedrooms-apartment-flat-in-universal-kato-paphos-paphos) |
 | Universal | 1 | €270,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/43508/1-bedrooms-apartment-penthouse-in-universal-kato-paphos-paphos) |
-| Universal | 2 | €270,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13037562-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €275,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/9705415-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €275,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/9705514-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 2 | €275,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/31632/2-bedrooms-apartment-penthouse-in-tombs-kings-kato-paphos-paphos) |
+| Universal | 1 | €276,200 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12352989-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €276,200 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12901275-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €276,200 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12901276-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €276,200 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12901291-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €276,200 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12901292-1-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 1 | €276,200 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12352989-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €276,800 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12343761-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 2 | €279,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/41123/2-bedrooms-apartment-flat-in-tombs-kings-kato-paphos-paphos) |
 | Universal | 1 | €280,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/42547/1-bedrooms-apartment-flat-in-universal-kato-paphos-paphos) |
@@ -154,21 +108,21 @@ None.
 | Kato Paphos | 1 | €285,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11281010-1-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 1 | €285,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11300217-1-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Universal | 1 | €285,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11836420-1-bedroom-apartment-for-sale-in-paphos-universal/) |
+| Universal | 1 | €285,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12338212-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 2 | €285,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12843162-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 1 | €285,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12951269-1-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €285,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/30851/2-bedrooms-apartment-penthouse-in-tombs-kings-kato-paphos-paphos) |
 | Universal | 1 | €285,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/44132/1-bedrooms-apartment-flat-in-universal-kato-paphos-paphos) |
-| Universal | 1 | €285,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12338212-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €288,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/9704963-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 2 | €290,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/42140/2-bedrooms-apartment-penthouse-in-kato-paphos-paphos) |
 | Universal | 1 | €299,000 | Communal | 2026-12-21 | [Cyprus Properties](https://www.cyprusproperties.com.cy/property/41967) |
 | Kato Paphos | 2 | €300,000 | Yes | 2026-12-21 | [BuyRent](https://buyrent.com.cy/property/for-sale-apartment-tombs-of-the-kings-br-447551) |
+| Universal | 1 | €300,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11395809-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 1 | €300,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/9375068-1-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 1 | €300,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/9718565-1-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €300,000 | Communal | 2026-12-21 | [Unique Cyprus Homes](https://uniquecyprushomes.com/property/4523/two-bedroom-ground-apartment-for-sale-tomb-of-the-kings/) |
 | Kato Paphos | 1 | €300,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/31252/1-bedrooms-apartment-flat-in-tombs-kings-kato-paphos-paphos) |
 | Kato Paphos | 1 | €300,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/38598/1-bedrooms-apartment-flat-in-tombs-kings-kato-paphos-paphos) |
-| Universal | 1 | €300,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11395809-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 1 | €305,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/43696/1-bedrooms-apartment-flat-in-tombs-kings-kato-paphos-paphos) |
 | Universal | 1 | €306,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12924828-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €306,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/4378817-1-bedroom-apartment-for-sale-in-paphos-universal/) |
@@ -276,13 +230,13 @@ None.
 | Universal | 2 | €380,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11251536-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €380,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11558807-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €380,000 | Yes | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12352764-2-bedroom-apartment-for-sale-in-paphos-universal/) |
+| Universal | 2 | €380,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13005355-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €380,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13009098-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €380,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/7663521-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €380,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/8888983-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €380,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/9578713-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €380,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/9995406-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €380,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/41692/2-bedrooms-apartment-flat-in-universal-kato-paphos-paphos) |
-| Universal | 2 | €380,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13005355-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €385,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/10639185-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 1 | €385,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/43539/1-bedrooms-apartment-flat-in-tombs-kings-kato-paphos-paphos) |
 | Universal | 2 | €385,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/44708/2-bedrooms-apartment-flat-in-universal-kato-paphos-paphos) |
@@ -350,9 +304,9 @@ None.
 | Kato Paphos | 2 | €430,000 | Communal | 2026-12-21 | [Unique Cyprus Homes](https://uniquecyprushomes.com/property/4830/modern-2-bed-luxury-apartment-for-sale-in-tombs-of-the-kings-paphos/) |
 | Kato Paphos | 2 | €430,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/41930/2-bedrooms-apartment-flat-in-tombs-kings-kato-paphos-paphos) |
 | Universal | 2 | €435,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/43215/2-bedrooms-apartment-penthouse-in-universal-kato-paphos-paphos) |
+| Universal | 2 | €438,800 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12611730-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €438,800 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12901274-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €438,800 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12901290-2-bedroom-apartment-for-sale-in-paphos-universal/) |
-| Universal | 2 | €438,800 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12611730-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 2 | €440,000 | Communal | 2026-12-21 | [Unique Cyprus Homes](https://uniquecyprushomes.com/property/4828/exclusive-2-bedroom-luxury-apartments-for-sale-in-tombs-of-the-kings-paphos/) |
 | Kato Paphos | 2 | €440,000 | Communal | 2026-12-21 | [Unique Cyprus Homes](https://uniquecyprushomes.com/property/4829/luxury-2-bed-apartment-for-sale-in-tombs-of-the-kings-paphos/) |
 | Universal | 2 | €440,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/41353/2-bedrooms-apartment-flat-in-universal-kato-paphos-paphos) |
@@ -487,9 +441,9 @@ None.
 | Kato Paphos | 2 | €546,000 | Yes | 2026-12-21 | [INDEX.cy](https://index.cy/sale/3553719-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €549,000 | Yes | 2026-12-21 | [INDEX.cy](https://index.cy/sale/3321385-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €554,000 | Yes | 2026-12-21 | [INDEX.cy](https://index.cy/sale/3321475-2-bedroom-apartment-for-sale-in-kato-paphos/) |
-| Kato Paphos | 2 | €555,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246413/) |
 | Kato Paphos | 2 | €555,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246439/) |
 | Kato Paphos | 2 | €555,000 | Yes | 2026-12-21 | [INDEX.cy](https://index.cy/sale/3321306-2-bedroom-apartment-for-sale-in-kato-paphos/) |
+| Universal | 2 | €555,000 | Communal | 2026-12-22 | [INDEX.cy](https://index.cy/sale/13070297-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 2 | €560,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246510/) |
 | Kato Paphos | 2 | €560,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11300197-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €560,000 | Yes | 2026-12-21 | [INDEX.cy](https://index.cy/sale/3553739-2-bedroom-apartment-for-sale-in-kato-paphos/) |
@@ -497,18 +451,15 @@ None.
 | Kato Paphos | 2 | €565,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/10573711-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €565,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/3244964-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €565,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/8821882-2-bedroom-apartment-for-sale-in-kato-paphos/) |
-| Kato Paphos | 2 | €565,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/10059989-2-bedroom-apartment-for-sale-in-kato-paphos/) |
-| Universal | 2 | €568,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12607766-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 2 | €570,000 | Communal | 2026-12-21 | [Unique Cyprus Homes](https://uniquecyprushomes.com/property/4832/premium-2-bedroom-apartments-for-sale-in-kato-paphos/) |
 | Universal | 2 | €571,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13004926-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Kato Paphos | 2 | €573,000 | Yes | 2026-12-21 | [INDEX.cy](https://index.cy/sale/3553699-2-bedroom-apartment-for-sale-in-kato-paphos/) |
-| Kato Paphos | 2 | €575,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246414/) |
 | Kato Paphos | 2 | €575,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246444/) |
 | Kato Paphos | 2 | €575,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246453/) |
 | Kato Paphos | 2 | €575,000 | Yes | 2026-12-21 | [INDEX.cy](https://index.cy/sale/3553649-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €577,000 | Communal | 2026-12-21 | [Cyprus Properties](https://www.cyprusproperties.com.cy/property/40928) |
 | Kato Paphos | 2 | €577,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/226277/) |
-| Kato Paphos | 2 | €590,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246421/) |
+| Kato Paphos | 2 | €595,000 | Communal | 2026-12-22 | [INDEX.cy](https://index.cy/sale/10060131-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €600,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246492/) |
 | Kato Paphos | 2 | €600,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246494/) |
 | Kato Paphos | 2 | €600,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12824515-2-bedroom-apartment-for-sale-in-kato-paphos/) |
@@ -547,7 +498,6 @@ None.
 | Kato Paphos | 2 | €680,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11641545-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €690,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246490/) |
 | Kato Paphos | 2 | €690,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246501/) |
-| Kato Paphos | 2 | €700,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246415/) |
 | Kato Paphos | 2 | €700,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246491/) |
 | Kato Paphos | 2 | €700,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246498/) |
 | Kato Paphos | 2 | €700,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/248166/) |
@@ -569,14 +519,14 @@ None.
 | Kato Paphos | 2 | €795,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246521/) |
 | Kato Paphos | 2 | €795,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/246522/) |
 | Kato Paphos | 2 | €840,000 | Private | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11195849-2-bedroom-apartment-for-sale-in-kato-paphos/) |
+| Kato Paphos | 1 | €850,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/167505/) |
 | Kato Paphos | 1 | €850,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/8532377-1-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 1 | €850,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/30126/1-bedrooms-apartment-flat-in-kato-paphos-paphos) |
-| Kato Paphos | 1 | €850,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/167505/) |
 | Kato Paphos | 1 | €880,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/250709/) |
 | Kato Paphos | 2 | €1,600,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/250710/) |
+| Kato Paphos | 2 | €1,780,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/167535/) |
 | Kato Paphos | 2 | €1,780,000 | Communal | 2026-12-21 | [INDEX.cy](https://index.cy/sale/12915563-2-bedroom-apartment-for-sale-in-kato-paphos/) |
 | Kato Paphos | 2 | €1,780,000 | Private | 2026-12-21 | [INDEX.cy](https://index.cy/sale/3179985-2-bedroom-apartment-for-sale-in-kato-paphos/) |
-| Kato Paphos | 2 | €1,780,000 | Communal | 2026-12-21 | [DOM Real Estate](https://dom.com.cy/en/catalog/sale/167535/) |
 | Kato Paphos | 2 | €1,900,000 | Communal | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/30135/2-bedrooms-apartment-flat-in-kato-paphos-paphos) |
 | Universal | 1 | €160,000 | No | 2026-12-21 | [BuyRent](https://buyrent.com.cy/property/for-sale-apartment-universal-br-368015) |
 | Kato Paphos | 1 | €170,000 | No | 2026-12-21 | [INDEX.cy](https://index.cy/sale/6438265-1-bedroom-apartment-for-sale-in-kato-paphos/) |
@@ -689,9 +639,9 @@ None.
 | Universal | 2 | €465,000 | No | 2026-12-21 | [INDEX.cy](https://index.cy/sale/9200482-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €469,800 | No | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11843468-1-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 1 | €469,800 | No | 2026-12-21 | [INDEX.cy](https://index.cy/sale/13006359-1-bedroom-apartment-for-sale-in-paphos-universal/) |
+| Universal | 2 | €480,000 | No | 2026-12-21 | [INDEX.cy](https://index.cy/sale/10422295-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €480,000 | No | 2026-12-21 | [INDEX.cy](https://index.cy/sale/11886466-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €480,000 | No | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/42055/2-bedrooms-apartment-flat-in-universal-kato-paphos-paphos) |
-| Universal | 2 | €480,000 | No | 2026-12-21 | [INDEX.cy](https://index.cy/sale/10422295-2-bedroom-apartment-for-sale-in-paphos-universal/) |
 | Universal | 2 | €500,000 | No | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/32170/2-bedrooms-apartment-penthouse-in-universal-kato-paphos-paphos) |
 | Universal | 2 | €502,656 | No | 2026-12-21 | [Zyprus](https://www.zyprus.com/property/43952/2-bedrooms-apartment-penthouse-in-universal-kato-paphos-paphos) |
 | Universal | 2 | €521,000 | No | 2026-12-21 | [INDEX.cy](https://index.cy/sale/7782939-2-bedroom-apartment-for-sale-in-paphos-universal/) |
