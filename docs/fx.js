@@ -1,1 +1,1 @@
-window.FX = {"date": "2026-12-18", "AUD": 1.6548, "source": "European Central Bank"};
+window.FX = {"date": "2026-12-21", "AUD": 1.6517, "source": "European Central Bank"};
