@@ -1800,7 +1800,7 @@
    "washer": true
   },
   "dom:247728": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -1830,6 +1830,7 @@
      "price": 2500
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 105,
    "snippet": "",
    "source": "DOM Real Estate",
@@ -2024,6 +2025,41 @@
    "title": "2-bedroom apartment in Paphos / Kato Paphos",
    "type": "Apartment",
    "url": "https://dom.com.cy/en/catalog/rent/250787/",
+   "washer": false
+  },
+  "dom:250925": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "A furnished 2-bedroom, 2-bathroom apartment is available for rent in the Universal neighborhood of Paphos. Total area: 80 m². Energy efficiency class A; air conditioning included. The fully equipped kitchen opens onto the living room. The veranda offers views of greenery, and residents have access to a shared pool. An outdoor parking space is available. It’s just a few minutes from the bustling center of Paphos, yet the location is quiet.",
+   "detail_fetched": true,
+   "features": [
+    "Elevator",
+    "Pool",
+    "Air conditioning"
+   ],
+   "first_seen": "2026-12-23",
+   "id": "dom:250925",
+   "image": "https://dom.com.cy/img/2/og/1200/443cdb4427c70402/b2JqZWN0cy9waG90b3MvZDE5ZWUxYTgtZGM5MS00OGFmLTk5ZWEtMjUxMzYxODA1NzI5LTIwMjYxMjIzLXBob3RvLWVkaXRlZC5qcGc",
+   "kitchen": true,
+   "last_seen": "2026-12-23",
+   "lease": "unknown",
+   "location": "Universal · Paphos",
+   "pool": "communal",
+   "price_eur": 1700,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 1700
+    }
+   ],
+   "size_m2": 80,
+   "snippet": "",
+   "source": "DOM Real Estate",
+   "title": "2-bedroom apartment in Paphos / Universal",
+   "type": "Apartment",
+   "url": "https://dom.com.cy/en/catalog/rent/250925/",
    "washer": false
   },
   "index:10777551": {
@@ -4970,6 +5006,78 @@
      "status": "ok"
     }
    }
+  },
+  {
+   "date": "2026-12-23",
+   "new": [
+    "dom:250925"
+   ],
+   "price_changes": [],
+   "removed": [
+    "dom:247728"
+   ],
+   "sources": {
+    "BuyRent": {
+     "found": 57,
+     "matched": 40,
+     "status": "ok"
+    },
+    "Chris Michael": {
+     "found": 12,
+     "matched": 0,
+     "status": "ok"
+    },
+    "Cyprus Properties": {
+     "found": 139,
+     "matched": 1,
+     "status": "ok"
+    },
+    "Cyprus101": {
+     "found": 2,
+     "matched": 1,
+     "status": "ok"
+    },
+    "DOM Real Estate": {
+     "found": 60,
+     "matched": 17,
+     "status": "ok"
+    },
+    "INDEX.cy": {
+     "found": 27,
+     "matched": 12,
+     "status": "ok"
+    },
+    "OnlineCyprus": {
+     "found": 21,
+     "matched": 10,
+     "status": "ok"
+    },
+    "Paphos Direct": {
+     "found": 659,
+     "matched": 31,
+     "status": "ok"
+    },
+    "Paphos Long Term Property Rentals": {
+     "found": 25,
+     "matched": 1,
+     "status": "ok"
+    },
+    "The Property Shop Paphos": {
+     "found": 2,
+     "matched": 0,
+     "status": "ok"
+    },
+    "Unique Cyprus Homes": {
+     "found": 7,
+     "matched": 2,
+     "status": "ok"
+    },
+    "Zyprus": {
+     "found": 23,
+     "matched": 1,
+     "status": "ok"
+    }
+   }
   }
  ],
  "skipped_sites": {
@@ -4983,5 +5091,5 @@
   "remax.com.cy": "Listings only load through JavaScript in a browser, so a plain search can't read them.",
   "spitogatos.gr / spitogatos.com.cy": "Refuses requests from GitHub's servers (HTTP 403)."
  },
- "updated": "2026-12-23T00:06+00:00"
+ "updated": "2026-12-23T23:56+00:00"
 }
