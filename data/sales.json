@@ -5835,7 +5835,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/10039853-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x551.webp",
    "kitchen": false,
    "last_seen": "2026-12-23",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 595000,
@@ -5935,7 +5934,7 @@
    "washer": false
   },
   "index:10060131": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -5966,6 +5965,7 @@
      "price": 595000
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 106,
    "snippet": "Introducing a new development of luxury apartments in a prime location in the heart of Kato Paphos, just steps away from the sparkling Mediterranean Sea. Nestled in a coveted address, these exquisite residences offer an unrivaled lifestyle combining comfort, c…",
    "source": "INDEX.cy",
@@ -5975,7 +5975,7 @@
    "washer": false
   },
   "index:10060148": {
-   "active": false,
+   "active": true,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -5996,7 +5996,7 @@
    "id": "index:10060148",
    "image": "https://index.cy/wp-content/uploads/2026/10/10060148-2-bedroom-apartment-for-sale-in-kato-paphos-1-768x577.webp",
    "kitchen": true,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "location": "Kato Paphos",
    "pool": "communal",
    "price_eur": 565000,
@@ -6006,7 +6006,6 @@
      "price": 565000
     }
    ],
-   "removed_on": "2026-12-21",
    "size_m2": 103,
    "snippet": "Introducing a new development of luxury apartments in a prime location in the heart of Kato Paphos, just steps away from the sparkling Mediterranean Sea. Nestled in a coveted address, these exquisite residences offer an unrivaled lifestyle combining comfort, c…",
    "source": "INDEX.cy",
@@ -6452,7 +6451,7 @@
    "washer": false
   },
   "index:10330539": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -6475,6 +6474,7 @@
      "price": 500000
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 78,
    "snippet": "Stunning Two Bedroom Penthouse For Sale In the Universal Area of Paphos. - Title Deeds (New Build Process) PRICE REDUCTION !! - (was €565,000 + VAT) A beautiful 2 bedroom penthouse with a modern and luxurious design situated in this project that has everything…",
    "source": "INDEX.cy",
@@ -6934,6 +6934,45 @@
    "title": "2 Bedroom Apartment for Sale in Kato Paphos",
    "type": "Apartment",
    "url": "https://index.cy/sale/10573711-2-bedroom-apartment-for-sale-in-kato-paphos/",
+   "washer": false
+  },
+  "index:10580605": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 2,
+   "beds": 2,
+   "description": "This stylish 2-bedroom apartment is part of a contemporary development in the heart of lively Kato Paphos. Blending city energy with seaside serenity, the property offers a seamless mix of modern coastal living, premium comfort, and strong investment potential.\nKey Features:\n• Generous 2-bedroom space designed to maximize natural light and functionality.\n• Built with clean architectural lines and high-quality materials for long-term durability.\n• Bright open-plan living area opening onto a private outdoor space.\nAmenities & Project Highlights:\n• Access to a refreshing communal swimming pool and relaxation areas.\n• Secure private parking space.\n• Set within an exclusive, low-rise building of just 20 thoughtfully crafted units.\nPrime Location:\n• Short walking distance to the sparkling sea and the picturesque historic harbor.\n• Immediate access to local cafés, restaurants, shops, and everyday amenities.\nAn excellent choice for a stylish holiday retreat, permanent coastal residence, or a high-demand investment with strong rental yields in Paphos's premier tourist hub.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 79 m²",
+    "Covered Veranda: 8 m²",
+    "Floor: 1",
+    "Total Floors: 2",
+    "Parking: Uncovered, Yes",
+    "Pool: Common, Yes"
+   ],
+   "first_seen": "2026-12-23",
+   "id": "index:10580605",
+   "image": "https://index.cy/wp-content/uploads/2026/10/10580605-2-bedroom-apartment-for-sale-in-kato-paphos-1-768x432.webp",
+   "kitchen": false,
+   "last_seen": "2026-12-23",
+   "lease": null,
+   "location": "Kato Paphos",
+   "pool": "communal",
+   "price_eur": 541000,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 541000
+    }
+   ],
+   "size_m2": 87,
+   "snippet": "This stylish 2-bedroom apartment is part of a contemporary development in the heart of lively Kato Paphos. Blending city energy with seaside serenity, the property offers a seamless mix of modern coastal living, premium comfort, and strong investment potential…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Kato Paphos",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/10580605-2-bedroom-apartment-for-sale-in-kato-paphos/",
    "washer": false
   },
   "index:10639185": {
@@ -8249,7 +8288,7 @@
    "washer": false
   },
   "index:11472400": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 2,
    "beds": 2,
@@ -8279,6 +8318,7 @@
      "price": 533000
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 87,
    "snippet": "A contemporary residential development in the heart of vibrant Kato Paphos brings together modern city living and the relaxed atmosphere of the Mediterranean coast. Just moments from the sea, picturesque harbour and everyday amenities, it offers an exceptional…",
    "source": "INDEX.cy",
@@ -9243,7 +9283,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/10/bronte-exterior-06-768x806.jpg",
    "kitchen": false,
    "last_seen": "2026-12-23",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 380000,
@@ -10184,8 +10223,46 @@
    "url": "https://index.cy/sale/12348053-2-bedroom-apartment-for-sale-in-kato-paphos/",
    "washer": false
   },
-  "index:12348177": {
+  "index:12348109": {
    "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "Universal Complex, a landmark project born from vision and collaboration. The design showcases clean, modern lines that emphasize simplicity and precision/\nApartment B103 in the Universal Complex project: 2 bedrooms, 2 bathrooms. Internal area 75.55 m²; Covered veranda 18.89 m²; Total area 94.44 m². 2 floors in the building.\nOff plan. Property class: Business.\nKey features: cooling system split units, alarm system with intercom, communal swimming pool, roof sport facility.\nDistances: sea 5 min by car, school 10 min on foot, shops 10 min on foot, hospital 6 min on foot.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 75.6 m²",
+    "Covered Veranda: 18.9 m²",
+    "Total Floors: 2",
+    "Pool: Common, Yes",
+    "Air Conditioning: Yes"
+   ],
+   "first_seen": "2026-12-23",
+   "id": "index:12348109",
+   "image": "https://index.cy/wp-content/uploads/2026/10/12348109-2-b480b1-768x429.jpg",
+   "kitchen": false,
+   "last_seen": "2026-12-23",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 330500,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 330500
+    }
+   ],
+   "size_m2": 944,
+   "snippet": "Universal Complex, a landmark project born from vision and collaboration. The design showcases clean, modern lines that emphasize simplicity and precision/ Apartment B103 in the Universal Complex project: 2 bedrooms, 2 bathrooms. Internal area 75.55 m²; Covere…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/12348109-2-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:12348177": {
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -10213,6 +10290,7 @@
      "price": 331800
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 948,
    "snippet": "Universal Complex, a landmark project born from vision and collaboration. The design showcases clean, modern lines that emphasize simplicity and precision/ Apartment B102 in the Universal Complex project: 2 bedrooms, 2 bathrooms. Internal area 75.85 m²; Covere…",
    "source": "INDEX.cy",
@@ -10297,7 +10375,7 @@
    "washer": false
   },
   "index:12350367": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 1,
    "beds": 1,
@@ -10327,6 +10405,7 @@
      "price": 250000
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 61,
    "snippet": "Welcome to Otello, a stunning residential development set in one of Pafos’ most desirable locations, Universal. Apartment B102 in the Otello project: 1 bedroom, 1 bathroom. Internal area 50 m²; Covered veranda 11 m²; Total area 61 m². 4 floors in the building,…",
    "source": "INDEX.cy",
@@ -10336,7 +10415,7 @@
    "washer": false
   },
   "index:12350403": {
-   "active": false,
+   "active": true,
    "area": "Universal",
    "baths": 1,
    "beds": 1,
@@ -10353,9 +10432,9 @@
    ],
    "first_seen": "2026-12-21",
    "id": "index:12350403",
-   "image": "https://index.cy/wp-content/uploads/2026/10/12350403-5-1a0c0e-768x512.jpg",
+   "image": "https://index.cy/wp-content/uploads/2026/10/12350403-4-0129e1-768x512.jpg",
    "kitchen": false,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 260000,
@@ -10365,7 +10444,6 @@
      "price": 260000
     }
    ],
-   "removed_on": "2026-12-21",
    "size_m2": 61,
    "snippet": "Welcome to Otello, a stunning residential development set in one of Pafos’ most desirable locations, Universal. Apartment B202 in the Otello project: 1 bedroom, 1 bathroom. Internal area 50 m²; Covered veranda 11 m²; Total area 61 m². 4 floors in the building,…",
    "source": "INDEX.cy",
@@ -10413,8 +10491,47 @@
    "url": "https://index.cy/sale/12350434-1-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
-  "index:12350464": {
+  "index:12350436": {
    "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "Welcome to Otello, a stunning residential development set in one of Pafos’ most desirable locations, Universal.\nApartment B301 in the Otello project: 2 bedrooms, 2 bathrooms. Internal area 80 m²; Covered veranda 13 m²; Total area 93 m². 4 floors in the building, construction year 2028.\nOff plan, handover Q4 2028. Property class: Business.\nKey features: A/C split units, Intercom, Security System, communal swimming pool, changing rooms, showers, a fully equipped gym, sauna, jacuzzi, BBQ and recreational area, landscaped gardens, lobby.\nDistances: sea 3 min by car, school 13 min on foot, shops 4 min by car, hospital 4 min by car.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 80 m²",
+    "Covered Veranda: 13 m²",
+    "Total Floors: 4",
+    "Construction Year: 2028",
+    "Pool: Common, Yes",
+    "Air Conditioning: Yes"
+   ],
+   "first_seen": "2026-12-23",
+   "id": "index:12350436",
+   "image": "https://index.cy/wp-content/uploads/2026/10/12350436-6-629d88-768x570.jpg",
+   "kitchen": false,
+   "last_seen": "2026-12-23",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 400000,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 400000
+    }
+   ],
+   "size_m2": 93,
+   "snippet": "Welcome to Otello, a stunning residential development set in one of Pafos’ most desirable locations, Universal. Apartment B301 in the Otello project: 2 bedrooms, 2 bathrooms. Internal area 80 m²; Covered veranda 13 m²; Total area 93 m². 4 floors in the buildin…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/12350436-2-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:12350464": {
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -10443,6 +10560,7 @@
      "price": 390000
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 90,
    "snippet": "Welcome to Otello, a stunning residential development set in one of Pafos’ most desirable locations, Universal. Apartment B204 in the Otello project: 2 bedrooms, 2 bathrooms. Internal area 77 m²; Covered veranda 13 m²; Total area 90 m². 4 floors in the buildin…",
    "source": "INDEX.cy",
@@ -10531,6 +10649,47 @@
    "url": "https://index.cy/sale/12352891-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
+  "index:12352938": {
+   "active": true,
+   "area": "Universal",
+   "baths": 1,
+   "beds": 1,
+   "description": "A brand-new premium project in one of Paphos's most sought-after areas – Universal. All the essential infrastructure is right at your doorstep.\nApartment 103B in the Ember project: 1 bedroom, 1 bathroom. Internal area 52.97 m²; Covered veranda 12.02 m²; Total area 64.99 m². 3 floors in the building, construction year 2028.\nUnder construction, handover Q4 2028. Property class: Business. Setting: residential area.\nKey features: Private gated grounds, a shared swimming pool, a lounge area, a barbecue zone, a children's playground, an outdoor fitness area, a photovoltaic system, pre-installation for concealed air conditioning and underfloor heating, plus a covered parking space and a storage room.\nDistances: sea 7 min by car, school 13 min on foot, shops 14 min on foot, hospital 4 min by car.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 53.0 m²",
+    "Covered Veranda: 12.0 m²",
+    "Total Floors: 3",
+    "Construction Year: 2028",
+    "Parking: Covered, Yes",
+    "Pool: Common, Yes",
+    "Heating: Underfloor Heating, Yes",
+    "Air Conditioning: Yes"
+   ],
+   "first_seen": "2026-12-23",
+   "id": "index:12352938",
+   "image": "https://index.cy/wp-content/uploads/2026/10/12352938-9-764b8a-768x1024.jpg",
+   "kitchen": false,
+   "last_seen": "2026-12-23",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 269700,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 269700
+    }
+   ],
+   "size_m2": 650,
+   "snippet": "A brand-new premium project in one of Paphos's most sought-after areas – Universal. All the essential infrastructure is right at your doorstep. Apartment 103B in the Ember project: 1 bedroom, 1 bathroom. Internal area 52.97 m²; Covered veranda 12.02 m²; Total…",
+   "source": "INDEX.cy",
+   "title": "1 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/12352938-1-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
   "index:12352965": {
    "active": false,
    "area": "Universal",
@@ -10573,7 +10732,7 @@
    "washer": false
   },
   "index:12352989": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 1,
    "beds": 1,
@@ -10604,6 +10763,7 @@
      "price": 276200
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 650,
    "snippet": "A brand-new premium project in one of Paphos's most sought-after areas – Universal. All the essential infrastructure is right at your doorstep. Apartment 203A in the Ember project: 1 bedroom, 1 bathroom. Internal area 52.97 m²; Covered veranda 12.02 m²; Total…",
    "source": "INDEX.cy",
@@ -11146,8 +11306,48 @@
    "url": "https://index.cy/sale/12611650-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
-  "index:12611730": {
+  "index:12611712": {
    "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "Located in the popular Universal area of Paphos, this contemporary gated residential development comprises 39 apartments across three low-rise buildings, offering a selection of 1-, 2- and 3-bedroom residences together with selected penthouses featuring private roof terraces and roof gardens.\nThe U-shaped architectural layout creates a protected landscaped inner courtyard designed as the heart of the development, combining privacy with a relaxed community atmosphere. Residents can enjoy a range of shared leisure and lifestyle facilities, while thoughtfully planned interiors, modern finishes and energy-efficient technologies provide a high level of everyday comfort.\nThe location offers excellent connectivity to key destinations in Paphos, with the sea, supermarkets, the Old Town and international schools approximately 5 minutes away, while Kings Avenue Mall is around 6 minutes from the development.\nProject features:\n✔ 39 apartments\n✔ 1-, 2- and 3-bedroom residences\n✔ Selected penthouses with private roof terraces and roof gardens\n✔ Class A energy performance\n✔ Photovoltaic system\n✔ Provision for VRV air conditioning\n✔ Provision for underfloor heating\n✔ Double-glazed ALUMIL sliding doors\n✔ Glazed balcony balustrades\n✔ Italian fitted kitchens\n✔ Composite stone kitchen worktops and backsplash\n✔ Built-in wardrobes\n✔ Laminate flooring in living areas and bedrooms\n✔ European-brand sanitary ware\n✔ Covered verandas\n✔ Covered parking\n✔ Designated storage for each apartment\n✔ Additional parking for selected 3-bedroom apartments and penthouses\nComplex facilities:\n✔ Gated complex\n✔ Large communal swimming pool\n✔ Poolside sun deck\n✔ Landscaped gardens\n✔ Protected inner courtyard\n✔ BBQ area\n✔ Outdoor lounge and dining area\n✔ Children’s playground\n✔ Outdoor fitness area",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 83 m²",
+    "Covered Veranda: 29 m²",
+    "Floor: 2",
+    "Total Floors: 3",
+    "Parking: Covered, Yes",
+    "Pool: Common, Yes",
+    "Energy Efficiency: A"
+   ],
+   "first_seen": "2026-12-23",
+   "id": "index:12611712",
+   "image": "https://index.cy/wp-content/uploads/2026/11/12611712-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x431.webp",
+   "kitchen": true,
+   "last_seen": "2026-12-23",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 475000,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 475000
+    }
+   ],
+   "size_m2": 113,
+   "snippet": "Located in the popular Universal area of Paphos, this contemporary gated residential development comprises 39 apartments across three low-rise buildings, offering a selection of 1-, 2- and 3-bedroom residences together with selected penthouses featuring privat…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/12611712-2-bedroom-apartment-for-sale-in-paphos-universal/",
+   "washer": false
+  },
+  "index:12611730": {
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -11177,6 +11377,7 @@
      "price": 438800
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 104,
    "snippet": "Located in the popular Universal area of Paphos, this contemporary gated residential development comprises 39 apartments across three low-rise buildings, offering a selection of 1-, 2- and 3-bedroom residences together with selected penthouses featuring privat…",
    "source": "INDEX.cy",
@@ -13848,7 +14049,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/12/13007359-1-23f595-768x768.jpg",
    "kitchen": false,
    "last_seen": "2026-12-23",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 449300,
@@ -13979,6 +14179,43 @@
    "title": "2 Bedroom Apartment for Sale in Kato Paphos",
    "type": "Apartment",
    "url": "https://index.cy/sale/13009347-2-bedroom-apartment-for-sale-in-kato-paphos/",
+   "washer": false
+  },
+  "index:13009935": {
+   "active": true,
+   "area": "Universal",
+   "baths": 2,
+   "beds": 2,
+   "description": "A boutique complex located in Universal — one of Paphos’ most popular expat neighborhoods. Quiet area with full infrastructure. Spacious pool on site.\nPenthouse 401 in the Plus 33 Residence project: 2 bedrooms, 2 bathrooms. Internal area 78 m²; Open veranda 87 m²; Total area 189 m².\nCompleted, handover Q3 2026. Property class: Comfort. Setting: residential area.\nDistances: sea 8 min by car, school 3 min on foot, shops 5 min on foot, hospital 6 min by car.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 78 m²",
+    "Uncovered Veranda: 87 m²",
+    "Construction Year: 2026",
+    "Pool: Common, Yes"
+   ],
+   "first_seen": "2026-12-23",
+   "id": "index:13009935",
+   "image": "https://index.cy/wp-content/uploads/2026/12/13009935-1-b615d6-768x516.jpg",
+   "kitchen": false,
+   "last_seen": "2026-12-23",
+   "lease": null,
+   "location": "Paphos – Universal",
+   "pool": "communal",
+   "price_eur": 500000,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 500000
+    }
+   ],
+   "size_m2": 78,
+   "snippet": "A boutique complex located in Universal — one of Paphos’ most popular expat neighborhoods. Quiet area with full infrastructure. Spacious pool on site. Penthouse 401 in the Plus 33 Residence project: 2 bedrooms, 2 bathrooms. Internal area 78 m²; Open veranda 87…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Paphos – Universal",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/13009935-2-bedroom-apartment-for-sale-in-paphos-universal/",
    "washer": false
   },
   "index:13010635": {
@@ -14262,7 +14499,6 @@
    "image": "https://index.cy/wp-content/uploads/2026/12/13037538-2-bedroom-apartment-for-sale-in-paphos-universal-1-768x491.webp",
    "kitchen": false,
    "last_seen": "2026-12-23",
-   "lease": null,
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 260000,
@@ -16098,7 +16334,7 @@
    "washer": false
   },
   "index:6438304": {
-   "active": true,
+   "active": false,
    "area": "Kato Paphos",
    "baths": 1,
    "beds": 2,
@@ -16125,12 +16361,50 @@
      "price": 340000
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 112,
    "snippet": "2-Bedroom Apartment The bedrooms in the two-bedroom apartment are designed to offer both comfort and flexibility, adapting to different lifestyle needs. The master bedroom is spacious and well-proportioned, allowing for a king-size bed, generous wardrobe space…",
    "source": "INDEX.cy",
    "title": "2 Bedroom Apartment for Sale in Kato Paphos",
    "type": "Apartment",
    "url": "https://index.cy/sale/6438304-2-bedroom-apartment-for-sale-in-kato-paphos/",
+   "washer": false
+  },
+  "index:6438326": {
+   "active": true,
+   "area": "Kato Paphos",
+   "baths": 1,
+   "beds": 2,
+   "description": "2-Bedroom Apartment\nThe bedrooms in the two-bedroom apartment are designed to offer both comfort and flexibility, adapting to different lifestyle needs.\nThe master bedroom is spacious and well-proportioned, allowing for a king-size bed, generous wardrobe space, and additional features such as a dressing area or seating corner. The room feels calm and refined, with a layout that promotes relaxation and ease of movement.\nThe second bedroom is equally functional and versatile. It can serve as a children’s room, guest bedroom, or home office, offering enough space for practical furnishing while maintaining a bright and welcoming atmosphere.\nBoth bedrooms benefit from excellent natural light and ventilation, enhancing the overall sense of well-being. Their positioning within the apartment ensures privacy and a quiet environment, separate from the main living areas.",
+   "detail_fetched": true,
+   "features": [
+    "Property Type: Apartment",
+    "Internal Area: 80 m²",
+    "Covered Veranda: 17 m²",
+    "Floor: 3",
+    "Parking: Covered, Yes"
+   ],
+   "first_seen": "2026-12-23",
+   "id": "index:6438326",
+   "image": "https://index.cy/wp-content/uploads/2026/10/6438326-2-bedroom-apartment-for-sale-in-kato-paphos-1-768x532.webp",
+   "kitchen": false,
+   "last_seen": "2026-12-23",
+   "lease": null,
+   "location": "Kato Paphos",
+   "pool": "none",
+   "price_eur": 335000,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 335000
+    }
+   ],
+   "size_m2": 97,
+   "snippet": "2-Bedroom Apartment The bedrooms in the two-bedroom apartment are designed to offer both comfort and flexibility, adapting to different lifestyle needs. The master bedroom is spacious and well-proportioned, allowing for a king-size bed, generous wardrobe space…",
+   "source": "INDEX.cy",
+   "title": "2 Bedroom Apartment for Sale in Kato Paphos",
+   "type": "Apartment",
+   "url": "https://index.cy/sale/6438326-2-bedroom-apartment-for-sale-in-kato-paphos/",
    "washer": false
   },
   "index:6438355": {
@@ -18934,7 +19208,7 @@
    "washer": false
   },
   "index:9704963": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 2,
    "beds": 2,
@@ -18961,6 +19235,7 @@
      "price": 288000
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 138,
    "snippet": "Two bedroom apartment for sale in Universal area, Paphos city. The apartment has an area of 86 m2, located on the 1st floor, in a resale condition, fully furnished. The apartment includes 2 bedrooms and 2 bathrooms, one of which is en suite in the master bedro…",
    "source": "INDEX.cy",
@@ -18970,7 +19245,7 @@
    "washer": false
   },
   "index:9705415": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 1,
    "beds": 2,
@@ -18997,6 +19272,7 @@
      "price": 275000
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 80,
    "snippet": "Two-bedroom penthouse for sale in Universal area, Paphos city. The apartment has an area of 80 m2, located on the 2nd floor, fully furnished. The penthouse includes 2 bedrooms and 1 bathroom, is equipped with air conditioning in all rooms and household applian…",
    "source": "INDEX.cy",
@@ -19006,7 +19282,7 @@
    "washer": false
   },
   "index:9705514": {
-   "active": true,
+   "active": false,
    "area": "Universal",
    "baths": 1,
    "beds": 1,
@@ -19033,6 +19309,7 @@
      "price": 275000
     }
    ],
+   "removed_on": "2026-12-23",
    "size_m2": 59,
    "snippet": "1 bedroom apartment for sale in the Universal area. The price includes built-in furniture, air conditioners, household appliances. The apartment has views of the sea and the park. The complex has a communal swimming pool. Grocery stores are within walking dist…",
    "source": "INDEX.cy",
@@ -19225,7 +19502,7 @@
    "washer": false
   },
   "index:9879629": {
-   "active": false,
+   "active": true,
    "area": "Universal",
    "baths": null,
    "beds": 2,
@@ -19245,7 +19522,7 @@
    "id": "index:9879629",
    "image": "https://index.cy/wp-content/uploads/2026/10/9879629-2-bedroom-apartment-for-sale-in-tombs-of-the-kings-paphos-district-1-768x288.webp",
    "kitchen": false,
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "location": "Paphos – Universal",
    "pool": "communal",
    "price_eur": 350000,
@@ -19255,7 +19532,6 @@
      "price": 350000
     }
    ],
-   "removed_on": "2026-12-23",
    "size_m2": 121,
    "snippet": "2 Bedroom Apartment. Situated in the heart of Paphos, this exclusive gated residential development offers a superb selection of 1, 2 and 3-bedroom apartments and maisonettes, designed to combine modern comfort with elegant Mediterranean living. Enjoy breathtak…",
    "source": "INDEX.cy",
@@ -27457,6 +27733,75 @@
      "status": "ok"
     }
    }
+  },
+  {
+   "date": "2026-12-23",
+   "new": [
+    "index:6438326",
+    "index:10580605",
+    "index:12611712",
+    "index:12352938",
+    "index:12348109",
+    "index:12350436",
+    "index:13009935"
+   ],
+   "price_changes": [],
+   "removed": [
+    "index:10060131",
+    "index:10330539",
+    "index:11472400",
+    "index:12348177",
+    "index:12350367",
+    "index:12350464",
+    "index:12352989",
+    "index:12611730",
+    "index:6438304",
+    "index:9704963",
+    "index:9705415",
+    "index:9705514"
+   ],
+   "sources": {
+    "BuyRent": {
+     "found": 27,
+     "matched": 14,
+     "status": "ok"
+    },
+    "Chris Michael": {
+     "found": 18,
+     "matched": 1,
+     "status": "ok"
+    },
+    "Cyprus Properties": {
+     "found": 348,
+     "matched": 34,
+     "status": "ok"
+    },
+    "DOM Real Estate": {
+     "found": 500,
+     "matched": 91,
+     "status": "ok"
+    },
+    "INDEX.cy": {
+     "found": 546,
+     "matched": 338,
+     "status": "ok"
+    },
+    "The Property Shop Paphos": {
+     "found": 8,
+     "matched": 1,
+     "status": "ok"
+    },
+    "Unique Cyprus Homes": {
+     "found": 17,
+     "matched": 13,
+     "status": "ok"
+    },
+    "Zyprus": {
+     "found": 297,
+     "matched": 125,
+     "status": "ok"
+    }
+   }
   }
  ],
  "skipped_sites": {
@@ -27470,5 +27815,5 @@
   "remax.com.cy": "Listings only load through JavaScript in a browser, so a plain search can't read them.",
   "spitogatos.gr / spitogatos.com.cy": "Refuses requests from GitHub's servers (HTTP 403)."
  },
- "updated": "2026-12-23T00:10+00:00"
+ "updated": "2026-12-24T00:00+00:00"
 }
