@@ -1,4 +1,4 @@
-# Paphos rentals – 2026-12-25
+# Paphos rentals – 2026-12-26
 
 1–2 bed apartments in Kato Paphos / Universal, 12+ month lets, communal pool preferred.
 
