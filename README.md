@@ -50,6 +50,8 @@ It then records new listings, price changes and listings that have disappeared, 
 | [Fox Realty](https://foxrealty.com.cy) | Skipped | Says automated copying is not permitted |
 | [RE/MAX Cyprus](https://www.remax.com.cy) | Skipped | Listings only load through JavaScript |
 | [home.cy](https://home.cy) | Skipped | Terms forbid scrapers without written permission |
+| [Realting](https://realting.com/) | Skipped | Terms allow copying data only for private use, and this dashboard is public |
+| [Flatio](https://www.flatio.com/) | Skipped | Refuses automated requests |
 | [Airbnb](https://www.airbnb.com.au/) | Live search link | Terms forbid scraping and there is no open API, so the dashboard's Short stays tab opens a pre-filled search instead |
 | [Booking.com](https://www.booking.com/) | Live search link | Same: terms forbid scraping and the API is for approved partners only |
 
