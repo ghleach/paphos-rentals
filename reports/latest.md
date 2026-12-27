@@ -1,4 +1,4 @@
-# Paphos rentals – 2026-12-26
+# Paphos rentals – 2026-12-27
 
 1–2 bed apartments in Kato Paphos / Universal, 12+ month lets, communal pool preferred.
 
@@ -21,6 +21,8 @@
 - **propercyprus.com**: skipped. Same agency and listings as Unique Cyprus Homes, which is searched.
 - **foxrealty.com.cy**: skipped. Says automated copying of the site is not permitted (and refuses requests).
 - **remax.com.cy**: skipped. Listings only load through JavaScript in a browser, so a plain search can't read them.
+- **realting.com**: skipped. Portal whose terms allow copying data only for private use, and this dashboard is public.
+- **flatio.com**: skipped. Mid-term rental portal that refuses automated requests.
 - **airbnb.com**: skipped. Forbids scraping; the Short stays tab links to a pre-filled search instead.
 - **booking.com**: skipped. Forbids scraping; the Short stays tab links to a pre-filled search instead.
 
