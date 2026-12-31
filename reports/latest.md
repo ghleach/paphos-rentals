@@ -1,10 +1,10 @@
-# Paphos rentals – 2026-12-30
+# Paphos rentals – 2026-12-31
 
 1–2 bed apartments in Kato Paphos / Universal, 12+ month lets, communal pool preferred.
 
-- **DOM Real Estate**: ok, 62 read, 18 matched
-- **INDEX.cy**: ok, 36 read, 18 matched
-- **OnlineCyprus**: ok, 21 read, 10 matched
+- **DOM Real Estate**: ok, 63 read, 18 matched
+- **INDEX.cy**: ok, 35 read, 17 matched
+- **OnlineCyprus**: ok, 23 read, 10 matched
 - **Paphos Direct**: ok, 659 read, 31 matched
 - **Paphos Long Term Property Rentals**: ok, 25 read, 1 matched
 - **Cyprus101**: ok, 2 read, 1 matched
@@ -13,7 +13,7 @@
 - **BuyRent**: ok, 57 read, 40 matched
 - **Cyprus Properties**: ok, 134 read, 1 matched
 - **The Property Shop Paphos**: ok, 2 read, 0 matched
-- **Chris Michael**: ok, 12 read, 0 matched
+- **Chris Michael**: ok, 6 read, 0 matched
 - **bazaraki.com**: skipped. Blocks automated visitors with a Cloudflare 'verify you are human' check.
 - **buysellcyprus.com**: skipped. Refuses automated requests from GitHub's servers (HTTP 403), so it is turned off. Parser kept in scraper/sources/buysell.py.
 - **spitogatos.gr / spitogatos.com.cy**: skipped. Refuses requests from GitHub's servers (HTTP 403).
@@ -26,23 +26,19 @@
 - **airbnb.com**: skipped. Forbids scraping; the Short stays tab links to a pre-filled search instead.
 - **booking.com**: skipped. Forbids scraping; the Short stays tab links to a pre-filled search instead.
 
-## New today (3)
+## New today (0)
 
-| Area | Beds | Rent / month | Pool | Lease | First seen | Link |
-|---|---|---|---|---|---|---|
-| Kato Paphos | 2 | €2,300 | Communal | long-term | 2026-12-30 | [DOM Real Estate](https://dom.com.cy/en/catalog/rent/251078/) |
-| Kato Paphos | 2 | €1,500 | Communal | unknown | 2026-12-30 | [INDEX.cy](https://index.cy/rent/13107418-2-bedroom-apartment-for-rent-in-kato-paphos/) |
-| Kato Paphos | 2 | €1,500 | Communal | unknown | 2026-12-30 | [INDEX.cy](https://index.cy/rent/13107401-2-bedroom-apartment-for-rent-in-kato-paphos/) |
+None.
 
 ## Price changes (0)
 
 None.
 
-## No longer listed (0)
+## No longer listed (1)
 
-None.
+- [2 Bedroom Apartment for Rent in Kato Paphos](https://index.cy/rent/10777551-2-bedroom-apartment-for-rent-in-kato-paphos/) (€2,000)
 
-## All current matches (116)
+## All current matches (115)
 
 | Area | Beds | Rent / month | Pool | Lease | First seen | Link |
 |---|---|---|---|---|---|---|
@@ -85,8 +81,8 @@ None.
 | Kato Paphos | 2 | €1,500 | Communal | unknown | 2026-12-22 | [DOM Real Estate](https://dom.com.cy/en/catalog/rent/250786/) |
 | Kato Paphos | 2 | €1,500 | Communal | unknown | 2026-12-22 | [DOM Real Estate](https://dom.com.cy/en/catalog/rent/250787/) |
 | Universal | 2 | €1,500 | Communal | long-term | 2026-12-17 | [INDEX.cy](https://index.cy/rent/12986686-2-bedroom-apartment-for-rent-in-paphos-universal/) |
-| Kato Paphos | 2 | €1,500 | Communal | unknown | 2026-12-30 | [INDEX.cy](https://index.cy/rent/13107418-2-bedroom-apartment-for-rent-in-kato-paphos/) |
 | Kato Paphos | 2 | €1,500 | Communal | unknown | 2026-12-30 | [INDEX.cy](https://index.cy/rent/13107401-2-bedroom-apartment-for-rent-in-kato-paphos/) |
+| Kato Paphos | 2 | €1,500 | Communal | unknown | 2026-12-30 | [INDEX.cy](https://index.cy/rent/13107418-2-bedroom-apartment-for-rent-in-kato-paphos/) |
 | Kato Paphos | 2 | €1,600 | Yes | unknown | 2026-12-17 | [BuyRent](https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-969076) |
 | Universal | 2 | €1,600 | Communal | long-term | 2026-12-17 | [OnlineCyprus](https://www.onlinecyprus.com/brand-new-apartment-for-long-term-rent-o123770.html) |
 | Universal | 2 | €1,600 | Communal | long-term | 2026-12-17 | [Unique Cyprus Homes](https://uniquecyprushomes.com/property/4899/2-bedroom-ground-floor-apartment-for-rent-in-universal-paphos/) |
@@ -101,8 +97,8 @@ None.
 | Kato Paphos | 2 | €2,100 | Communal | long-term | 2026-12-17 | [DOM Real Estate](https://dom.com.cy/en/catalog/rent/221868/) |
 | Kato Paphos | 2 | €2,100 | Yes | long-term | 2026-12-29 | [INDEX.cy](https://index.cy/rent/10181113-2-bedroom-apartment-for-rent-in-kato-paphos/) |
 | Universal | 2 | €2,130 | Communal | unknown | 2026-12-17 | [DOM Real Estate](https://dom.com.cy/en/catalog/rent/208994/) |
-| Kato Paphos | 2 | €2,300 | Communal | unknown | 2026-12-29 | [INDEX.cy](https://index.cy/rent/13134888-2-bedroom-apartment-for-rent-in-kato-paphos/) |
 | Kato Paphos | 2 | €2,300 | Communal | long-term | 2026-12-30 | [DOM Real Estate](https://dom.com.cy/en/catalog/rent/251078/) |
+| Kato Paphos | 2 | €2,300 | Communal | unknown | 2026-12-29 | [INDEX.cy](https://index.cy/rent/13134888-2-bedroom-apartment-for-rent-in-kato-paphos/) |
 | Kato Paphos | 2 | €2,500 | Communal | unknown | 2026-12-17 | [DOM Real Estate](https://dom.com.cy/en/catalog/rent/218570/) |
 | Universal | 2 | €2,500 | Communal | unknown | 2026-12-17 | [DOM Real Estate](https://dom.com.cy/en/catalog/rent/235842/) |
 | Kato Paphos | 2 | €2,500 | Communal | unknown | 2026-12-17 | [DOM Real Estate](https://dom.com.cy/en/catalog/rent/236525/) |
@@ -157,7 +153,6 @@ None.
 | Universal | 2 | €1,900 | No | unknown | 2026-12-17 | [BuyRent](https://buyrent.com.cy/property/for-rent-apartment-universal-br-510279) |
 | Kato Paphos | 2 | €2,000 | No | unknown | 2026-12-17 | [BuyRent](https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-491485) |
 | Universal | 2 | €2,000 | No | unknown | 2026-12-17 | [BuyRent](https://buyrent.com.cy/property/for-rent-apartment-universal-br-650919) |
-| Kato Paphos | 2 | €2,000 | No | long-term | 2026-12-17 | [INDEX.cy](https://index.cy/rent/10777551-2-bedroom-apartment-for-rent-in-kato-paphos/) |
 | Kato Paphos | 2 | €2,200 | No | long-term | 2026-12-17 | [DOM Real Estate](https://dom.com.cy/en/catalog/rent/247433/) |
 | Kato Paphos | 2 | €2,350 | No | unknown | 2026-12-17 | [BuyRent](https://buyrent.com.cy/property/for-rent-apartment-kato-paphos-br-537253) |
 | Kato Paphos | 2 | €2,500 | No | unknown | 2026-12-17 | [INDEX.cy](https://index.cy/rent/12972041-2-bedroom-apartment-for-rent-in-kato-paphos/) |
