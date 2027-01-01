@@ -1,10 +1,10 @@
-# Paphos rentals – 2026-12-31
+# Paphos rentals – 2027-01-01
 
 1–2 bed apartments in Kato Paphos / Universal, 12+ month lets, communal pool preferred.
 
 - **DOM Real Estate**: ok, 63 read, 18 matched
 - **INDEX.cy**: ok, 35 read, 17 matched
-- **OnlineCyprus**: ok, 23 read, 10 matched
+- **OnlineCyprus**: no results, 0 read, 0 matched
 - **Paphos Direct**: ok, 659 read, 31 matched
 - **Paphos Long Term Property Rentals**: ok, 25 read, 1 matched
 - **Cyprus101**: ok, 2 read, 1 matched
@@ -34,9 +34,9 @@ None.
 
 None.
 
-## No longer listed (1)
+## No longer listed (0)
 
-- [2 Bedroom Apartment for Rent in Kato Paphos](https://index.cy/rent/10777551-2-bedroom-apartment-for-rent-in-kato-paphos/) (€2,000)
+None.
 
 ## All current matches (115)
 
